@@ -1,0 +1,19 @@
+{
+  "python": "3.9.6",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "source_files": {
+    "code/acquire.py": "206ddac892256aeb5997cdbb5914e99e0ea7cf9bf54d30aa9ec7560fbbd67e95",
+    "code/crosscheck.py": "488eb3a4b90b227b92e2cb1adc536609215a40083d2bafe1fb1c81ede7380065",
+    "code/robustness.py": "b43b234249b746703734964704d07d1327fc2623b285680f224facf7c23bc98d",
+    "code/ancillary.py": "8141ae7ec9bdb0e67744cb66c1363553372ba8e376d61383436441862385f1bd",
+    "code/verify.py": "fd5e6ea1fa15776bc227b614857fa85b746ea7d0b1e34382d73b4f0a786eec08",
+    "code/report.py": "f63cba1b714da7423f883f765b31609adca9fbc1e4443e126d6f6f556629e58b",
+    "code/source_recheck.py": "9966351f4d4f7d1839a87f525c7a34c42ddac33946f13ab112f89428cf48b6a3",
+    "code/analyze.py": "7d7bb6c09dc954e8f32e04db3203565f95c9b498b28d21cc4734766b777450cd"
+  },
+  "catalog_files": {
+    "toi.json": "2fc3cef036b1de04866e2d25861ffb924b32b6b0134fcaed665ba40a8381f642",
+    "planets.json": "45002d5798620708fa75c0954c242edd34212e932be304778d376d0121c39a67"
+  },
+  "scope": "executed eight-target pilot, not a full-sky discovery campaign"
+}

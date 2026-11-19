@@ -1,0 +1,98 @@
+{
+  "tic": 350480967,
+  "role": "search",
+  "name": "catalog-screened pilot",
+  "n_bins": 7272,
+  "sectors": 2,
+  "period_days": 7.085508528572504,
+  "epoch_btjd": 1331.7817749389772,
+  "duration_hours": 5.76,
+  "depth_ppm": 356.32524307804835,
+  "depth_snr_white": 8.775324897136683,
+  "odd_even_sigma": 11.473928056670099,
+  "secondary_sigma": -2.25002559044407,
+  "observed_events": 7,
+  "tls_period_days": 9.438164885583253,
+  "tls_sde": 5.471333474458557,
+  "methods_agree_1pct": false,
+  "two_day_trend_period": 5.67022472767688,
+  "trend_stable_1pct": false,
+  "sector_tests": [
+    {
+      "sector": 1,
+      "depth": 0.00033180830103862746,
+      "error": 5.838922451656314e-05,
+      "snr": 5.682697514581721
+    },
+    {
+      "sector": 2,
+      "depth": 0.0003766446454550598,
+      "error": 5.420949096673012e-05,
+      "snr": 6.947946544752046
+    }
+  ],
+  "headers": [
+    {
+      "sector": 1,
+      "crowdsap": 0.57791883,
+      "flfrcsap": 0.95343691,
+      "tessmag": 9.71730042,
+      "radius": null,
+      "teff": 5847.20019531
+    },
+    {
+      "sector": 2,
+      "crowdsap": 0.57805729,
+      "flfrcsap": 0.94769132,
+      "tessmag": 9.71730042,
+      "radius": null,
+      "teff": 5847.20019531
+    }
+  ],
+  "events": [
+    {
+      "epoch": 0,
+      "sector": 1,
+      "points": 34,
+      "depth": -4.909481305070962e-05
+    },
+    {
+      "epoch": 2,
+      "sector": 1,
+      "points": 35,
+      "depth": 3.177315901758959e-05
+    },
+    {
+      "epoch": 3,
+      "sector": 1,
+      "points": 34,
+      "depth": 0.0008865682542146258
+    },
+    {
+      "epoch": 4,
+      "sector": 2,
+      "points": 35,
+      "depth": -5.9633610637321866e-05
+    },
+    {
+      "epoch": 5,
+      "sector": 2,
+      "points": 10,
+      "depth": 0.00045021441377079974
+    },
+    {
+      "epoch": 6,
+      "sector": 2,
+      "points": 34,
+      "depth": 3.6250413843808005e-05
+    },
+    {
+      "epoch": 7,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.0011528302270972235
+    }
+  ],
+  "triage_pass": false,
+  "status": "not promoted by pilot triage; planetary origin unestablished"
+}

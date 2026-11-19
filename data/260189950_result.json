@@ -1,0 +1,458 @@
+{
+  "tic": 260189950,
+  "role": "search",
+  "name": "catalog-screened pilot",
+  "n_bins": 7480,
+  "sectors": 2,
+  "period_days": 0.8128531306596777,
+  "epoch_btjd": 1325.6095733622906,
+  "duration_hours": 5.76,
+  "depth_ppm": 149.1793885053383,
+  "depth_snr_white": 11.29697777250987,
+  "odd_even_sigma": 2.123242531771127,
+  "secondary_sigma": -12.977615303202485,
+  "observed_events": 67,
+  "tls_period_days": 9.438118736521849,
+  "tls_sde": 7.121009782736144,
+  "methods_agree_1pct": false,
+  "two_day_trend_period": 8.718941493241623,
+  "trend_stable_1pct": false,
+  "sector_tests": [
+    {
+      "sector": 1,
+      "depth": 5.244201081655575e-05,
+      "error": 1.823503411811988e-05,
+      "snr": 2.8758932106655566
+    },
+    {
+      "sector": 2,
+      "depth": 0.0002420761978065844,
+      "error": 1.8506568693805547e-05,
+      "snr": 13.080555440167107
+    }
+  ],
+  "headers": [
+    {
+      "sector": 1,
+      "crowdsap": 0.99483043,
+      "flfrcsap": 0.95099509,
+      "tessmag": 8.10229969,
+      "radius": 9.33607006,
+      "teff": 4996.0
+    },
+    {
+      "sector": 2,
+      "crowdsap": 0.99560976,
+      "flfrcsap": 0.95146096,
+      "tessmag": 8.10229969,
+      "radius": 9.33607006,
+      "teff": 4996.0
+    }
+  ],
+  "events": [
+    {
+      "epoch": 0,
+      "sector": 1,
+      "points": 35,
+      "depth": 6.170946153061241e-05
+    },
+    {
+      "epoch": 1,
+      "sector": 1,
+      "points": 35,
+      "depth": 0.00045021820226331943
+    },
+    {
+      "epoch": 2,
+      "sector": 1,
+      "points": 35,
+      "depth": 9.236407199963992e-06
+    },
+    {
+      "epoch": 3,
+      "sector": 1,
+      "points": 35,
+      "depth": -0.00010498618569410034
+    },
+    {
+      "epoch": 4,
+      "sector": 1,
+      "points": 35,
+      "depth": -0.00014335515366559193
+    },
+    {
+      "epoch": 5,
+      "sector": 1,
+      "points": 35,
+      "depth": 0.00017628205070163716
+    },
+    {
+      "epoch": 6,
+      "sector": 1,
+      "points": 35,
+      "depth": -8.697468278451304e-05
+    },
+    {
+      "epoch": 7,
+      "sector": 1,
+      "points": 35,
+      "depth": 6.227186869656176e-05
+    },
+    {
+      "epoch": 8,
+      "sector": 1,
+      "points": 34,
+      "depth": 8.357590452001684e-05
+    },
+    {
+      "epoch": 9,
+      "sector": 1,
+      "points": 34,
+      "depth": -0.00012058130822212298
+    },
+    {
+      "epoch": 10,
+      "sector": 1,
+      "points": 34,
+      "depth": 0.00022946850774763217
+    },
+    {
+      "epoch": 11,
+      "sector": 1,
+      "points": 34,
+      "depth": -9.980289558608746e-05
+    },
+    {
+      "epoch": 12,
+      "sector": 1,
+      "points": 33,
+      "depth": 8.626025891511624e-05
+    },
+    {
+      "epoch": 13,
+      "sector": 1,
+      "points": 34,
+      "depth": -0.00015371829557619954
+    },
+    {
+      "epoch": 14,
+      "sector": 1,
+      "points": 34,
+      "depth": -4.387633193014828e-05
+    },
+    {
+      "epoch": 15,
+      "sector": 1,
+      "points": 33,
+      "depth": 0.00039448150955645467
+    },
+    {
+      "epoch": 16,
+      "sector": 1,
+      "points": 4,
+      "depth": -0.00033083609344863874
+    },
+    {
+      "epoch": 18,
+      "sector": 1,
+      "points": 35,
+      "depth": -0.0001092293958500079
+    },
+    {
+      "epoch": 19,
+      "sector": 1,
+      "points": 35,
+      "depth": 0.000502553696671848
+    },
+    {
+      "epoch": 20,
+      "sector": 1,
+      "points": 35,
+      "depth": 0.00023660940655478857
+    },
+    {
+      "epoch": 21,
+      "sector": 1,
+      "points": 35,
+      "depth": 0.00015732038777571677
+    },
+    {
+      "epoch": 22,
+      "sector": 1,
+      "points": 35,
+      "depth": 0.00037053340291881565
+    },
+    {
+      "epoch": 23,
+      "sector": 1,
+      "points": 35,
+      "depth": -0.00016433666052129148
+    },
+    {
+      "epoch": 24,
+      "sector": 1,
+      "points": 35,
+      "depth": -0.0001619081131825073
+    },
+    {
+      "epoch": 25,
+      "sector": 1,
+      "points": 35,
+      "depth": 0.0001411454235193954
+    },
+    {
+      "epoch": 26,
+      "sector": 1,
+      "points": 35,
+      "depth": 0.0003093738740220786
+    },
+    {
+      "epoch": 27,
+      "sector": 1,
+      "points": 34,
+      "depth": -0.00011349419729778099
+    },
+    {
+      "epoch": 28,
+      "sector": 1,
+      "points": 21,
+      "depth": -0.00023168102529447232
+    },
+    {
+      "epoch": 29,
+      "sector": 1,
+      "points": 15,
+      "depth": -0.0006954397629870268
+    },
+    {
+      "epoch": 30,
+      "sector": 1,
+      "points": 34,
+      "depth": 2.226411626282676e-05
+    },
+    {
+      "epoch": 31,
+      "sector": 1,
+      "points": 34,
+      "depth": -0.00025281736501492347
+    },
+    {
+      "epoch": 32,
+      "sector": 1,
+      "points": 34,
+      "depth": -9.02059662455379e-06
+    },
+    {
+      "epoch": 33,
+      "sector": 1,
+      "points": 34,
+      "depth": -0.00032886487091698946
+    },
+    {
+      "epoch": 34,
+      "sector": 1,
+      "points": 7,
+      "depth": 3.952452867661549e-05
+    },
+    {
+      "epoch": 35,
+      "sector": 2,
+      "points": 10,
+      "depth": -0.0002406799894205669
+    },
+    {
+      "epoch": 36,
+      "sector": 2,
+      "points": 34,
+      "depth": 0.0006682711360183058
+    },
+    {
+      "epoch": 37,
+      "sector": 2,
+      "points": 35,
+      "depth": 4.8073224694134e-05
+    },
+    {
+      "epoch": 38,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.00013834199323070617
+    },
+    {
+      "epoch": 39,
+      "sector": 2,
+      "points": 35,
+      "depth": -3.411253586227403e-05
+    },
+    {
+      "epoch": 40,
+      "sector": 2,
+      "points": 35,
+      "depth": -0.0001520920581261631
+    },
+    {
+      "epoch": 41,
+      "sector": 2,
+      "points": 35,
+      "depth": 2.7932608403058445e-05
+    },
+    {
+      "epoch": 42,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.0003401003848860773
+    },
+    {
+      "epoch": 43,
+      "sector": 2,
+      "points": 35,
+      "depth": 4.36723048544696e-05
+    },
+    {
+      "epoch": 44,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.00032423348391497075
+    },
+    {
+      "epoch": 45,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.00010592464793679479
+    },
+    {
+      "epoch": 46,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.0002844690962621188
+    },
+    {
+      "epoch": 47,
+      "sector": 2,
+      "points": 35,
+      "depth": 8.27926565621917e-05
+    },
+    {
+      "epoch": 48,
+      "sector": 2,
+      "points": 34,
+      "depth": -0.00013378455334711603
+    },
+    {
+      "epoch": 49,
+      "sector": 2,
+      "points": 34,
+      "depth": 0.0003476797365220552
+    },
+    {
+      "epoch": 50,
+      "sector": 2,
+      "points": 34,
+      "depth": -0.00041899722959271024
+    },
+    {
+      "epoch": 51,
+      "sector": 2,
+      "points": 30,
+      "depth": 2.879383717691031e-05
+    },
+    {
+      "epoch": 53,
+      "sector": 2,
+      "points": 30,
+      "depth": 0.00029525538683150554
+    },
+    {
+      "epoch": 54,
+      "sector": 2,
+      "points": 34,
+      "depth": -8.291621737877009e-06
+    },
+    {
+      "epoch": 55,
+      "sector": 2,
+      "points": 34,
+      "depth": 4.295057064185315e-05
+    },
+    {
+      "epoch": 56,
+      "sector": 2,
+      "points": 33,
+      "depth": 9.57142244917275e-06
+    },
+    {
+      "epoch": 57,
+      "sector": 2,
+      "points": 35,
+      "depth": 2.6666683341836084e-05
+    },
+    {
+      "epoch": 58,
+      "sector": 2,
+      "points": 35,
+      "depth": 8.364093511270543e-05
+    },
+    {
+      "epoch": 59,
+      "sector": 2,
+      "points": 34,
+      "depth": 6.610689747665877e-05
+    },
+    {
+      "epoch": 60,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.0003205324170847401
+    },
+    {
+      "epoch": 61,
+      "sector": 2,
+      "points": 35,
+      "depth": 4.6102970548855815e-05
+    },
+    {
+      "epoch": 62,
+      "sector": 2,
+      "points": 34,
+      "depth": 0.0004787159026323762
+    },
+    {
+      "epoch": 63,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.00029587149063536877
+    },
+    {
+      "epoch": 64,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.0002667495529048436
+    },
+    {
+      "epoch": 65,
+      "sector": 2,
+      "points": 35,
+      "depth": -3.812261721169996e-05
+    },
+    {
+      "epoch": 66,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.00012659795787639538
+    },
+    {
+      "epoch": 67,
+      "sector": 2,
+      "points": 35,
+      "depth": 0.00016693357587915791
+    },
+    {
+      "epoch": 68,
+      "sector": 2,
+      "points": 34,
+      "depth": 0.00023466875187905245
+    }
+  ],
+  "triage_pass": false,
+  "status": "not promoted by pilot triage; planetary origin unestablished"
+}

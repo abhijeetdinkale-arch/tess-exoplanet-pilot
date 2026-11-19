@@ -1,0 +1,351 @@
+{
+  "status_codes": {
+    "0": "failed",
+    "1": "passed",
+    "2": "keyword absent"
+  },
+  "hdus": [
+    {
+      "file": "tess2018234235059-s0002-0000000100100827-0121-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000100100827-0121-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000100100827-0121-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000025155310-0120-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000025155310-0120-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000025155310-0120-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000025155310-0121-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000025155310-0121-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000025155310-0121-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000382581130-0120-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000382581130-0120-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000382581130-0120-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000382581130-0121-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000382581130-0121-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000382581130-0121-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000260189950-0120-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000260189950-0120-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000260189950-0120-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000260189950-0121-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000260189950-0121-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000260189950-0121-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000350480967-0120-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000350480967-0120-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000350480967-0120-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000350480967-0121-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000350480967-0121-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000350480967-0121-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000269794975-0120-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000269794975-0120-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000269794975-0120-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000269794975-0121-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000269794975-0121-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000269794975-0121-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000350712255-0120-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000350712255-0120-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000350712255-0120-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000350712255-0121-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000350712255-0121-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000350712255-0121-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000375064476-0120-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000375064476-0120-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000375064476-0120-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000375064476-0121-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000375064476-0121-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000375064476-0121-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000300162674-0120-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000300162674-0120-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000300162674-0120-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000300162674-0121-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000300162674-0121-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000300162674-0121-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000141823041-0120-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000141823041-0120-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000141823041-0120-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000141823041-0121-s_lc.fits",
+      "hdu": "PRIMARY",
+      "checksum_status": 1,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000141823041-0121-s_lc.fits",
+      "hdu": "LIGHTCURVE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000141823041-0121-s_lc.fits",
+      "hdu": "APERTURE",
+      "checksum_status": 0,
+      "datasum_status": 2
+    }
+  ]
+}

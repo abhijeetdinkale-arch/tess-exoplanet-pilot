@@ -1,0 +1,17 @@
+{
+  "status": "passed_with_source_integrity_warnings",
+  "checks_passed": [
+    "19 source FITS SHA-256 values match manifest and repeated independent downloads",
+    "target/sector/time-reference identity",
+    "processed finite values, positive errors, strictly increasing times",
+    "two known planets recovered within 1% by both methods",
+    "eight multi-sector search targets with no matched TOI/confirmed entry and zero displayed ExoFOP TOI/CTOI counts",
+    "32 injection tests across eight stars",
+    "candidate-table consistency",
+    "ten search and eight ancillary diagnostic plots",
+    "three completed block-permutation experiments"
+  ],
+  "warnings": [
+    "38 HDUs have invalid embedded CHECKSUM values; 57 HDUs lack DATASUM. Repeated retrievals match all original SHA-256 values; upstream checksum cause unresolved. No source bytes were altered or checksum cards repaired."
+  ]
+}

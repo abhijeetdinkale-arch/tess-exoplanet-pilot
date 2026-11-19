@@ -1,0 +1,338 @@
+[
+  {
+    "tic": 382581130,
+    "correlations": [
+      {
+        "sector": 1,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.016443249294026085,
+        "n_points": 18253
+      },
+      {
+        "sector": 1,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": -0.5218113385259293,
+        "n_points": 18253
+      },
+      {
+        "sector": 1,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.5621516546253416,
+        "n_points": 18253
+      },
+      {
+        "sector": 2,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.11821280101760659,
+        "n_points": 18295
+      },
+      {
+        "sector": 2,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": 0.18330942168708114,
+        "n_points": 18295
+      },
+      {
+        "sector": 2,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.34208327209173467,
+        "n_points": 18295
+      }
+    ],
+    "warning": "Raw correlations can reflect trends and spacecraft motion. No pixel-level localization or false-positive probability inferred."
+  },
+  {
+    "tic": 260189950,
+    "correlations": [
+      {
+        "sector": 1,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": 0.004578031852194973,
+        "n_points": 18276
+      },
+      {
+        "sector": 1,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": -0.0054771147098580525,
+        "n_points": 18276
+      },
+      {
+        "sector": 1,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.057716640544983835,
+        "n_points": 18276
+      },
+      {
+        "sector": 2,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.10537085481568848,
+        "n_points": 18298
+      },
+      {
+        "sector": 2,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": -0.008342696888479323,
+        "n_points": 18298
+      },
+      {
+        "sector": 2,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.003653781738675677,
+        "n_points": 18298
+      }
+    ],
+    "warning": "Raw correlations can reflect trends and spacecraft motion. No pixel-level localization or false-positive probability inferred."
+  },
+  {
+    "tic": 350480967,
+    "correlations": [
+      {
+        "sector": 1,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": 0.21203276034558158,
+        "n_points": 17241
+      },
+      {
+        "sector": 1,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": -0.004839171222153365,
+        "n_points": 17241
+      },
+      {
+        "sector": 1,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.08515698244516107,
+        "n_points": 17241
+      },
+      {
+        "sector": 2,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.042318615101815324,
+        "n_points": 18299
+      },
+      {
+        "sector": 2,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": -0.0002492352784711446,
+        "n_points": 18299
+      },
+      {
+        "sector": 2,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.017416533150204774,
+        "n_points": 18299
+      }
+    ],
+    "warning": "Raw correlations can reflect trends and spacecraft motion. No pixel-level localization or false-positive probability inferred."
+  },
+  {
+    "tic": 269794975,
+    "correlations": [
+      {
+        "sector": 1,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.049560920563764786,
+        "n_points": 18279
+      },
+      {
+        "sector": 1,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": 0.012974357459346037,
+        "n_points": 18279
+      },
+      {
+        "sector": 1,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.012195143411688833,
+        "n_points": 18279
+      },
+      {
+        "sector": 2,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.06238609738301609,
+        "n_points": 18300
+      },
+      {
+        "sector": 2,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": -0.030811307472222983,
+        "n_points": 18300
+      },
+      {
+        "sector": 2,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.006925728775363069,
+        "n_points": 18300
+      }
+    ],
+    "warning": "Raw correlations can reflect trends and spacecraft motion. No pixel-level localization or false-positive probability inferred."
+  },
+  {
+    "tic": 350712255,
+    "correlations": [
+      {
+        "sector": 1,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": 0.036722139701101914,
+        "n_points": 17159
+      },
+      {
+        "sector": 1,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": 0.1345095506476198,
+        "n_points": 17159
+      },
+      {
+        "sector": 1,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": -0.024245884158538712,
+        "n_points": 17159
+      },
+      {
+        "sector": 2,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.040799240862613884,
+        "n_points": 18047
+      },
+      {
+        "sector": 2,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": -0.06804886754559715,
+        "n_points": 18047
+      },
+      {
+        "sector": 2,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.004118971347657703,
+        "n_points": 18047
+      }
+    ],
+    "warning": "Raw correlations can reflect trends and spacecraft motion. No pixel-level localization or false-positive probability inferred."
+  },
+  {
+    "tic": 375064476,
+    "correlations": [
+      {
+        "sector": 1,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": 0.061894144619292955,
+        "n_points": 18271
+      },
+      {
+        "sector": 1,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": 0.007179080195593802,
+        "n_points": 18271
+      },
+      {
+        "sector": 1,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": -0.009685055666575237,
+        "n_points": 18271
+      },
+      {
+        "sector": 2,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": 0.022340008119847644,
+        "n_points": 18295
+      },
+      {
+        "sector": 2,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": -0.03435926102826048,
+        "n_points": 18295
+      },
+      {
+        "sector": 2,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": -0.03200603705453516,
+        "n_points": 18295
+      }
+    ],
+    "warning": "Raw correlations can reflect trends and spacecraft motion. No pixel-level localization or false-positive probability inferred."
+  },
+  {
+    "tic": 300162674,
+    "correlations": [
+      {
+        "sector": 1,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.23582241145507762,
+        "n_points": 18193
+      },
+      {
+        "sector": 1,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": 0.01083055534634116,
+        "n_points": 18193
+      },
+      {
+        "sector": 1,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.01305682744629007,
+        "n_points": 18193
+      },
+      {
+        "sector": 2,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.16309116708109653,
+        "n_points": 17550
+      },
+      {
+        "sector": 2,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": 0.09971022479421314,
+        "n_points": 17550
+      },
+      {
+        "sector": 2,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.16409756168101677,
+        "n_points": 17550
+      }
+    ],
+    "warning": "Raw correlations can reflect trends and spacecraft motion. No pixel-level localization or false-positive probability inferred."
+  },
+  {
+    "tic": 141823041,
+    "correlations": [
+      {
+        "sector": 1,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.030468078723514005,
+        "n_points": 18279
+      },
+      {
+        "sector": 1,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": 0.002156775323526321,
+        "n_points": 18279
+      },
+      {
+        "sector": 1,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": 0.010762809204281102,
+        "n_points": 18279
+      },
+      {
+        "sector": 2,
+        "channel": "Background (e-/s)",
+        "raw_pdcsap_spearman": -0.06787952870614133,
+        "n_points": 18295
+      },
+      {
+        "sector": 2,
+        "channel": "Moment column offset (pixels)",
+        "raw_pdcsap_spearman": -0.02140073489342113,
+        "n_points": 18295
+      },
+      {
+        "sector": 2,
+        "channel": "Moment row offset (pixels)",
+        "raw_pdcsap_spearman": -0.021637745891480063,
+        "n_points": 18295
+      }
+    ],
+    "warning": "Raw correlations can reflect trends and spacecraft motion. No pixel-level localization or false-positive probability inferred."
+  }
+]

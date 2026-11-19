@@ -1,0 +1,158 @@
+{
+  "checked_utc": "2026-11-18T22:42:53.719909+00:00",
+  "files": [
+    {
+      "file": "tess2018234235059-s0002-0000000100100827-0121-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000100100827-0121-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0002/0000/0001/0010/0827/tess2018234235059-s0002-0000000100100827-0121-s_lc.fits",
+      "bytes": 2004480,
+      "sha256": "9e83d10406a7ee0274409cd19f39857abbadfbe907e0a1f033d18c00136b0c7b",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000025155310-0120-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000025155310-0120-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0001/0000/0000/2515/5310/tess2018206045859-s0001-0000000025155310-0120-s_lc.fits",
+      "bytes": 2039040,
+      "sha256": "12ddd623b04bdd354f27b5c89287b3a25a800d65cdf2733a1d0d04ab98e2d790",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000025155310-0121-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000025155310-0121-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0002/0000/0000/2515/5310/tess2018234235059-s0002-0000000025155310-0121-s_lc.fits",
+      "bytes": 2004480,
+      "sha256": "9bb4e0941db970d4890658ebf0e86b3592d642643c10350723a807ae79a85fbb",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000382581130-0120-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000382581130-0120-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0001/0000/0003/8258/1130/tess2018206045859-s0001-0000000382581130-0120-s_lc.fits",
+      "bytes": 2039040,
+      "sha256": "e1ebba69ac92a29d2c9207ebc06c034dd123248fd56a950da3a2a1eac7c3ef97",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000382581130-0121-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000382581130-0121-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0002/0000/0003/8258/1130/tess2018234235059-s0002-0000000382581130-0121-s_lc.fits",
+      "bytes": 2004480,
+      "sha256": "4ad2ba3a12a3a920e1284b6af6bbd2887e212d97221410608db63f898c6d260d",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000260189950-0120-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000260189950-0120-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0001/0000/0002/6018/9950/tess2018206045859-s0001-0000000260189950-0120-s_lc.fits",
+      "bytes": 2039040,
+      "sha256": "db03e0bcfbd1a089cafdb265674b40e51f2c5bf0d2e02e786afc3bb195b90fe1",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000260189950-0121-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000260189950-0121-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0002/0000/0002/6018/9950/tess2018234235059-s0002-0000000260189950-0121-s_lc.fits",
+      "bytes": 2004480,
+      "sha256": "72157eca848a02d8635882545fd16ed40980640b346fb8d0cba2c249eb7e3603",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000350480967-0120-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000350480967-0120-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0001/0000/0003/5048/0967/tess2018206045859-s0001-0000000350480967-0120-s_lc.fits",
+      "bytes": 2039040,
+      "sha256": "e3516cc76c6a3655653e6a56a532e3a1fbd4bbc5d5017fef998ca79c05e93c38",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000350480967-0121-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000350480967-0121-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0002/0000/0003/5048/0967/tess2018234235059-s0002-0000000350480967-0121-s_lc.fits",
+      "bytes": 2004480,
+      "sha256": "cfc83e67e797acac3eaf699ca555c5dd5a0d16d3994c4072902b560559f1426e",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000269794975-0120-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000269794975-0120-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0001/0000/0002/6979/4975/tess2018206045859-s0001-0000000269794975-0120-s_lc.fits",
+      "bytes": 2039040,
+      "sha256": "b145c9d45978aee7cea0e90b879c7e91109008c9f9daaf83099827d840ddc257",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000269794975-0121-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000269794975-0121-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0002/0000/0002/6979/4975/tess2018234235059-s0002-0000000269794975-0121-s_lc.fits",
+      "bytes": 2004480,
+      "sha256": "4175e0d16d7593be103608ce981c9ea9a83d560d52b7ff8f9d0accc73a6b075a",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000350712255-0120-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000350712255-0120-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0001/0000/0003/5071/2255/tess2018206045859-s0001-0000000350712255-0120-s_lc.fits",
+      "bytes": 2039040,
+      "sha256": "09fc75bf3f065119f4ba40b45ec148736ebd00d61bb709841489b508ee4a204d",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000350712255-0121-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000350712255-0121-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0002/0000/0003/5071/2255/tess2018234235059-s0002-0000000350712255-0121-s_lc.fits",
+      "bytes": 2004480,
+      "sha256": "336e1c5a82c7d8d18afee6f75a24d987ca2d8fd0ce8986a5c3c4ba20cba20739",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000375064476-0120-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000375064476-0120-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0001/0000/0003/7506/4476/tess2018206045859-s0001-0000000375064476-0120-s_lc.fits",
+      "bytes": 2039040,
+      "sha256": "3d170d7eea1ef599ae626ae1c6ec86c32038b8583bf157633fe8f3fd685aa461",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000375064476-0121-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000375064476-0121-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0002/0000/0003/7506/4476/tess2018234235059-s0002-0000000375064476-0121-s_lc.fits",
+      "bytes": 2004480,
+      "sha256": "1b367ad438cf1455865cbad61e8633b1c15c3a75bb64004ec592e4032d2ac6e0",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000300162674-0120-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000300162674-0120-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0001/0000/0003/0016/2674/tess2018206045859-s0001-0000000300162674-0120-s_lc.fits",
+      "bytes": 2041920,
+      "sha256": "a4236727dda7fce50823b442c0a28fa7a33ef99ef0df8ab999632216a89c273d",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000300162674-0121-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000300162674-0121-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0002/0000/0003/0016/2674/tess2018234235059-s0002-0000000300162674-0121-s_lc.fits",
+      "bytes": 2007360,
+      "sha256": "5ea9be2b52e9334537d685a4c7b4cf79b7535fdfcc4bbe8428172af457e2be37",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018206045859-s0001-0000000141823041-0120-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000141823041-0120-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0001/0000/0001/4182/3041/tess2018206045859-s0001-0000000141823041-0120-s_lc.fits",
+      "bytes": 2039040,
+      "sha256": "23be8db226990330e748bc4a958cf649a606f347c3e8656831b64a9037953d65",
+      "matches_original_download": true
+    },
+    {
+      "file": "tess2018234235059-s0002-0000000141823041-0121-s_lc.fits",
+      "retrieval_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000141823041-0121-s_lc.fits",
+      "resolved_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0002/0000/0001/4182/3041/tess2018234235059-s0002-0000000141823041-0121-s_lc.fits",
+      "bytes": 2004480,
+      "sha256": "5fa95bd7b135c06ed8716a0867d0ea935e9a8bce19df569f7c2985793f26bb8d",
+      "matches_original_download": true
+    }
+  ],
+  "interpretation": "Repeated retrieval identity only; does not validate upstream embedded checksum or independently certify original NASA bytes."
+}

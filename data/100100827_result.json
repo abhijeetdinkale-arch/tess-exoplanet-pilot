@@ -1,0 +1,210 @@
+{
+  "tic": 100100827,
+  "role": "control",
+  "name": "WASP-18 b",
+  "n_bins": 3727,
+  "sectors": 1,
+  "period_days": 0.9414894818255184,
+  "epoch_btjd": 1354.4559379779307,
+  "duration_hours": 2.208,
+  "depth_ppm": 9005.756866946935,
+  "depth_snr_white": 511.1275351946253,
+  "odd_even_sigma": 3.066120878057377,
+  "secondary_sigma": -5.253978284151988,
+  "observed_events": 28,
+  "tls_period_days": 0.9410199054876238,
+  "tls_sde": 34.743395323862686,
+  "methods_agree_1pct": true,
+  "two_day_trend_period": 0.9414894818255184,
+  "trend_stable_1pct": true,
+  "sector_tests": [
+    {
+      "sector": 2,
+      "depth": 0.009005756866946935,
+      "error": 1.7619392904586435e-05,
+      "snr": 511.1275351946253
+    }
+  ],
+  "headers": [
+    {
+      "sector": 2,
+      "crowdsap": 0.98724049,
+      "flfrcsap": 0.94842738,
+      "tessmag": 8.82870007,
+      "radius": 1.34658003,
+      "teff": 6226.0
+    }
+  ],
+  "events": [
+    {
+      "epoch": 0,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008931289976888857
+    },
+    {
+      "epoch": 1,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008953398302662285
+    },
+    {
+      "epoch": 2,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.00904964163018096
+    },
+    {
+      "epoch": 3,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008966908109442673
+    },
+    {
+      "epoch": 4,
+      "sector": 2,
+      "points": 14,
+      "depth": 0.0085740797333681
+    },
+    {
+      "epoch": 5,
+      "sector": 2,
+      "points": 12,
+      "depth": 0.009117296366568217
+    },
+    {
+      "epoch": 6,
+      "sector": 2,
+      "points": 14,
+      "depth": 0.008393764936253212
+    },
+    {
+      "epoch": 7,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009155552237631981
+    },
+    {
+      "epoch": 8,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.00899224812549615
+    },
+    {
+      "epoch": 9,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008957721167023647
+    },
+    {
+      "epoch": 10,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009166027747604888
+    },
+    {
+      "epoch": 11,
+      "sector": 2,
+      "points": 14,
+      "depth": 0.008378888422732378
+    },
+    {
+      "epoch": 12,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009011758479856469
+    },
+    {
+      "epoch": 13,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.00904270312603428
+    },
+    {
+      "epoch": 15,
+      "sector": 2,
+      "points": 3,
+      "depth": -0.00032188890493012323
+    },
+    {
+      "epoch": 16,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.00909431965152352
+    },
+    {
+      "epoch": 17,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.0090708009078877
+    },
+    {
+      "epoch": 18,
+      "sector": 2,
+      "points": 14,
+      "depth": 0.008363532534897522
+    },
+    {
+      "epoch": 19,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009230104070766298
+    },
+    {
+      "epoch": 20,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008963361241554946
+    },
+    {
+      "epoch": 21,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009199067792285853
+    },
+    {
+      "epoch": 22,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008983995320069327
+    },
+    {
+      "epoch": 23,
+      "sector": 2,
+      "points": 12,
+      "depth": 0.009109884088922993
+    },
+    {
+      "epoch": 24,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009166789424084332
+    },
+    {
+      "epoch": 25,
+      "sector": 2,
+      "points": 14,
+      "depth": 0.00830733572688036
+    },
+    {
+      "epoch": 26,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009102148096968743
+    },
+    {
+      "epoch": 27,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009361195098826824
+    },
+    {
+      "epoch": 28,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.00922992180985116
+    }
+  ],
+  "triage_pass": false,
+  "status": "known-planet recovery control; not an original candidate"
+}

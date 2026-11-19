@@ -1,0 +1,22 @@
+{
+  "date_local": "2026-11-19",
+  "method": "Indexed web literature screening; not a complete ADS/SIMBAD bibliography or coordinate cross-match",
+  "exact_TIC_queries": [
+    "\"TIC 382581130\" OR \"TIC 260189950\"",
+    "\"TIC 350480967\" OR \"TIC 269794975\"",
+    "\"TIC 350712255\" OR \"TIC 375064476\"",
+    "\"TIC 300162674\" OR \"TIC 141823041\""
+  ],
+  "exact_TIC_result": "No indexed results returned. This does not establish that the stars or signals are unreported.",
+  "alias_queries": [
+    "\"HIP 35228\" planet OR variability OR oscillations",
+    "\"HIP 11177\" planet OR variability OR oscillations",
+    "\"HIP 32011\" exoplanet OR transit",
+    "\"2MASS J06121566-5640453\" planet OR transit"
+  ],
+  "primary_sources_found": [
+    {"url":"https://cdsarc.u-strasbg.fr/ftp/cats/more/HIP/cdroms/docs/vol11sp.pdf", "finding":"Hipparcos spectral-type compilation lists HIP 35228 as F6II: it is not an anonymous unstudied dwarf."},
+    {"url":"https://cdsarc.cds.unistra.fr/ftp/pub/more/HIP/cdroms/docs/vol11u.pdf", "finding":"Hipparcos unsolved-variable compilation includes HIP 11177 as M4III, reinforcing variability concerns. This is not a published transit detection."}
+  ],
+  "originality_status":"Not established for any signal; no compelling original result retained. Alias screening was partial and no exhaustive journal/preprint or coordinate search was performed."
+}

@@ -1,0 +1,1472 @@
+[
+  {
+    "tic": 100100827,
+    "role": "control",
+    "name": "WASP-18 b",
+    "n_bins": 3727,
+    "sectors": 1,
+    "period_days": 0.9414894818255184,
+    "epoch_btjd": 1354.4559379779307,
+    "duration_hours": 2.208,
+    "depth_ppm": 9005.756866946935,
+    "depth_snr_white": 511.1275351946253,
+    "odd_even_sigma": 3.066120878057377,
+    "secondary_sigma": -5.253978284151988,
+    "observed_events": 28,
+    "tls_period_days": 0.9410199054876238,
+    "tls_sde": 34.743395323862686,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 0.9414894818255184,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 2,
+        "depth": 0.009005756866946935,
+        "error": 1.7619392904586435e-05,
+        "snr": 511.1275351946253
+      }
+    ],
+    "headers": [
+      {
+        "sector": 2,
+        "crowdsap": 0.98724049,
+        "flfrcsap": 0.94842738,
+        "tessmag": 8.82870007,
+        "radius": 1.34658003,
+        "teff": 6226.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.008931289976888857
+      },
+      {
+        "epoch": 1,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.008953398302662285
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.00904964163018096
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.008966908109442673
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 14,
+        "depth": 0.0085740797333681
+      },
+      {
+        "epoch": 5,
+        "sector": 2,
+        "points": 12,
+        "depth": 0.009117296366568217
+      },
+      {
+        "epoch": 6,
+        "sector": 2,
+        "points": 14,
+        "depth": 0.008393764936253212
+      },
+      {
+        "epoch": 7,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.009155552237631981
+      },
+      {
+        "epoch": 8,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.00899224812549615
+      },
+      {
+        "epoch": 9,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.008957721167023647
+      },
+      {
+        "epoch": 10,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.009166027747604888
+      },
+      {
+        "epoch": 11,
+        "sector": 2,
+        "points": 14,
+        "depth": 0.008378888422732378
+      },
+      {
+        "epoch": 12,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.009011758479856469
+      },
+      {
+        "epoch": 13,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.00904270312603428
+      },
+      {
+        "epoch": 15,
+        "sector": 2,
+        "points": 3,
+        "depth": -0.00032188890493012323
+      },
+      {
+        "epoch": 16,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.00909431965152352
+      },
+      {
+        "epoch": 17,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.0090708009078877
+      },
+      {
+        "epoch": 18,
+        "sector": 2,
+        "points": 14,
+        "depth": 0.008363532534897522
+      },
+      {
+        "epoch": 19,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.009230104070766298
+      },
+      {
+        "epoch": 20,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.008963361241554946
+      },
+      {
+        "epoch": 21,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.009199067792285853
+      },
+      {
+        "epoch": 22,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.008983995320069327
+      },
+      {
+        "epoch": 23,
+        "sector": 2,
+        "points": 12,
+        "depth": 0.009109884088922993
+      },
+      {
+        "epoch": 24,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.009166789424084332
+      },
+      {
+        "epoch": 25,
+        "sector": 2,
+        "points": 14,
+        "depth": 0.00830733572688036
+      },
+      {
+        "epoch": 26,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.009102148096968743
+      },
+      {
+        "epoch": 27,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.009361195098826824
+      },
+      {
+        "epoch": 28,
+        "sector": 2,
+        "points": 13,
+        "depth": 0.00922992180985116
+      }
+    ],
+    "triage_pass": false,
+    "status": "known-planet recovery control; not an original candidate"
+  },
+  {
+    "tic": 25155310,
+    "role": "control",
+    "name": "WASP-126 b",
+    "n_bins": 7481,
+    "sectors": 2,
+    "period_days": 3.2887236618827163,
+    "epoch_btjd": 1327.5214015330007,
+    "duration_hours": 3.168,
+    "depth_ppm": 6226.0677202427005,
+    "depth_snr_white": 162.83760190035224,
+    "odd_even_sigma": 0.81383050451925,
+    "secondary_sigma": -1.65835973078632,
+    "observed_events": 16,
+    "tls_period_days": 3.289103195358589,
+    "tls_sde": 38.49722873665909,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 3.2887236618827163,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.006255414774345658,
+        "error": 5.421875456491226e-05,
+        "snr": 115.37363453925329
+      },
+      {
+        "sector": 2,
+        "depth": 0.006195857339668542,
+        "error": 5.4285990037685845e-05,
+        "snr": 114.13363439383384
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.97252083,
+        "flfrcsap": 0.88525611,
+        "tessmag": 10.61030006,
+        "radius": 1.24175,
+        "teff": 5675.54003906
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.97241974,
+        "flfrcsap": 0.89915574,
+        "tessmag": 10.61030006,
+        "radius": 1.24175,
+        "teff": 5675.54003906
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 19,
+        "depth": 0.00593911762555388
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 19,
+        "depth": 0.006174171734306455
+      },
+      {
+        "epoch": 2,
+        "sector": 1,
+        "points": 19,
+        "depth": 0.00611261373639016
+      },
+      {
+        "epoch": 3,
+        "sector": 1,
+        "points": 19,
+        "depth": 0.006392471284494716
+      },
+      {
+        "epoch": 4,
+        "sector": 1,
+        "points": 19,
+        "depth": 0.006122690045322732
+      },
+      {
+        "epoch": 5,
+        "sector": 1,
+        "points": 19,
+        "depth": 0.006302029894615924
+      },
+      {
+        "epoch": 6,
+        "sector": 1,
+        "points": 19,
+        "depth": 0.006030542875772094
+      },
+      {
+        "epoch": 7,
+        "sector": 1,
+        "points": 19,
+        "depth": 0.006049958257316801
+      },
+      {
+        "epoch": 9,
+        "sector": 2,
+        "points": 19,
+        "depth": 0.005944066974332141
+      },
+      {
+        "epoch": 10,
+        "sector": 2,
+        "points": 19,
+        "depth": 0.00630704907935864
+      },
+      {
+        "epoch": 11,
+        "sector": 2,
+        "points": 19,
+        "depth": 0.006338978411032148
+      },
+      {
+        "epoch": 12,
+        "sector": 2,
+        "points": 19,
+        "depth": 0.0059516215917555515
+      },
+      {
+        "epoch": 13,
+        "sector": 2,
+        "points": 19,
+        "depth": 0.0060892372338373635
+      },
+      {
+        "epoch": 14,
+        "sector": 2,
+        "points": 18,
+        "depth": 0.006129358861968748
+      },
+      {
+        "epoch": 15,
+        "sector": 2,
+        "points": 19,
+        "depth": 0.006068733955851391
+      },
+      {
+        "epoch": 16,
+        "sector": 2,
+        "points": 19,
+        "depth": 0.006257565144271893
+      }
+    ],
+    "triage_pass": false,
+    "status": "known-planet recovery control; not an original candidate"
+  },
+  {
+    "tic": 382581130,
+    "role": "search",
+    "name": "catalog-screened pilot",
+    "n_bins": 7483,
+    "sectors": 2,
+    "period_days": 10.037145278330922,
+    "epoch_btjd": 1332.3496252683076,
+    "duration_hours": 5.76,
+    "depth_ppm": 111.1230329512436,
+    "depth_snr_white": 11.741494947389446,
+    "odd_even_sigma": 8.459198207816376,
+    "secondary_sigma": -2.5794393153289765,
+    "observed_events": 5,
+    "tls_period_days": 10.04401984348237,
+    "tls_sde": 6.511872671774918,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 10.037145278330922,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 8.324928737701853e-05,
+        "error": 1.3357296833512237e-05,
+        "snr": 6.2324951234259975
+      },
+      {
+        "sector": 2,
+        "depth": 0.00015135568386748233,
+        "error": 1.3427369090552594e-05,
+        "snr": 11.272177211094553
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.9990834,
+        "flfrcsap": 0.97630185,
+        "tessmag": 5.85640001,
+        "radius": 60.86579895,
+        "teff": 3624.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99926317,
+        "flfrcsap": 0.97293574,
+        "tessmag": 5.85640001,
+        "radius": 60.86579895,
+        "teff": 3624.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 9.429950826644884e-05
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.00013799541297909723
+      },
+      {
+        "epoch": 2,
+        "sector": 1,
+        "points": 34,
+        "depth": 8.348410038494514e-06
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.00026762149531178725
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 35,
+        "depth": 2.3356167400678807e-05
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by pilot triage; planetary origin unestablished"
+  },
+  {
+    "tic": 260189950,
+    "role": "search",
+    "name": "catalog-screened pilot",
+    "n_bins": 7480,
+    "sectors": 2,
+    "period_days": 0.8128531306596777,
+    "epoch_btjd": 1325.6095733622906,
+    "duration_hours": 5.76,
+    "depth_ppm": 149.1793885053383,
+    "depth_snr_white": 11.29697777250987,
+    "odd_even_sigma": 2.123242531771127,
+    "secondary_sigma": -12.977615303202485,
+    "observed_events": 67,
+    "tls_period_days": 9.438118736521849,
+    "tls_sde": 7.121009782736144,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 8.718941493241623,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 5.244201081655575e-05,
+        "error": 1.823503411811988e-05,
+        "snr": 2.8758932106655566
+      },
+      {
+        "sector": 2,
+        "depth": 0.0002420761978065844,
+        "error": 1.8506568693805547e-05,
+        "snr": 13.080555440167107
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99483043,
+        "flfrcsap": 0.95099509,
+        "tessmag": 8.10229969,
+        "radius": 9.33607006,
+        "teff": 4996.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99560976,
+        "flfrcsap": 0.95146096,
+        "tessmag": 8.10229969,
+        "radius": 9.33607006,
+        "teff": 4996.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 6.170946153061241e-05
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.00045021820226331943
+      },
+      {
+        "epoch": 2,
+        "sector": 1,
+        "points": 35,
+        "depth": 9.236407199963992e-06
+      },
+      {
+        "epoch": 3,
+        "sector": 1,
+        "points": 35,
+        "depth": -0.00010498618569410034
+      },
+      {
+        "epoch": 4,
+        "sector": 1,
+        "points": 35,
+        "depth": -0.00014335515366559193
+      },
+      {
+        "epoch": 5,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.00017628205070163716
+      },
+      {
+        "epoch": 6,
+        "sector": 1,
+        "points": 35,
+        "depth": -8.697468278451304e-05
+      },
+      {
+        "epoch": 7,
+        "sector": 1,
+        "points": 35,
+        "depth": 6.227186869656176e-05
+      },
+      {
+        "epoch": 8,
+        "sector": 1,
+        "points": 34,
+        "depth": 8.357590452001684e-05
+      },
+      {
+        "epoch": 9,
+        "sector": 1,
+        "points": 34,
+        "depth": -0.00012058130822212298
+      },
+      {
+        "epoch": 10,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.00022946850774763217
+      },
+      {
+        "epoch": 11,
+        "sector": 1,
+        "points": 34,
+        "depth": -9.980289558608746e-05
+      },
+      {
+        "epoch": 12,
+        "sector": 1,
+        "points": 33,
+        "depth": 8.626025891511624e-05
+      },
+      {
+        "epoch": 13,
+        "sector": 1,
+        "points": 34,
+        "depth": -0.00015371829557619954
+      },
+      {
+        "epoch": 14,
+        "sector": 1,
+        "points": 34,
+        "depth": -4.387633193014828e-05
+      },
+      {
+        "epoch": 15,
+        "sector": 1,
+        "points": 33,
+        "depth": 0.00039448150955645467
+      },
+      {
+        "epoch": 16,
+        "sector": 1,
+        "points": 4,
+        "depth": -0.00033083609344863874
+      },
+      {
+        "epoch": 18,
+        "sector": 1,
+        "points": 35,
+        "depth": -0.0001092293958500079
+      },
+      {
+        "epoch": 19,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.000502553696671848
+      },
+      {
+        "epoch": 20,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.00023660940655478857
+      },
+      {
+        "epoch": 21,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.00015732038777571677
+      },
+      {
+        "epoch": 22,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.00037053340291881565
+      },
+      {
+        "epoch": 23,
+        "sector": 1,
+        "points": 35,
+        "depth": -0.00016433666052129148
+      },
+      {
+        "epoch": 24,
+        "sector": 1,
+        "points": 35,
+        "depth": -0.0001619081131825073
+      },
+      {
+        "epoch": 25,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0001411454235193954
+      },
+      {
+        "epoch": 26,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0003093738740220786
+      },
+      {
+        "epoch": 27,
+        "sector": 1,
+        "points": 34,
+        "depth": -0.00011349419729778099
+      },
+      {
+        "epoch": 28,
+        "sector": 1,
+        "points": 21,
+        "depth": -0.00023168102529447232
+      },
+      {
+        "epoch": 29,
+        "sector": 1,
+        "points": 15,
+        "depth": -0.0006954397629870268
+      },
+      {
+        "epoch": 30,
+        "sector": 1,
+        "points": 34,
+        "depth": 2.226411626282676e-05
+      },
+      {
+        "epoch": 31,
+        "sector": 1,
+        "points": 34,
+        "depth": -0.00025281736501492347
+      },
+      {
+        "epoch": 32,
+        "sector": 1,
+        "points": 34,
+        "depth": -9.02059662455379e-06
+      },
+      {
+        "epoch": 33,
+        "sector": 1,
+        "points": 34,
+        "depth": -0.00032886487091698946
+      },
+      {
+        "epoch": 34,
+        "sector": 1,
+        "points": 7,
+        "depth": 3.952452867661549e-05
+      },
+      {
+        "epoch": 35,
+        "sector": 2,
+        "points": 10,
+        "depth": -0.0002406799894205669
+      },
+      {
+        "epoch": 36,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0006682711360183058
+      },
+      {
+        "epoch": 37,
+        "sector": 2,
+        "points": 35,
+        "depth": 4.8073224694134e-05
+      },
+      {
+        "epoch": 38,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.00013834199323070617
+      },
+      {
+        "epoch": 39,
+        "sector": 2,
+        "points": 35,
+        "depth": -3.411253586227403e-05
+      },
+      {
+        "epoch": 40,
+        "sector": 2,
+        "points": 35,
+        "depth": -0.0001520920581261631
+      },
+      {
+        "epoch": 41,
+        "sector": 2,
+        "points": 35,
+        "depth": 2.7932608403058445e-05
+      },
+      {
+        "epoch": 42,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0003401003848860773
+      },
+      {
+        "epoch": 43,
+        "sector": 2,
+        "points": 35,
+        "depth": 4.36723048544696e-05
+      },
+      {
+        "epoch": 44,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.00032423348391497075
+      },
+      {
+        "epoch": 45,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.00010592464793679479
+      },
+      {
+        "epoch": 46,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0002844690962621188
+      },
+      {
+        "epoch": 47,
+        "sector": 2,
+        "points": 35,
+        "depth": 8.27926565621917e-05
+      },
+      {
+        "epoch": 48,
+        "sector": 2,
+        "points": 34,
+        "depth": -0.00013378455334711603
+      },
+      {
+        "epoch": 49,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0003476797365220552
+      },
+      {
+        "epoch": 50,
+        "sector": 2,
+        "points": 34,
+        "depth": -0.00041899722959271024
+      },
+      {
+        "epoch": 51,
+        "sector": 2,
+        "points": 30,
+        "depth": 2.879383717691031e-05
+      },
+      {
+        "epoch": 53,
+        "sector": 2,
+        "points": 30,
+        "depth": 0.00029525538683150554
+      },
+      {
+        "epoch": 54,
+        "sector": 2,
+        "points": 34,
+        "depth": -8.291621737877009e-06
+      },
+      {
+        "epoch": 55,
+        "sector": 2,
+        "points": 34,
+        "depth": 4.295057064185315e-05
+      },
+      {
+        "epoch": 56,
+        "sector": 2,
+        "points": 33,
+        "depth": 9.57142244917275e-06
+      },
+      {
+        "epoch": 57,
+        "sector": 2,
+        "points": 35,
+        "depth": 2.6666683341836084e-05
+      },
+      {
+        "epoch": 58,
+        "sector": 2,
+        "points": 35,
+        "depth": 8.364093511270543e-05
+      },
+      {
+        "epoch": 59,
+        "sector": 2,
+        "points": 34,
+        "depth": 6.610689747665877e-05
+      },
+      {
+        "epoch": 60,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0003205324170847401
+      },
+      {
+        "epoch": 61,
+        "sector": 2,
+        "points": 35,
+        "depth": 4.6102970548855815e-05
+      },
+      {
+        "epoch": 62,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0004787159026323762
+      },
+      {
+        "epoch": 63,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.00029587149063536877
+      },
+      {
+        "epoch": 64,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0002667495529048436
+      },
+      {
+        "epoch": 65,
+        "sector": 2,
+        "points": 35,
+        "depth": -3.812261721169996e-05
+      },
+      {
+        "epoch": 66,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.00012659795787639538
+      },
+      {
+        "epoch": 67,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.00016693357587915791
+      },
+      {
+        "epoch": 68,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.00023466875187905245
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by pilot triage; planetary origin unestablished"
+  },
+  {
+    "tic": 350480967,
+    "role": "search",
+    "name": "catalog-screened pilot",
+    "n_bins": 7272,
+    "sectors": 2,
+    "period_days": 7.085508528572504,
+    "epoch_btjd": 1331.7817749389772,
+    "duration_hours": 5.76,
+    "depth_ppm": 356.32524307804835,
+    "depth_snr_white": 8.775324897136683,
+    "odd_even_sigma": 11.473928056670099,
+    "secondary_sigma": -2.25002559044407,
+    "observed_events": 7,
+    "tls_period_days": 9.438164885583253,
+    "tls_sde": 5.471333474458557,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 5.67022472767688,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.00033180830103862746,
+        "error": 5.838922451656314e-05,
+        "snr": 5.682697514581721
+      },
+      {
+        "sector": 2,
+        "depth": 0.0003766446454550598,
+        "error": 5.420949096673012e-05,
+        "snr": 6.947946544752046
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.57791883,
+        "flfrcsap": 0.95343691,
+        "tessmag": 9.71730042,
+        "radius": null,
+        "teff": 5847.20019531
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.57805729,
+        "flfrcsap": 0.94769132,
+        "tessmag": 9.71730042,
+        "radius": null,
+        "teff": 5847.20019531
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 34,
+        "depth": -4.909481305070962e-05
+      },
+      {
+        "epoch": 2,
+        "sector": 1,
+        "points": 35,
+        "depth": 3.177315901758959e-05
+      },
+      {
+        "epoch": 3,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.0008865682542146258
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 35,
+        "depth": -5.9633610637321866e-05
+      },
+      {
+        "epoch": 5,
+        "sector": 2,
+        "points": 10,
+        "depth": 0.00045021441377079974
+      },
+      {
+        "epoch": 6,
+        "sector": 2,
+        "points": 34,
+        "depth": 3.6250413843808005e-05
+      },
+      {
+        "epoch": 7,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0011528302270972235
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by pilot triage; planetary origin unestablished"
+  },
+  {
+    "tic": 269794975,
+    "role": "search",
+    "name": "catalog-screened pilot",
+    "n_bins": 7484,
+    "sectors": 2,
+    "period_days": 5.969322976597048,
+    "epoch_btjd": 1330.5104808118426,
+    "duration_hours": 4.32,
+    "depth_ppm": 196.7194375077641,
+    "depth_snr_white": 6.412344949960716,
+    "odd_even_sigma": 1.3634573939418704,
+    "secondary_sigma": -0.18394275279749675,
+    "observed_events": 9,
+    "tls_period_days": 6.955659283333081,
+    "tls_sde": 5.918605357920753,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 8.588620105121345,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.00016381977943880077,
+        "error": 4.819796223548332e-05,
+        "snr": 3.3988943067430495
+      },
+      {
+        "sector": 2,
+        "depth": 0.00022035245839180373,
+        "error": 3.967717947275309e-05,
+        "snr": 5.55363212103126
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99312496,
+        "flfrcsap": 0.91660607,
+        "tessmag": 9.95559978,
+        "radius": 1.32312,
+        "teff": 5853.10009766
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99439555,
+        "flfrcsap": 0.91938376,
+        "tessmag": 9.95559978,
+        "radius": 1.32312,
+        "teff": 5853.10009766
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 26,
+        "depth": 5.988241135079786e-05
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 26,
+        "depth": 0.00013437825194262398
+      },
+      {
+        "epoch": 2,
+        "sector": 1,
+        "points": 26,
+        "depth": 0.00013834315999949887
+      },
+      {
+        "epoch": 3,
+        "sector": 1,
+        "points": 19,
+        "depth": 0.0002453301377413064
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 26,
+        "depth": 0.00011199033272102366
+      },
+      {
+        "epoch": 5,
+        "sector": 2,
+        "points": 26,
+        "depth": -4.385631412451296e-05
+      },
+      {
+        "epoch": 6,
+        "sector": 2,
+        "points": 26,
+        "depth": 0.000551549231958659
+      },
+      {
+        "epoch": 7,
+        "sector": 2,
+        "points": 26,
+        "depth": 0.0001859405898906319
+      },
+      {
+        "epoch": 8,
+        "sector": 2,
+        "points": 26,
+        "depth": 0.00017073724920879663
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by pilot triage; planetary origin unestablished"
+  },
+  {
+    "tic": 350712255,
+    "role": "search",
+    "name": "catalog-screened pilot",
+    "n_bins": 7204,
+    "sectors": 2,
+    "period_days": 11.502467139547782,
+    "epoch_btjd": 1334.169895494585,
+    "duration_hours": 5.76,
+    "depth_ppm": 4528.96202514641,
+    "depth_snr_white": 7.22855803800356,
+    "odd_even_sigma": 5.1127200533773145,
+    "secondary_sigma": 0.9635848471377755,
+    "observed_events": 5,
+    "tls_period_days": 7.402870783544405,
+    "tls_sde": 6.205287128584068,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 11.370029772063145,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0037698075945673537,
+        "error": 0.0009618270155165154,
+        "snr": 3.91942369443939
+      },
+      {
+        "sector": 2,
+        "depth": 0.004830720955414258,
+        "error": 0.0006741017297907328,
+        "snr": 7.166160153474017
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.90947223,
+        "flfrcsap": 0.64598095,
+        "tessmag": 14.15009975,
+        "radius": 0.31168801,
+        "teff": 3223.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.90394479,
+        "flfrcsap": 0.73894393,
+        "tessmag": 14.15009975,
+        "radius": 0.31168801,
+        "teff": 3223.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.002770238848583295
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.003644318575008354
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0007410186550531606
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "points": 28,
+        "depth": 0.011427663365105922
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0023536556963201782
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by pilot triage; planetary origin unestablished"
+  },
+  {
+    "tic": 375064476,
+    "role": "search",
+    "name": "catalog-screened pilot",
+    "n_bins": 7484,
+    "sectors": 2,
+    "period_days": 11.389352181546336,
+    "epoch_btjd": 1325.4867967274902,
+    "duration_hours": 5.76,
+    "depth_ppm": 99.88424604323586,
+    "depth_snr_white": 7.408398031290153,
+    "odd_even_sigma": 4.627258582227406,
+    "secondary_sigma": 0.6435134839430503,
+    "observed_events": 5,
+    "tls_period_days": 11.386206108327038,
+    "tls_sde": 7.1569381207362985,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 3.5498093536558484,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.00013444091869729835,
+        "error": 1.9009636040581583e-05,
+        "snr": 7.072251063107953
+      },
+      {
+        "sector": 2,
+        "depth": 5.6486673603917126e-05,
+        "error": 1.921226843758538e-05,
+        "snr": 2.9401355590790628
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99811882,
+        "flfrcsap": 0.95785451,
+        "tessmag": 7.7414999,
+        "radius": 1.42721999,
+        "teff": 6011.95996094
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99817389,
+        "flfrcsap": 0.95602393,
+        "tessmag": 7.7414999,
+        "radius": 1.42721999,
+        "teff": 6011.95996094
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.00023051308175958685
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 35,
+        "depth": 4.7375560072726586e-06
+      },
+      {
+        "epoch": 2,
+        "sector": 1,
+        "points": 24,
+        "depth": 0.00014546496138778675
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "points": 34,
+        "depth": 3.563485501523189e-05
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 33,
+        "depth": 5.049224781938921e-05
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by pilot triage; planetary origin unestablished"
+  },
+  {
+    "tic": 300162674,
+    "role": "search",
+    "name": "catalog-screened pilot",
+    "n_bins": 7335,
+    "sectors": 2,
+    "period_days": 9.126861304811877,
+    "epoch_btjd": 1329.6270216640962,
+    "duration_hours": 5.76,
+    "depth_ppm": 243.42894812312554,
+    "depth_snr_white": 24.33456800258236,
+    "odd_even_sigma": 11.44337658698501,
+    "secondary_sigma": 1.704412904567201,
+    "observed_events": 5,
+    "tls_period_days": 9.113328905133674,
+    "tls_sde": 10.697828792650691,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 5.179970762411485,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0002344044990176819,
+        "error": 1.5004168913070938e-05,
+        "snr": 15.62262464357353
+      },
+      {
+        "sector": 2,
+        "depth": 0.00025179773987848986,
+        "error": 1.3696467575319384e-05,
+        "snr": 18.384137259757523
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99415648,
+        "flfrcsap": 0.98826659,
+        "tessmag": 3.29970002,
+        "radius": 33.36849976,
+        "teff": 5655.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.9989078,
+        "flfrcsap": 0.98750919,
+        "tessmag": 3.29970002,
+        "radius": 33.36849976,
+        "teff": 5655.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.00019629352452854576
+      },
+      {
+        "epoch": 2,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.0002614914788851008
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "points": 35,
+        "depth": 3.544027558388674e-05
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0005317040060018874
+      },
+      {
+        "epoch": 5,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.00015812465339615223
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by pilot triage; planetary origin unestablished"
+  },
+  {
+    "tic": 141823041,
+    "role": "search",
+    "name": "catalog-screened pilot",
+    "n_bins": 7484,
+    "sectors": 2,
+    "period_days": 7.754044005174294,
+    "epoch_btjd": 1329.9219551559665,
+    "duration_hours": 4.32,
+    "depth_ppm": 272.4442346508926,
+    "depth_snr_white": 8.963416808903203,
+    "odd_even_sigma": 5.868888438363049,
+    "secondary_sigma": -0.5242987709134886,
+    "observed_events": 7,
+    "tls_period_days": 11.09271467950449,
+    "tls_sde": 7.35242972018226,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 7.751000800080897,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0001561770312427102,
+        "error": 4.0856634387609816e-05,
+        "snr": 3.822562322707434
+      },
+      {
+        "sector": 2,
+        "depth": 0.0003999625735388035,
+        "error": 4.517592373497717e-05,
+        "snr": 8.853445385758322
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.49296907,
+        "flfrcsap": 0.96563989,
+        "tessmag": 8.1420002,
+        "radius": null,
+        "teff": null
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.49194461,
+        "flfrcsap": 0.96835804,
+        "tessmag": 8.1420002,
+        "radius": null,
+        "teff": null
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 26,
+        "depth": 1.8338607831958065e-05
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 26,
+        "depth": 0.00012323065695318824
+      },
+      {
+        "epoch": 2,
+        "sector": 1,
+        "points": 26,
+        "depth": 0.00012832992273625887
+      },
+      {
+        "epoch": 3,
+        "sector": 1,
+        "points": 12,
+        "depth": 0.00040173577570268293
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 26,
+        "depth": 0.0001538683771585836
+      },
+      {
+        "epoch": 5,
+        "sector": 2,
+        "points": 26,
+        "depth": 0.0008258251694770458
+      },
+      {
+        "epoch": 6,
+        "sector": 2,
+        "points": 26,
+        "depth": 8.981512969730154e-05
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by pilot triage; planetary origin unestablished"
+  }
+]

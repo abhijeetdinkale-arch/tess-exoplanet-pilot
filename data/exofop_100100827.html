@@ -1,0 +1,2960 @@
+<html lang="en-US">
+<head>
+<title>ExoFOP TIC 100100827</title>
+<link rel="stylesheet" type="text/css" href="bootstrap3/css/bootstrap.css">
+<link rel="stylesheet" href="fontawesome-5.13.0/css/all.css" >
+<link rel="stylesheet" type="text/css" href="style.css?id=5567889"> <!-- to prevent cache -->
+
+<link rel="stylesheet" type="text/css" href="tooltipster/dist/css/tooltipster.bundle.min.css" />
+<link rel="stylesheet" type="text/css" href="tooltipster/dist/css/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-light.min.css" />
+<link rel="stylesheet" type="text/css" href="tooltipster/dist/css/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-punk.min.css" />
+
+<link rel="icon" href="images/favicon.png">
+<!--
+<script defer src="https://use.fontawesome.com/releases/v5.2.0/js/all.js" integrity="sha384-4oV5EgaV02iISL2ban6c/RmotsABqE4yZxZLcYMAdG7FAPsyHYAPpywE9PJo+Khy" crossorigin="anonymous"></script>
+-->
+
+<!-- ag-Grid enterprise version -->
+<!-- if point at v27.0.1 full width rows don't work -->
+<!--
+<script src="https://unpkg.com/ag-grid-enterprise/dist/ag-grid-enterprise.min.noStyle.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/ag-grid-enterprise/dist/styles/ag-grid.css">
+<link rel="stylesheet" href="https://unpkg.com/ag-grid-enterprise/dist/styles/ag-theme-balham.css">
+-->
+
+<!-- ag-Grid enterprise local files (v28) -->
+<script src="aggrid/ag-grid-enterprise.min.noStyle_v28.js"></script>
+<link rel="stylesheet" href="aggrid/ag-grid_v28.css">
+<link rel="stylesheet" href="aggrid/ag-theme-balham_v28.css">
+
+<script>
+agGrid.LicenseManager.setLicenseKey("Using_this_{AG_Grid}_Enterprise_key_{AG-098066}_in_excess_of_the_licence_granted_is_not_permitted___Please_report_misuse_to_legal@ag-grid.com___For_help_with_changing_this_key_please_contact_info@ag-grid.com___{California_Institute_of_Technology}_is_granted_a_{Multiple_Applications}_Developer_License_for_{2}_Front-End_JavaScript_developers___All_Front-End_JavaScript_developers_need_to_be_licensed_in_addition_to_the_ones_working_with_{AG_Grid}_Enterprise___This_key_has_been_granted_a_Deployment_License_Add-on_for_{2}_Production_Environments___This_key_works_with_{AG_Grid}_Enterprise_versions_released_before_{21_April_2027}____[v3]_[01]_MTgwODI2MjAwMDAwMA==edb652cf6925a39df030cfeffce13e3f");
+</script>
+
+<script src="jquery.js"></script>
+<script src="jquery-ui.js"></script>
+<script src="bootstrap3/js/bootstrap.js"></script>
+<script src="tooltipster/dist/js/tooltipster.bundle.min.js"></script>
+<script src="customTooltip.js"></script>
+<script src="customCellRender.js"></script>
+
+<script>
+
+$(document).ready(function() {
+
+//
+// smooth scrolling to anchors
+//
+$('a[href*="#"]')
+  .not('[href="#"]')
+  .not('[href="#0"]')
+  .click(function(event) {
+    // On-page links
+    if (
+      location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') 
+      && 
+      location.hostname == this.hostname
+    ) {
+      // Figure out element to scroll to
+      var target = $(this.hash);
+      target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+      // Does a scroll target exist?
+      if (target.length) {
+        // Only prevent default if animation is actually gonna happen
+        event.preventDefault();
+        $('html, body').animate({
+          scrollTop: target.offset().top
+        }, 1000, function() {
+          // Callback after animation
+          // Must change focus!
+          var $target = $(target);
+          $target.focus();
+          if ($target.is(":focus")) { // Checking if the target was focused
+            return false;
+          } else {
+            $target.attr('tabindex','-1'); // Adding tabindex for elements not focusable
+            $target.focus(); // Set focus again
+          };
+        });
+      }
+    }
+  });
+
+
+   $('.tooltipster').tooltipster({
+     theme: 'tooltipster-punk',
+     trigger: 'custom',
+     delay: 0,
+	 side: 'bottom',
+	 distance: 3
+    });
+
+	// trigger tooltip on focus as well as hover (added for accessibility)
+	//
+	$('.tooltipster').on('mouseenter focus', function () {
+		$(this).tooltipster('open');
+	});
+
+	$('.tooltipster').on('mouseleave blur', function () {
+		$(this).tooltipster('close');
+	});
+
+   $('.tooltipster2').tooltipster({
+     contentAsHTML: 'true',
+     theme: 'tooltipster-punk',
+     maxWidth: 300,
+     trigger: 'hover',
+     delay: 0,
+	 side: 'top'
+    });
+
+
+  // thumbnail popover previews (moved to onGridReady in target.php)
+  //$('.myPop').popover({'html': 'true', 'trigger': 'hover'});
+
+});
+
+function goToNewPage() {
+  var url = document.getElementById('list').value;
+  if (url != 'none') window.location = url;   
+}
+
+// scroll to top
+window.onscroll = function() {
+    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+		
+        document.getElementById("scrollBtn").style.display = "block";
+		// hide button after 5 seconds
+		//var scrBut = document.getElementById("scrollBtn");
+		//setTimeout(function(){hide(scrBut);}, 5000);
+		//function hide(element){
+		//	element.style.display="none";
+		//}
+
+    	} else {
+        document.getElementById("scrollBtn").style.display = "none";
+    	}
+}
+
+// When the user clicks on the button, scroll to the top of the document
+function topFunction() {
+    document.body.scrollTo({top:0, behavior: 'smooth'}); // For Chrome, Safari and Opera 
+    document.documentElement.scrollTo({top:0, behavior: 'smooth'}); // For IE and Firefox
+}
+    
+</script>
+    
+</head>
+
+<body topmargin=0 leftmargin=0 marginwidth=0 marginheight=0>
+
+<a name="top"></a>
+
+<table width=100% cellspacing=0 cellpadding=0 border=0>
+<tr>
+<td bgcolor=#000000 height=50>
+<a href="/tess"><img src="/tess/images/exofop-logo.png" class="logo" alt="exofop" align="middle" width="65" height="40"></a>
+<a href="/gfop"><img src="/images/gfop-logo.png" class="logo" alt="gfop" align="middle" height="28"></a>
+</td><td bgcolor=#000000 align=right>
+
+<div class="headright">
+</div>
+
+
+<a class="top2" href="news.php">News</a>
+
+<a class="top2" href="help.php">Help</a>
+
+<a class="top2" href="login.php?ref=%2Ftess%2Ftarget.php%3Fid%3D100100827">Login</a></td>
+</tr>
+
+</table>
+
+<div class="overview_header0">
+
+	<div class="overview_tid">TIC 100100827	
+	
+	<span class="badge-over badge-tess2"><img src="images/tess_xmas.png" class="img-kepk2"> &nbsp;TOI-185	
+	</div>
+
+	<a target="_blank" href="edit_obsnotes.php?id=100100827" aria-label="Go to Observing Notes">
+	<span class="overview_obsnotes obsnotes">
+	<span class="tooltipster" title="Go to Observing Notes" tabindex="0">
+	<i class="fa fa-comments"></i>
+    <div class="count" role="status">3</div>
+	</span>
+	</span>
+	</a>
+
+	<a target="_blank" href="view_changelog.php?id=100100827&showbulk=on" aria-label="Go to Change Log">
+	<span class="overview_obsnotes">
+	<span class="tooltipster" title="Go to Change Log" tabindex="0">
+	<i class="fa fa-user-edit"></i>
+    <div class="count" role="status">29</div>
+	</span>
+	</span>
+	</a>
+
+
+
+</div>
+
+
+<div class="overview_header">
+
+
+<span class="wide6">
+<span class="fa-stack" style="vertical-align: top;">
+  <i class="fas fa-circle fa-stack-2x purple-dot"></i>
+  <i class="fas fa-info fa-stack-1x fa-inverse"></i>
+</span>
+<span class="purple-text">Basic Information</span>
+
+
+<ul>
+<li>Star Name(s): TIC 100100827, 1SWASP J013725.03-454040.3, 2MASS J01372503-4540404, APASS 22141898, CD-46 449, CPD-46 168, Gaia DR2 4955371367334610048, Gaia DR3 4955371367334610048, HD 10069, HIP 7562, SAO 215585, TOI-185, TYC 8040-00072-1, UCAC4 222-001504, WASP-18, WASP-18 A, WISE J013725.05-454040.1</li>
+
+<li>Confirmed Planet(s):
+WASP-18 b</li>
+
+
+<li>
+TESS mag: 8.8287 &plusmn; 0.006 | 
+K mag: 8.131 &plusmn; 0.027</li>
+
+
+<li>TIC Contamination Ratio: 0.002438</li>
+
+
+</ul>
+
+</span>
+
+
+
+<span class="wide7">
+
+<span class="fa-stack" style="vertical-align: top;">
+  <i class="fas fa-circle fa-stack-2x purple-dot"></i>
+  <i class="fas fa-info fa-stack-1x fa-inverse"></i>
+</span>
+<span class="purple-text">TOI Summary</span>
+
+	
+<table class="toitable">
+	<tr>
+		<th width=33%>TOI</th>
+		<th width=33%>Period<br>(days)</th>
+		<th width=34%>Radius<br>(R<sub>&oplus;</sub>)</th>
+	</tr>
+
+<tr><td>185.01</td><td>0.941</td><td>15.342</td></tr>
+</table>
+
+</span>
+
+
+
+<span class="wide8">
+<span class="fa-stack" style="vertical-align: top;">
+  <i class="fas fa-circle fa-stack-2x purple-dot"></i>
+  <i class="fas fa-globe fa-stack-1x fa-inverse"></i>
+</span>
+<span class="purple-text">Coordinates</span>
+
+
+<ul>
+<li>RA/Dec (ICRS, epoch 2015.5):
+01:37:25.07&nbsp-45:40:40.06 (24.354462&deg-45.677794&deg;)</li>
+
+<li>Galactic Long/Lat:
+279.71
+-69.32145</li>
+
+<li>Ecliptic Long/Lat:
+358.1797
+-50.44354
+</li>
+
+<li>Proper Motion (mas/yr):
+
+	<table border=0 class="inline-table">
+	<tr>
+	<td>RA: </td>
+	<td>25.2428</td>
+	<td>&nbsp;Dec: </td>
+	<td>20.5972</td>
+	</tr>
+	<tr>
+	<td>&nbsp;</td>
+	<td><div class="error">&plusmn; 0.030314</div></td>
+	<td>&nbsp;</td>
+	<td><div class="error">&plusmn; 0.033899</div></td>
+	</tr>
+	</table>
+
+</li>
+
+</ul>
+
+</span>
+
+<span class="wide9">
+
+<span class="fa-stack" style="vertical-align: top;">
+  <i class="fas fa-circle fa-stack-2x purple-dot"></i>
+  <i class="fas fa-download fa-stack-1x fa-inverse"></i>
+</span>
+<span class="purple-text">Downloads</span>
+
+
+<ul>
+<li>Download 8 nearby TIC targets within 1 arcmin:
+<a class="over" target="nearby1" href="download_nearbytarget.php?id=100100827&output=csv">csv</a> &middot;
+<a class="over" target="nearby2" href="download_nearbytarget.php?id=100100827&output=pipe">pipe</a> &middot;
+<a class="over" target="nearby3" href="download_nearbytarget.php?id=100100827&output=text">text</a> &middot;
+<a class="over" target="nearby4" href="nearbytarget.php?id=100100827">view</a>
+
+
+
+<li>Download Gaia DR3 targets within 1 arcmin:
+<a class="over" target="gaia" href="https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+source_id,phot_g_mean_mag,ra,dec,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,ruwe,non_single_star+FROM+gaiadr3.gaia_source+WHERE+CONTAINS(POINT('ICRS',gaiadr3.gaia_source.ra,gaiadr3.gaia_source.dec),CIRCLE('ICRS',24.3544618446222,-45.6777936827283,0.0167))=1">JSON</a>
+</li>
+
+
+
+
+<li>Download this page: 
+<a class="over" target="downjson" href="target.php?id=100100827&json">JSON</a> 
+<!--&middot;
+<a class="over" target="down_stellar" href="download_stellar.php?id=100100827">Stellar parameters</a>
+&middot;
+<a class="over" target="down_planet" href="download_planet.php?id=100100827">Planet parameters</a>
+-->
+
+<li>Download 24 Files: 
+<a class="over" target="dfiles1" href="download_files.php?id=100100827">tar</a> &middot;
+<a class="over" target="dfiles2" href="download_files_zip.php?id=100100827">zip</a> &middot;
+
+File List: 
+<a class="over" target="dfiles1" href="download_filelist.php?id=100100827&output=csv">csv</a> &middot;
+<a class="over" target="dfiles2" href="download_filelist.php?id=100100827">pipe</a> 
+
+</ul>
+</span>
+
+
+<span class="wide9">
+
+<span class="fa-stack" style="vertical-align: top;">
+  <i class="fas fa-circle fa-stack-2x purple-dot"></i>
+  <i class="fas fa-link fa-stack-1x fa-inverse"></i>
+</span>
+<span class="purple-text">External Links</span>
+
+<ul>
+
+<li>
+<label for="exoarch">NASA Exoplanet Archive:</label>
+<select id="exoarch" name="exoarch" onChange="window.open(this.value, '_blank');">
+<option value="" selected="true" disabled="disabled">select</option><option value="https://exoplanetarchive.ipac.caltech.edu/overview/TIC100100827">Overview: TIC 100100827</option><option value="https://exoplanetarchive.ipac.caltech.edu/cgi-bin/TransitView/nph-visibletbls?dataset=transits&getParams=1&sname=TOI-185.01">Transit service: TOI 185.01</option><option value="https://exoplanetarchive.ipac.caltech.edu/cgi-bin/Inventory/nph-Inventory?locstr=01:37:25.07-45:40:40.06&radius=5">Inventory search</option></select>
+
+	
+<li>
+<a class="over" target="irsafinding" 
+href="https://irsa.ipac.caltech.edu/applications/finderchart/servlet/api?mode=getResult&locstr=24.3544618446222+-45.6777936827283&subsetsize=5&survey=DSS%2CSDSS%2C2MASS%2CWISE">IRSA Finding Chart</a>
+&middot;
+<a class="over" target="swarthmorefinding"
+href="https://astro.swarthmore.edu/transits/aladin.html?name=TIC+100100827">Swarthmore Finding Chart</a>
+&middot;
+<a class="over" target="simbad" 
+href="https://simbad.u-strasbg.fr/simbad/sim-coo?Coord=24.3544618446222+-45.6777936827283&Radius=2&Radius.unit=arcmin">
+SIMBAD</a>
+&middot;
+
+<a class="over" target="mast" href="
+https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMDB%22%2C%22inputText%22%3A%22TIC%20100100827%22%2C%22paramsService%22%3A%22Mast.Caom.Cone%22%2C%22title%22%3A%22MAST%3A%20TIC%20100100827%22%2C%22columns%22%3A%22*%22%2C%22caomVersion%22%3Anull%7D">
+MAST</a>
+&middot;
+
+
+<a class="over" target="koa" href="https://koa.ipac.caltech.edu/cgi-bin/bgServices/nph-bgExec?bgApp=/KOA/nph-KOA&instrument_de=deimos&instrument_es=esi&instrument_hi=hires&instrument_lr=lris&instrument_lw=lws&instrument_mf=mosfire&instrument_n1=nirc&instrument_n2=nirc2&instrument_ns=nirspec&instrument_os=osiris&filetype=science&calibassoc=assoc&locstr=279.71+-69.32145+ga&regSize=30&resolver=ned&radunits=arcsec&spt_obj=spatial&single_multiple=single">KOA</a>
+</li>
+
+<li>exo.MAST (candidate): <a class="over" target="exomast" href="https://exo.mast.stsci.edu/exomast_planet.html?planet=TOI-185.01">TOI-185.01</a><li>exo.MAST: <a class="over" target="exomast" href="https://exo.mast.stsci.edu/exomast_planet.html?planet=WASP-18 b">WASP-18 b</a><li>exoplanets.eu: <a class="over" target="exoplaeu" href="https://exoplanet.eu/catalog/WASP-18_b">WASP-18 b</a><li>Search the <a class="over" target="tebc" 
+href="https://tessebs.villanova.edu/100100827">TESS EB Catalog</a> &middot; <a class="over" target="wtv" href="https://heasarc.gsfc.nasa.gov/wsgi-scripts/TESS/TESS-point_Web_Tool/TESS-point_Web_Tool/wtv_v2.0.py/TICID_result/ticid=100100827">TESS Web Visibility Tool</a>
+
+
+</ul>
+</span>
+
+
+</div>  
+
+
+<!-- end header -->
+
+<!-- start navbar -->
+
+<div class="navbar0 sticky0">
+
+    <a href="#tois">TOIs <span class="super">1</span></a>
+    <a href="#ctois">CTOIs <span class="super">0</span></a>
+    <a href="#planets">Planet Params <span class="super">7</span></a>
+    <a href="#stellar">Stellar Params <span class="super">4</span></a>
+    <a href="#stellarcomp">Stellar Companions <span class="super">1</span></a>
+    <a href="#magnitudes">Magnitudes <span class="super">11</span></a>
+    <a href="#imaging">Imaging <span class="super">1</span></a>
+    <a href="#spect">Spectroscopy <span class="super">5</span></a>
+    <a href="#tseries">Time Series <span class="super">2</span></a>
+    <a href="#files">Files <span class="super">24</span></a>
+	<a href="edit_obsnotes.php?id=100100827" target="_blank">Observing Notes <span class="super">3</span></a>
+	
+</div>
+
+<!-- end navbar -->
+
+<!-- start ag-grids -->
+
+
+<a name="tois" class="sticky_anchor"></a>
+
+<div class="grid_header">TOIs <span class="grid_badge">1</span>
+
+<button class="myButt5" onClick="window.open('Supplementary_ExoFOP_Calculations.pdf','_blank');
+return false;"><i class="fa fa-question" aria-hidden="true"></i> Supplementary ExoFOP Calculations</button>
+
+</div>
+
+<div id="myGrid1" class="ag-theme-balham grid-width"></div>
+
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs = [
+	{
+		headerName: "TOI", 
+		field: "toi",
+		filter: "agTextColumnFilter", 
+		width: 150,
+		pinned: 'left', 
+		lockPosition: true
+	},
+	{
+		headerName: "TIC", 
+		field: "ctoi",
+		filter: "agNumberColumnFilter", 
+    	width: 150,
+		pinned: 'left', 
+		lockPosition: true
+	},
+        {
+                headerName: "Discovery Data Source",
+                field: "discovery",
+                filter: "agTextColumnFilter",
+                width: 150,
+                pinned: 'left',
+                lockPosition: true,
+                headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+                        '&nbsp;<span class="tooltipster2" title="Discovery Data Source: TESS, NGTS, KPF, etc.">' +
+                        '<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+                        '<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+                        '<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+                }
+        },
+	{
+		headerName: "Master priority", 
+		field: "pri_m",
+		filter: "agNumberColumnFilter",
+		width: 170,
+
+		//headerTooltip: '1=high, 5=low',
+		//tooltipShowDelay: 0,
+		//cellRenderer: 'MastPriCellRender'  //applies to cells, not header
+		
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="All priorities (except SG3): 1=high, 5=low">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}
+	},
+	{
+		headerName: "SG1A priority", 
+		field: "pri_1a",
+		filter: "agNumberColumnFilter",
+                hide: true,
+		width: 150,		
+	},
+	{
+		headerName: "SG1B priority", 
+		field: "pri_1b",
+		filter: "agNumberColumnFilter",		
+		width: 150,
+	},
+	{
+		headerName: "SG2 priority", 
+		field: "pri_2",
+		filter: "agNumberColumnFilter",
+		width: 150,		
+	},
+	{
+		headerName: "SG3 priority", 
+		field: "pri_3",
+		filter: "agNumberColumnFilter",	
+		width: 150,			
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="1=No Obs, 2=AO only, 3=Spkle only, 4=AO & Spkle or CP, 5=KP or FP or FA">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}
+	},
+	{
+		headerName: "SG4 priority", 
+		field: "pri_4",
+		filter: "agNumberColumnFilter",	
+		width: 150,	
+	},
+	{
+		headerName: "SG5 priority", 
+		field: "pri_5",
+		filter: "agNumberColumnFilter",
+		width: 150,			
+	},
+	
+	
+	{
+		headerName: "ESM", 
+		field: "esm",
+		filter: "agNumberColumnFilter",
+		width: 120,				
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="Emission Spectroscopy Metric">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}
+	},
+	{
+		headerName: "TSM", 
+		field: "tsm",
+		filter: "agNumberColumnFilter",
+		width: 120,				
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="Transmission Spectroscopy Metric">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}
+	},
+	{
+		headerName: "Predicted Mass (M_Earth)", 
+		field: "predicted_mass",
+		filter: "agNumberColumnFilter",
+		width: 160,				
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="Chen & Kipping (2017) Predicted Mass">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}
+	},
+
+	{
+		headerName: "Predicted RV Semi-amplitude (m/s)", 
+		field: "predicted_rv",
+		filter: "agNumberColumnFilter",
+		width: 160,				
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="Predicted Radial Velocity Semi-amplitude">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}
+	},
+	{
+		headerName: "TESS Disposition", 
+		field: "disp_tess",
+		filter: "agTextColumnFilter",	
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="CP = confirmed planet<br />\nEB = eclipsing binary<br />\nIS = instrument noise<br />\nKP = known planet<br />\nO = other<br />\nPC = planet candidate<br />\nV = stellar variability">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}
+	},
+	{
+		headerName: "TFOPWG Disposition", 
+		field: "disp_tfop",
+		filter: "agTextColumnFilter",
+		headerComponentParams: {
+            template:
+			'<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="APC = ambiguous planetary candidate<br />\nCP = confirmed planet<br />\nFA = false alarm<br />\nFP = false positive<br />\nKP = known planet<br />\nPC = planetary candidate">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+		}		
+	},
+
+	{
+		
+			headerName: "View TFOPWG Disposition", 
+		
+		field: "editdisp",
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: 'DispCellRender'
+	},
+
+	{
+		headerName: "Pipeline Signal ID", 
+		field: "signal",
+		filter: "agNumberColumnFilter"
+	},
+	{
+		headerName: "Source", 
+		field: "source",
+		filter: "agTextColumnFilter"
+	},
+	{
+		headerName: "Sectors", 
+		field: "sector",
+		filter: "agTextColumnFilter",
+		tooltipField: 'sector',
+		tooltipComponentParams: {column: 'sector'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Notes", 
+		field: "notes",
+		filter: "agTextColumnFilter",
+		tooltipField: 'notes',
+		tooltipComponentParams: {column: 'notes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date TOI Alerted (by TESS Project)", 
+		field: "toidate1",
+		filter: "agTextColumnFilter", 	
+	},
+	{
+		headerName: "Date TOI Updated (by TESS Project)", 
+		field: "toidate2",
+		filter: "agTextColumnFilter", 	
+	},
+	{
+		headerName: "Date Modified (at ExoFOP)", 
+		field: "date",
+		filter: "agTextColumnFilter", 	
+	},
+];
+// end column definitions 
+
+// Row data
+var rowData = [{"toi":"TOI 185.01","ctoi":"TIC 100100827.01","discovery":"TESS","pri_m":4,"pri_1a":5,"pri_1b":5,"pri_2":5,"pri_3":5,"pri_4":4,"pri_5":5,"editpri":"TOI 185.01","esm":387.10000000000002,"tsm":375.30000000000001,"predicted_mass":317,"predicted_rv":183.19999999999999,"disp_tess":"KP","disp_tfop":"KP","editdisp":"TOI 185.01","signal":1,"source":"qlp-s69-ffi","sector":"2,3,29,30,69","notes":"WASP-18 b","date":"2025-07-31 12:59:22","toidate1":"2018-12-20","toidate2":"2023-11-02"}];
+
+// Grid options
+var gridOptions = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+	// alwaysShowHorizontalScroll: true,          /* not working */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No TOIs</span>',
+
+	columnDefs: columnDefs,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData,
+    rowHeight: 33,    // so that scrollbar doesn't cover last row
+	headerHeight: 36,
+
+	components: {'PriCellRender': PriCellRenderer, 'DispCellRender': DispCellRenderer},
+
+	//components: {agColumnHeader: CustomHeader},
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true,  // to get html in column headers to render 
+										 // (specifically the ones not scrolled into view)
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true
+};
+
+
+// Cell renderer - Priorities
+function PriCellRenderer() {}
+PriCellRenderer.prototype.init = function(params) {
+    this.eGui = document.createElement('span');
+	var text = "<a class=\"over2\" href=\"#\"  onClick=\"window.open('edit_toipriorities.php?toi=" +
+			params.value.slice(4) + "','editpriorities','width=800,height=900,status=yes," +
+			"resizable=yes,scrollbars=yes');return false;\">Edit</a>";
+    this.eGui.innerHTML = text;
+};
+PriCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+// Cell renderer - View/Edit dispositions
+function DispCellRenderer() {}
+DispCellRenderer.prototype.init = function(params) {
+    this.eGui = document.createElement('span');
+	var text = "<a class=\"over2\" href=\"#\" onClick=\"window.open('view_tfopdisp.php?toi=" +
+			params.value.slice(4) + "','viewdisp','width=800,height=900,status=yes," +
+			"resizable=yes,scrollbars=yes');return false;\">";
+			
+			 text += "View"; 			
+			text += "</a>";
+			
+    this.eGui.innerHTML = text;
+};
+DispCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+
+
+
+//
+// Draw the grid
+//
+var eGridDiv = document.querySelector('#myGrid1');
+new agGrid.Grid(eGridDiv, gridOptions);
+
+</script>
+
+
+<!-- End TOIs grid -->
+
+
+<!-- Start CTOIs grid -->
+
+
+<a name="ctois" class="sticky_anchor"></a>
+
+<div class="grid_header">Community Planet Candidates <span class="grid_badge">0</span>
+
+
+<button class="myButt5 "onClick="window.open('candidate_help.php','newctoihelp',
+'width=800,height=800,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-question" aria-hidden="true"></i> Submitting Published  Planet Candidate Guidelines</button>
+
+</div>
+
+
+
+<div id="myGrid2" class="ag-theme-balham grid-width"></div>
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs2 = [
+	{
+		headerName: "Candidate TIC ID", 
+		field: "ctoi",
+		filter: "agTextColumnFilter", 
+		width: 230,
+		pinned: 'left', 
+		lockPosition: true
+	},
+        {
+                headerName: "Discovery Data Source",
+                field: "discovery",
+                filter: "agTextColumnFilter",
+                width: 150,
+                pinned: 'left',
+                lockPosition: true,
+                headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+                        '&nbsp;<span class="tooltipster2" title="Discovery Data Source: TESS, NGTS, KPF, etc.">' +
+                        '<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+                        '<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+                        '<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+                }
+        },
+	{
+		headerName: "Candidate Name", 
+		field: "candname",
+		filter: "agTextColumnFilter", 
+		width: 150,
+		pinned: 'left', 
+		lockPosition: true
+	},
+	{
+		headerName: "Master priority", 
+		field: "cpri_m",
+		filter: "agNumberColumnFilter",
+		width: 170,
+		
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="All priorities: 1=high, 5=low">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}
+	},
+	{
+		headerName: "SG1A priority", 
+		field: "cpri_1a",
+		filter: "agNumberColumnFilter",
+                hide: true,
+		width: 150,				
+	},
+	{
+		headerName: "SG1B priority", 
+		field: "cpri_1b",
+		filter: "agNumberColumnFilter",
+		width: 150,				
+	},
+	{
+		headerName: "SG2 priority", 
+		field: "cpri_2",
+		filter: "agNumberColumnFilter",
+		width: 150,				
+	},
+	{
+		headerName: "SG3 priority", 
+		field: "cpri_3",
+		filter: "agNumberColumnFilter",
+		width: 150,				
+	},
+	{
+		headerName: "SG4 priority", 
+		field: "cpri_4",
+		filter: "agNumberColumnFilter",
+		width: 150,				
+	},
+	{
+		headerName: "SG5 priority", 
+		field: "cpri_5",
+		filter: "agNumberColumnFilter",
+		width: 150,				
+	},
+
+
+	{
+		headerName: "Initial Community Disposition", 
+		field: "cdisp",
+		filter: "agTextColumnFilter",			
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="CP = confirmed planet<br />\nFP = false positive<br />\nPC = planetary candidate">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}
+		
+	},
+	{
+		headerName: "TFOPWG Disposition", 
+		field: "tdisp",
+		filter: "agTextColumnFilter",			
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="APC = ambiguous planetary candidate<br />\nCP = confirmed planet<br />\nFA = false alarm<br />\nFP = false positive<br />\nKP = known planet<br />\nPC = planetary candidate">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}		
+	},
+
+	{
+		
+			headerName: "View TFOPWG Disposition", 
+		
+		field: "editctoidisp",
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: 'CtoiDispCellRender'
+	},
+	{
+		headerName: "Paper", 
+		field: "paper",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'paper',
+		tooltipComponentParams: {column: 'paper'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Initial Notes", 
+		field: "cnotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'cnotes',
+		tooltipComponentParams: {column: 'cnotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date Modified", 
+		field: "cdate",
+		filter: "agTextColumnFilter",	
+	},
+	{
+		headerName: "Date Created", 
+		field: "ctoi_created",
+		filter: "agTextColumnFilter",	
+	},
+	{
+		headerName: "User", 
+		field: "cuser",
+		width: 140,	
+		filter: "agTextColumnFilter",
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "cobid", user_name: "cuser"}		
+	},
+	{
+		headerName: "Group", 
+		field: "cgroup",
+		width: 140,
+		filter: "agTextColumnFilter",		
+	},
+	{
+		headerName: "Tag", 
+		field: "ctag",
+		width: 120,
+		filter: "agNumberColumnFilter",
+		//cellRenderer: 'CtoiTagCellRender'		
+		cellRenderer: TagCellRenderer
+	}
+
+];
+// end column definitions 
+
+// Row data
+var rowData2 = [];
+
+// Grid options
+var gridOptions2 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+	
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Candidates</span>',
+
+	columnDefs: columnDefs2,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData2,
+    rowHeight: 33,
+    headerHeight: 36,
+
+	components: {'CtoiPriCellRender': CtoiPriCellRenderer, 'CtoiDispCellRender': CtoiDispCellRenderer},
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true
+};
+
+
+
+// Cell renderer - Priorities
+function CtoiPriCellRenderer() {}
+CtoiPriCellRenderer.prototype.init = function(params) {
+    this.eGui = document.createElement('span');
+    var disc = params.data.discovery;
+    if (disc == 'TESS') {
+	var text = "<a class=\"over2\" href=\"#\" onClick=\"window.open('edit_ctoipriorities.php?ctoi=" +
+			params.value.slice(4) + "','editctoipriorities','width=800,height=900,status=yes," +
+			"resizable=yes,scrollbars=yes');return false;\">Edit</a>";
+    }
+    else {
+        var text = "";
+    }
+    this.eGui.innerHTML = text;
+};
+CtoiPriCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+// Cell renderer - View/Edit dispositions
+function CtoiDispCellRenderer() {}
+CtoiDispCellRenderer.prototype.init = function(params) {
+    this.eGui = document.createElement('span');
+    var text = "";
+    if (params.value != '') {
+                           text = "<a href=\"#\" onClick=\"window.open('view_tfopdisp.php?toi=" + params.value +
+               "','settfopdisp','width=800,height=900,status=yes,resizable=yes,scrollbars=yes');return false;\">View</a>";
+        
+    }
+    this.eGui.innerHTML = text;
+};
+CtoiDispCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+//
+// Draw the grid
+//
+var eGridDiv2 = document.querySelector('#myGrid2');
+new agGrid.Grid(eGridDiv2, gridOptions2);
+
+</script>
+
+
+<!-- End CTOIs grid -->
+
+<!-- Start Planet Params grid -->
+
+
+<a name="planets" class="sticky_anchor"></a>
+
+<div class="grid_header">Planet Parameters <span class="grid_badge">7</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=100100827&param=newplanetparams','newplanetparams',
+'width=850,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+
+<!--
+<button onclick="redrawAllRows()">Redraw Rows</button>
+<button onclick="onBtnExport()">Download CSV</button>
+-->
+
+</div>
+
+<div id="myGrid3" class="ag-theme-balham grid-width"></div>
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs3 = [
+	{
+		headerName: "provenance", 
+		field: "prov",
+		hide: true,
+	},
+	{
+		headerName: "provenance title", 
+		field: "prov_title",
+		hide: true,
+	},
+	{
+		headerName: "provenance number", 
+		field: "prov_num",
+		hide: true,
+	},
+	{
+		headerName: "Name", 
+		field: "name",
+		filter: "agTextColumnFilter", 
+                width: 230,
+		pinned: 'left', 
+		lockPosition: true
+	},
+        {
+                headerName: "Discovery Data Source",
+                field: "discovery",
+                filter: "agTextColumnFilter",
+                width: 150,
+                pinned: 'left',
+                lockPosition: true,
+                headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+                        '&nbsp;<span class="tooltipster2" title="Discovery Data Source: TESS, NGTS, KPF, etc.">' +
+                        '<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+                        '<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+                        '<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+                        '<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>'
+                }
+
+        },
+	{
+		headerName: "Candidate Name", 
+		field: "candname",
+		filter: "agTextColumnFilter", 
+		width: 150,
+		pinned: 'left', 
+		lockPosition: true
+	},
+	{
+		headerName: "TOI", 
+		field: "toi",
+		filter: "agTextColumnFilter",
+		width: 150, 
+		pinned: 'left', 
+		lockPosition: true
+	},
+	{
+		headerName: "Disposition", 
+		field: "disp",
+		filter: "agTextColumnFilter",			
+		width: 150,
+
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="CP = confirmed planet<br />\nFP = false positive<br />\nKP = known planet<br />\nPC = planetary candidate">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}		
+	},
+	{
+		headerName: "Epoch (BJD)",
+		field:"epoch",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		
+		//tooltipField: 'epoch',
+		//tooltipComponentParams: {column: 'epoch', column_e: 'epoch_e'},
+		//tooltipComponent: CustomTooltip,
+	
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'epoch', column_e: 'epoch_e'},
+		
+		/* works but make it a function?
+		cellRenderer: function(params) {
+			var myVal = params.value;
+			var myErr = params.data.epoch_e;
+			var myCell = '';
+			
+			if (myVal !== null) myCell += myVal;
+			if (myErr !== null) myCell += " <span class=\"error3\">&plusmn; " + myErr + "</span>";
+			return myCell;
+		}*/
+	},
+	{
+		headerName: "Period (days)",
+		field:"per",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		
+		//tooltipField: 'per',
+		//tooltipComponentParams: {column: 'per', column_e: 'per_e'},
+		//tooltipComponent: CustomTooltip,
+
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'per', column_e: 'per_e'},
+	},
+	{
+		headerName: "Depth (mmag)",
+		field:"dep_m",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		
+		//tooltipField: 'dep_m',
+		//tooltipComponentParams: {column: 'dep_m', column_e: 'dep_m_e'},
+		//tooltipComponent: CustomTooltip,
+
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dep_m', column_e: 'dep_m_e'},
+	},
+	{
+		headerName: "Depth (ppm)",
+		field:"dep_p",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dep_p', column_e: 'dep_p_e'},
+	},
+	{
+		headerName: "Duration (hrs)",
+		field:"dur",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dur', column_e: 'dur_e'},
+
+	},
+	{
+		headerName: "Inclination (deg)",
+		field:"inc",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'inc', column_e: 'inc_e'},
+
+	},
+	{
+		headerName: "Impact Parameter",
+		field:"imp",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'imp', column_e: 'imp_e'},
+	},
+	{
+		headerName: "Rad_p/Rad_s",
+		field:"rr",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'rr', column_e: 'rr_e'},
+	},
+	{
+		headerName: "a/Rad_s",
+		field:"ar",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'ar', column_e: 'ar_e'},		
+	},
+	{
+		headerName: "Radius (R_Earth)",
+		field:"rad",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'rad', column_e: 'rad_e'},		
+	},
+	{
+		headerName: "Mass (M_Earth)",
+		field:"mass",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'mass', column_e: 'mass_e'},		
+	},
+	{
+		headerName: "Insolation (Earth Flux)",
+		field:"ins",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'ins', column_e: 'ins_e'},		
+	},
+	{
+		headerName: "Equilibrium Temp (K)",
+		field:"eqt",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'eqt', column_e: 'eqt_e'},		
+	},
+	{
+		headerName: "Fitted Stellar Density (g/cm3)",
+		field:"dens",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dens', column_e: 'dens_e'},		
+	},
+	{
+		headerName: "Semi-major Axis (AU)",
+		field:"sma",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'sma', column_e: 'sma_e'},		
+	},
+	{
+		headerName: "Eccentricity",
+		field:"ecc",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'ecc', column_e: 'ecc_e'},		
+	},
+	{
+		headerName: "Arg of Periastron",
+		field:"arg",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'arg', column_e: 'arg_e'},		
+	},
+	{
+		headerName: "Time of Periastron (BJD)",
+		field:"time",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'time', column_e: 'time_e'},		
+	},
+	{
+		headerName: "Velocity Semi-amplitude (m/s)",
+		field: "vsa",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'vsa', column_e: 'vsa_e'},		
+	},
+	{
+		headerName: "SNR",
+		field: "snr",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'snr', column_e: 'snr_e'},		
+	},
+	{
+		headerName: "Notes",
+		field: "pnotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'pnotes',
+		tooltipComponentParams: {column: 'pnotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date",
+		field: "pdate",
+		filter: "agTextColumnFilter",
+	},
+	{
+		headerName: "User",
+		field:"puser",
+		width: 140,
+		filter: "agTextColumnFilter",
+		//cellRenderer: 'PlanetUserCellRender',
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "pobid", user_name: "puser"}
+	},
+	{
+		headerName: "Edit", 
+		field: "planet_id",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		//suppressMenu: true,
+
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="Planet parameters are editable by the owner except for the initial registered candidate parameters.">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+            '</div>' +
+            '</div>' 
+		},				
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "planetparams", edit_id: "planet_id", edit_user: "puser", 
+			my_user: "", my_status: ""},		
+	},
+	{
+		headerName: "Group",
+		field:"pgroup",
+		width: 120,
+		filter: "agTextColumnFilter",
+	},
+	{
+		headerName: "Tag",
+		field:"ptag",
+		width: 120,
+		filter: "agNumberColumnFilter",
+		//cellRenderer: 'PlanetTagCellRender'		
+		cellRenderer: TagCellRenderer
+	}
+];
+// end column definitions 
+
+
+// Row data
+var rowData3 = [{"prov":"confirmed","prov_title":"Confirmed Planets (Exoplanet Archive)","prov_num":1},{"name":"WASP-18 b","candname":"","discovery":"","toi":"","disp":"","epoch":2456740.8056000001,"epoch_e":null,"per":0.94145223,"per_e":2.3999999999999998e-7,"dep_m":11.361755,"dep_m_e":0.23888799999999999,"dep_p":10409.999999999998,"dep_p_e":219.99999999999997,"dur":2.21,"dur_e":0.029999999999999999,"inc":83.5,"inc_e":2,"imp":0.35999999999999999,"imp_e":0.11,"rr":0.1018,"rr_e":0.0011000000000000001,"ar":3.48,"ar_e":0.16,"rad":13.899136068000001,"rad_e":0.88550947530000002,"mass":3241.8497514000001,"mass_e":111.23994245,"ins":5805,"ins_e":808,"eqt":2429,"eqt_e":77,"dens":"","dens_e":"","sma":0.020240000000000001,"sma_e":0.00029,"ecc":0.0051000000000000004,"ecc_e":0.0070000000000000001,"arg":"","arg_e":"","time":"","time_e":"","vsa":"","vsa_e":"","snr":"","snr_e":"","pnotes":"","pdate":"2022-01-31","puser":"Exoplanet Archive","pgroup":"","ptag":""},{"prov":"toi","prov_title":"TOIs (TESS Project)","prov_num":1},{"name":"TIC 100100827.01","candname":"","discovery":"TESS","toi":"TOI 185.01","disp":"","epoch":2460205.3533219998,"epoch_e":0.00020560000000000001,"per":0.94145250000000003,"per_e":9.9999999999999995e-8,"dep_m":12.497907,"dep_m_e":0.28303200000000001,"dep_p":11445,"dep_p_e":260.64800000000002,"dur":2.0499999999999998,"dur_e":0.035999999999999997,"inc":"","inc_e":"","imp":"","imp_e":"","rr":"","rr_e":"","ar":"","ar_e":"","rad":15.342000000000001,"rad_e":0.80160500000000001,"mass":"","mass_e":"","ins":4266.7399999999998,"ins_e":"","eqt":2251,"eqt_e":"","dens":"","dens_e":"","sma":"","sma_e":"","ecc":"","ecc_e":"","arg":"","arg_e":"","time":"","time_e":"","vsa":"","vsa_e":"","snr":519,"snr_e":"","pnotes":"","pdate":"2023-11-03 10:08:02","puser":"TESS project","pgroup":"","ptag":""},{"prov":"ctoi","prov_title":"Planet Parameters (User uploaded)","prov_num":5},{"name":"WASP-18 b","candname":"","discovery":"","toi":"","disp":"","epoch":2458354.4588000001,"epoch_e":0.00080999999999999996,"per":0.94137300000000002,"per_e":5.0000000000000002e-5,"dep_m":null,"dep_m_e":null,"dep_p":null,"dep_p_e":null,"dur":2.8277299999999999,"dur_e":null,"inc":null,"inc_e":null,"imp":0.64300000000000002,"imp_e":0.11550000000000001,"rr":0.087999999999999995,"rr_e":0.0013500000000000001,"ar":3.0699999999999998,"ar_e":0.30499999999999999,"rad":null,"rad_e":null,"mass":null,"mass_e":null,"ins":null,"ins_e":null,"eqt":null,"eqt_e":null,"dens":null,"dens_e":null,"sma":null,"sma_e":null,"ecc":null,"ecc_e":null,"arg":null,"arg_e":null,"time":null,"time_e":null,"vsa":null,"vsa_e":null,"snr":"","snr_e":"","pnotes":"Matches CP WASP-18 b","pdate":"2026-05-12 10:33:41","puser":"jroth","pobid":15413,"pgroup":"","ptag":464934,"planet_id":8119},{"name":"TIC 100100827.01","candname":"","discovery":"TESS","toi":"TOI 185.01","disp":"","epoch":2459092.5565627324,"epoch_e":4.8426318244310096e-5,"per":0.94145231716839939,"per_e":1.2645964098112472e-7,"dep_m":10.655365,"dep_m_e":0.17039399999999999,"dep_p":9765.9541044455636,"dep_p_e":156.92662236728393,"dur":2.1776469027104763,"dur_e":0.0102507461624004,"inc":84.306965252143669,"inc_e":1.5151758320721811,"imp":0.34857662624037589,"imp_e":0.084154125635346244,"rr":0.098822842017650694,"rr_e":0.00079426456799014996,"ar":3.5125164237635409,"ar_e":0.09182843319133524,"rad":14.509177659627641,"rad_e":0.87595295788920602,"mass":null,"mass_e":null,"ins":null,"ins_e":null,"eqt":null,"eqt_e":null,"dens":0.92490315873560658,"dens_e":0.072853179783720287,"sma":null,"sma_e":null,"ecc":null,"ecc_e":null,"arg":null,"arg_e":null,"time":null,"time_e":null,"vsa":null,"vsa_e":null,"snr":"","snr_e":"","pnotes":"High-probability planet with RAVEN, Lafarga et al. 2026 https:\/\/ui.adsabs.harvard.edu\/abs\/2026MNRAS.tmp..514L\/","pdate":"2026-05-21 06:35:53","puser":"lafargamagro","pobid":18696,"pgroup":"","ptag":473932,"planet_id":9091},{"name":"TIC 100100827.01","candname":"","discovery":"TESS","toi":"TOI 185.01","disp":"PC","epoch":2458378.9357099999,"epoch_e":0.00019000000000000001,"per":0.94145590000000001,"per_e":1.35e-6,"dep_m":10.543583999999999,"dep_m_e":0.047231000000000002,"dep_p":9664,"dep_p_e":43.5,"dur":2.1919200000000001,"dur_e":0.0044400000000000004,"inc":83.670000000000002,"inc_e":0.62,"imp":0.35999999999999999,"imp_e":0.021999999999999999,"rr":0.098299999999999998,"rr_e":0.00022000000000000001,"ar":3.4039999999999999,"ar_e":0.154,"rad":13.484404,"rad_e":0.27462003000000001,"mass":603.87396999999999,"mass_e":1350.7707,"ins":0.01092883,"ins_e":0.00114324,"eqt":2447,"eqt_e":62,"dens":0.83699999999999997,"dens_e":0.1125,"sma":0.019949999999999999,"sma_e":0.00086499999999999999,"ecc":0.082000000000000003,"ecc_e":0.072499999999999995,"arg":37,"arg_e":134.5,"time":2458354.5,"time_e":0.19500000000000001,"vsa":360,"vsa_e":830,"snr":"","snr_e":"","pnotes":"EXOFASTv2 bulk fit results","pdate":"2019-05-10 11:01:36","puser":"eastman","pobid":88,"pgroup":"tfopwg","ptag":3537,"planet_id":106},{"name":"TIC 100100827.01","candname":"","discovery":"TESS","toi":"TOI 185.01","disp":"PC","epoch":2458381.7600599998,"epoch_e":0.000145,"per":0.94145630000000002,"per_e":1.6500000000000001e-6,"dep_m":10.550162,"dep_m_e":0.041801999999999999,"dep_p":9670,"dep_p_e":38.5,"dur":2.1926399999999999,"dur_e":0.00348,"inc":83.719999999999999,"inc_e":0.53500000000000003,"imp":0.36399999999999999,"imp_e":0.019,"rr":0.098339999999999997,"rr_e":0.000195,"ar":3.3969999999999998,"ar_e":0.14199999999999999,"rad":13.518031000000001,"rad_e":0.22417961,"mass":464.02947,"mass_e":626.12195999999994,"ins":5958.8537999999999,"ins_e":518.00147000000004,"eqt":2449,"eqt_e":54,"dens":0.83399999999999996,"dens_e":0.10100000000000001,"sma":0.019910000000000001,"sma_e":0.00081999999999999998,"ecc":0.071999999999999995,"ecc_e":0.051499999999999997,"arg":119,"arg_e":76.5,"time":2458354.4700000002,"time_e":0.19,"vsa":280,"vsa_e":355,"snr":"","snr_e":"","pnotes":"EXOFASTv2 bulk fit results","pdate":"2019-05-31 19:52:21","puser":"eastman","pobid":88,"pgroup":"tfopwg","ptag":3993,"planet_id":504},{"name":"TIC 100100827.01","candname":"","discovery":"TESS","toi":"TOI 185.01","disp":"PC","epoch":2458469.4959999998,"epoch_e":null,"per":0.9415,"per_e":null,"dep_m":10.912013999999999,"dep_m_e":null,"dep_p":10000,"dep_p_e":null,"dur":null,"dur_e":null,"inc":null,"inc_e":null,"imp":null,"imp_e":null,"rr":14.699999999999999,"rr_e":null,"ar":null,"ar_e":null,"rad":null,"rad_e":null,"mass":null,"mass_e":null,"ins":null,"ins_e":null,"eqt":null,"eqt_e":null,"dens":null,"dens_e":null,"sma":null,"sma_e":null,"ecc":null,"ecc_e":null,"arg":null,"arg_e":null,"time":null,"time_e":null,"vsa":null,"vsa_e":null,"snr":"","snr_e":"","pnotes":"DTARPS 116 in Melton+ arXiv:2302.06724","pdate":"2023-03-01 19:01:51","puser":"feigelson","pobid":511,"pgroup":"","ptag":426909,"planet_id":3457}];
+
+// Grid options
+var gridOptions3 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}    
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Planet Parameters</span>',
+
+	columnDefs: columnDefs3,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData3,
+    rowHeight: 38,
+    headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	isFullWidthRow: function (params) {
+    	return isFullWidth2(params.rowNode.data);
+  	},
+	fullWidthCellRenderer: FullWidthCellRenderer2,
+	/*embedFullWidthRows: true,  -- doesn't work with pinned columns */
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+
+/*	works but only if domLayout: autoHeight is turned off
+	
+		getRowClass: function (params) {
+		//console.log(params.node.rowIndex); // works
+		//console.log(params.api.rowModel.rowsToDisplay.length); // works
+		if (params.node.rowIndex === params.api.rowModel.rowsToDisplay.length - 1) {   // last row?
+            return 'last-row';
+        }
+        },
+*/       
+
+};
+
+//function redrawAllRows() {
+//
+// don't think we need this, should happen automatically
+//
+//alert('hi');  
+//gridOptions3.api.redrawRows();
+//console.log(data);
+//gridOptions3.api.refreshCells();
+//gridOptions.api.setRowData(gridOptions3.rowData3)
+//var eGridDiv3 = document.querySelector('#myGrid3');
+//new agGrid.Grid(eGridDiv3, gridOptions3);
+//}
+
+
+// Full width rows function
+function isFullWidth2(data) {
+// return true when prov = confirmed, etc.
+return ['confirmed','toi','ctoi','planets','kic_planets','epic_planets'].indexOf(data.prov) >= 0;
+}
+
+// Cell renderer - full width rows
+function FullWidthCellRenderer2() {}
+FullWidthCellRenderer2.prototype.init = function(params) {  
+    this.eGui = document.createElement('div');
+	this.eGui.classList.add('full_width_header');
+	var text = params.data.prov_title + "<span class=\"grid_badge2\">" + params.data.prov_num + "</span>";
+    this.eGui.innerHTML = text;
+};
+FullWidthCellRenderer2.prototype.getGui = function() {
+    return this.eGui;
+};
+
+//
+// Draw the grid
+//
+var eGridDiv3 = document.querySelector('#myGrid3');
+new agGrid.Grid(eGridDiv3, gridOptions3);
+
+</script>
+
+
+
+<!-- end Planet Params grid -->
+
+
+<!-- Start Stellar Params grid -->
+
+
+<a name="stellar" class="sticky_anchor"></a>
+
+<div class="grid_header">Stellar Parameters <span class="grid_badge">4</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=100100827&param=stellar','newstellarparam',
+'width=800,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+
+</div>
+
+<div id="myGrid4" class="ag-theme-balham grid-width"></div>
+
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs4 = [
+	{
+		headerName: "provenance", 
+		field: "prov",
+		hide: true,
+	},
+	{
+		headerName: "provenance title", 
+		field: "prov_title",
+		hide: true,
+	},
+	{
+		headerName: "provenance number", 
+		field: "prov_num",
+		hide: true,
+	},
+	{
+		headerName: "Telescope", 
+		field: "tel",
+		filter: "agTextColumnFilter", 
+		width: 150
+	},
+	{
+		headerName: "Instrument", 
+		field: "inst",
+		filter: "agTextColumnFilter",
+		width: 150 
+	},
+
+	{
+		headerName: "Spectral Type", 
+		field: "spectype",
+		filter: "agTextColumnFilter",
+		width: 150 
+	},
+
+	{
+		headerName: "Teff (K)", 
+		field: "teff",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'teff', column_e: 'teff_e'},		
+	},
+	{
+		headerName: "log(g)", 
+		field: "logg",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'logg', column_e: 'logg_e'},		
+	},
+	{
+		headerName: "Radius (R_Sun)", 
+		field: "srad",
+		filter: "agNumberColumnFilter",  
+		width: 160, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'srad', column_e: 'srad_e'},		
+	},
+	{
+		headerName: "logR'HK", 
+		field: "logr",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'logr', column_e: 'logr_e'},		
+	},
+	{
+		headerName: "S-index", 
+		field: "sindex",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'sindex', column_e: 'sindex_e'},		
+	},
+	{
+		headerName: "H-alpha", 
+		field: "halpha",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'halpha', column_e: 'halpha_e'},
+	},
+	{
+		headerName: "Vsini (km/s)", 
+		field: "vsini",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'vsini', column_e: 'vsini_e'},
+	},
+	{
+		headerName: "Rot Period (days)", 
+		field: "rotper",
+		filter: "agNumberColumnFilter",  		
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'rotper', column_e: 'rotper_e'},		
+	},
+	{
+		headerName: "Metallicity", 
+		field: "met",
+		filter: "agNumberColumnFilter",  		
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'met', column_e: 'met_e'},
+	},
+	{
+		headerName: "Mass (M_Sun)", 
+		field: "mass",
+		filter: "agNumberColumnFilter",  		
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'mass', column_e: 'mass_e'},
+	},
+	{
+		headerName: "Density (g/cm3)", 
+		field: "dens",
+		filter: "agNumberColumnFilter",  
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dens', column_e: 'dens_e'},
+	},
+	{
+		headerName: "Luminosity (L_Sun)", 
+		field: "lum",
+		filter: "agNumberColumnFilter",  		
+		width: 130, 
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'lum', column_e: 'lum_e'},
+	},
+	{
+		headerName: "Observation Time (BJD)", 
+		field: "otime",
+		filter: "agNumberColumnFilter",  
+	},
+	{
+		headerName: "RV (m/s)", 
+		field:"rv",
+		filter: "agNumberColumnFilter",  		
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'rv', column_e: 'rv_e'},
+	},
+	{
+		headerName: "Distance (pc)", 
+		field: "dist",
+		filter: "agNumberColumnFilter",  		
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dist', column_e: 'dist_e'},
+	},
+	{
+		headerName: "Age (Gyr)", 
+		field: "age",
+		filter: "agNumberColumnFilter",  		
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'age', column_e: 'age_e'},
+	},
+	{
+		headerName: "SNR", 
+		field: "snr",
+		filter: "agNumberColumnFilter",  		
+	},
+	{
+		headerName: "Fit Quality", 
+		field: "fitq",
+		filter: "agTextColumnFilter",
+		headerComponentParams: {
+            template:
+            '<div class="ag-cell-label-container" role="presentation">' +
+            '<span ref="eMenu" class="ag-header-icon ag-header-cell-menu-button"></span>' +
+            '<div ref="eLabel" class="ag-header-cell-label" role="presentation">' +
+            '<span ref="eText" class="ag-header-cell-text" role="columnheader"></span>' +
+			'&nbsp;<span class="tooltipster2" title="E=Excellent, G=Good, F=Fair, P=Poor ">' +
+			'<i class="fa fa-question-circle fa-lg" aria-hidden="true"></i></span>' +
+			'<span ref="eSortOrder" class="ag-header-icon ag-header-label-icon ag-sort-order" aria-hidden="true"></span>' +
+			'<span ref="eSortAsc" class="ag-header-icon ag-header-label-icon ag-sort-ascending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortDesc" class="ag-header-icon ag-header-label-icon ag-sort-descending-icon" aria-hidden="true"></span>' +
+			'<span ref="eSortNone" class="ag-header-icon ag-header-label-icon ag-sort-none-icon" aria-hidden="true"></span>' +
+            '<span ref="eFilter" class="ag-header-icon ag-filter-icon"></span>' +
+            '</div>' +
+            '</div>' 
+		}
+	},
+	{
+		headerName: "Notes",
+		field: "snotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'snotes',
+		tooltipComponentParams: {column: 'snotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date",
+		field: "sdate",
+		filter: "agTextColumnFilter",	
+	},
+	{
+		headerName: "User",
+		field: "suser",
+		width: 140,
+		filter: "agTextColumnFilter",
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "sobid", user_name: "suser"}
+	},
+
+{
+		headerName: "Edit", 
+		field: "stellar_id",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "stellar", edit_id: "stellar_id", edit_user: "suser", 
+			my_user: "", my_status: ""},		
+	},
+
+	{
+		headerName: "Group",
+		field: "sgroup",
+		width: 120,
+		filter: "agTextColumnFilter"
+	},
+	{
+		headerName: "Tag",
+		field: "stag",
+		width: 120,
+		filter: "agNumberColumnFilter",
+		cellRenderer: TagCellRenderer
+	}
+
+];
+// end column definitions 
+
+
+// Row data
+var rowData4 = [{"prov":"tic","prov_title":"TESS Input Catalog Stellar Parameters","prov_num":1},{"tel":"","inst":"","teff":6226,"teff_e":139.82400000000001,"logg":4.2587900000000003,"logg_e":0.087009000000000003,"srad":1.3465800000000001,"srad_e":0.068429599999999993,"logr":"","logr_e":"","sindex":"","sindex_e":"","halpha":"","halpha_e":"","vsini":"","vsini_e":"","rotper":"","rotper_e":"","met":0.10000000000000001,"met_e":0.10000000000000001,"mass":1.2,"mass_e":0.17455300000000001,"dens":0.69295899999999999,"dens_e":0.16059200000000001,"lum":2.4546700000000001,"lum_e":0.1068349,"otime":"","otime_e":"","rv":"","rv_e":"","dist":123.483,"dist_e":0.37,"age":"","age_e":"","snr":"","snr_e":"","fitq":"","snotes":"TIC v8.2","sdate":"2019-04-15","suser":"TESS project","sgroup":"","stag":""},{"prov":"toi","prov_title":"TESS Object of Interest (TESS Project) Stellar Parameters","prov_num":1},{"tel":"","inst":"","teff":6400,"teff_e":null,"logg":4.3658299999999999,"logg_e":null,"srad":1.3500000000000001,"srad_e":0.070000000000000007,"logr":"","logr_e":"","sindex":"","sindex_e":"","halpha":"","halpha_e":"","vsini":"","vsini_e":"","rotper":"","rotper_e":"","met":"","met_e":"","mass":"","mass_e":"","dens":"","dens_e":"","lum":"","lum_e":"","otime":"","otime_e":"","rv":"","rv_e":"","dist":"","dist_e":"","age":"","age_e":"","snr":"","snr_e":"","fitq":"","snotes":"TOI 185","sdate":"2023-11-03 10:08:02","suser":"TESS project","sgroup":"","stag":""},{"prov":"stellar","prov_title":"Stellar Parameters (User uploaded)","prov_num":2},{"tel":"","inst":"","teff":6382,"teff_e":58.5,"logg":4.3099999999999996,"logg_e":0.052499999999999998,"srad":1.2609999999999999,"srad_e":0.02,"logr":null,"logr_e":null,"sindex":null,"sindex_e":null,"halpha":null,"halpha_e":null,"vsini":null,"vsini_e":null,"rotper":null,"rotper_e":null,"met":-0.040000000000000001,"met_e":0.34999999999999998,"mass":1.1839999999999999,"mass_e":0.13900000000000001,"dens":0.83399999999999996,"dens_e":0.10100000000000001,"lum":2.3809999999999998,"lum_e":0.070999999999999994,"otime":null,"otime_e":"","rv":null,"rv_e":null,"dist":122.67,"dist_e":0.57999999999999996,"age":null,"age_e":null,"snr":null,"snr_e":"","fitq":"","snotes":"EXOFASTv2 bulk fit results","sdate":"2019-05-31 20:35:10","suser":"eastman","sgroup":"tfopwg","stag":3993,"sobid":88,"stellar_id":724,"spectype":null},{"tel":"","inst":"","teff":6384,"teff_e":76,"logg":4.3129999999999997,"logg_e":0.059499999999999997,"srad":1.258,"srad_e":0.025499999999999998,"logr":null,"logr_e":null,"sindex":null,"sindex_e":null,"halpha":null,"halpha_e":null,"vsini":null,"vsini_e":null,"rotper":null,"rotper_e":null,"met":-0.059999999999999998,"met_e":0.45000000000000001,"mass":1.1899999999999999,"mass_e":0.14949999999999999,"dens":0.83699999999999997,"dens_e":0.1125,"lum":2.3759999999999999,"lum_e":0.074499999999999997,"otime":null,"otime_e":"","rv":null,"rv_e":null,"dist":122.69,"dist_e":0.65500000000000003,"age":null,"age_e":null,"snr":null,"snr_e":"","fitq":"","snotes":"EXOFASTv2 bulk fit results","sdate":"2019-05-10 11:03:42","suser":"eastman","sgroup":"tfopwg","stag":3537,"sobid":88,"stellar_id":345,"spectype":null}];
+
+// Grid options
+var gridOptions4 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+	
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}    
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Stellar Parameters</span>',
+
+	columnDefs: columnDefs4,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData4,
+    rowHeight: 38,
+	headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	isFullWidthRow: function (params) {
+    	return isFullWidth(params.rowNode.data);
+  	},
+	fullWidthCellRenderer: FullWidthCellRenderer,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+// Full width rows function
+function isFullWidth(data) {
+// return true when prov = confirmed, etc.
+return ['tic','toi','stellar','kicstellar','epicstellar'].indexOf(data.prov) >= 0;
+}
+
+//
+// Cell renderer
+//
+function FullWidthCellRenderer() {}
+FullWidthCellRenderer.prototype.init = function(params) {  
+    this.eGui = document.createElement('div');
+	this.eGui.classList.add('full_width_header');
+	var text = params.data.prov_title + "<span class=\"grid_badge2\">" + params.data.prov_num + "</span>";
+    this.eGui.innerHTML = text;
+};
+FullWidthCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv4 = document.querySelector('#myGrid4');
+new agGrid.Grid(eGridDiv4, gridOptions4);
+
+</script>
+
+
+<!-- end Stellar Params grid -->
+
+<!-- start Stellar Companions grid -->
+
+
+<a name="stellarcomp" class="sticky_anchor"></a>
+
+<div class="grid_header">Stellar Companions <span class="grid_badge">1</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=100100827&param=stellarcomp','newstellarcomp',
+'width=800,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+</div>
+
+<div id="myGrid5" class="ag-theme-balham grid-width"></div>
+
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs5 = [
+
+	{
+		headerName: "Separation (arcsec)", 
+		field: "sep",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'sep', column_e: 'sep_e'},
+	},
+	{
+		headerName: "Position Angle (E of N (deg))", 
+		field: "pa",
+		filter: "agNumberColumnFilter",  
+		width: 220,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'pa', column_e: 'pa_e'},
+	},
+	{
+		headerName: "Filter", 
+		field: "filt",
+		filter: "agTextColumnFilter",
+	},
+	{
+		headerName: "Delta Magnitude", 
+		field: "dmag",
+		filter: "agNumberColumnFilter",  
+		width: 160,
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'dmag', column_e: 'dmag_e'},
+	},
+	{
+		headerName: "Observation Date (UT)", 
+		field: "odate",
+		filter: "agTextColumnFilter"
+	},
+	{
+		headerName: "Notes", 
+		field: "scnotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'scnotes',
+		tooltipComponentParams: {column: 'scnotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date", 
+		field: "scdate",
+		filter: "agTextColumnFilter",
+	},
+	{
+		headerName: "User", 
+		field: "scuser",
+		width: 140,
+		filter: "agTextColumnFilter",
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "scobid", user_name: "scuser"}
+	},
+	{
+		headerName: "Edit", 
+		field: "scid",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "scomp", edit_id: "scid", edit_user: "scuser", 
+			my_user: "", my_status: ""},		
+	},
+	{
+		headerName: "Group", 
+		field: "scgroup",
+		width: 120,
+		filter: "agTextColumnFilter"
+	},
+	{
+		headerName: "Tag", 
+		field: "sctag",
+		width: 120,
+		filter: "agNumberColumnFilter",		
+		cellRenderer: TagCellRenderer
+}
+
+
+];
+// end column definitions 
+
+
+// Row data
+var rowData5 = [{"sep":26.699999999999999,"sep_e":null,"pa":200.5,"pa_e":null,"filt":"G","dmag":11.6,"dmag_e":0.20000000000000001,"odate":"2016-01-01","scnotes":"Gaia resolved companion (El-Badry+ 2021 chance align < 1%, compiled in Polanski + Clark 2025). DR3 Source ID: 4931352153572401152","scdate":"2025-10-24 16:23:23","scuser":"polanski","scgroup":"","sctag":459378,"scobid":3566,"scid":10531}];
+
+// Grid options
+var gridOptions5 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+		menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}    
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Stellar Companions</span>',
+
+	columnDefs: columnDefs5,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData5,
+    rowHeight: 38,
+	headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv5 = document.querySelector('#myGrid5');
+new agGrid.Grid(eGridDiv5, gridOptions5);
+
+</script>
+
+
+<!-- end Stellar Companions grid -->
+
+
+<!-- start Magnitudes grid -->
+
+<a name="magnitudes" class="sticky_anchor"></a>
+
+<div class="grid_header">Magnitudes <span class="grid_badge">11</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=100100827&param=mag','newmag',
+'width=800,height=1100,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+</div>
+
+<div id="myGrid6" class="ag-theme-balham grid-width"></div>
+
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs6 = [
+	{
+		headerName: "Band", 
+		field: "band",
+		filter: "agTextColumnFilter", 
+        width: 150
+	},
+	{
+		headerName: "Value", 
+		field: "value",
+		filter: "agNumberColumnFilter",  
+		cellRenderer: ErrorCellRenderer,
+		cellRendererParams: {column: 'value', column_e: 'value_e'},		
+        width: 150
+	},
+	{
+		headerName: "Notes", 
+		field: "mnotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'mnotes',
+		tooltipComponentParams: {column: 'mnotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Date", 
+		field: "mdate",
+		filter: "agTextColumnFilter",
+	},
+	{
+		headerName: "User", 
+		field: "muser",
+		filter: "agTextColumnFilter",
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "mobid", user_name: "muser"},
+        width: 120         
+	},
+	{
+		headerName: "Edit", 
+		field: "mag_id",
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "mag", edit_id: "mag_id", edit_user: "muser", 
+			my_user: "", my_status: "",
+			mtabname: "mtabname"},
+        width: 120
+	},
+	{
+		headerName: "Group", 
+		field: "mgroup",
+		filter: "agTextColumn Filter",
+        width: 120
+	},
+	{
+		headerName: "Tag", 
+		field: "mtag",
+		filter: "agNumberColumnFilter",
+		cellRenderer: TagCellRenderer
+}
+
+];
+// end column definitions 
+
+
+// Row data
+var rowData6 = [{"band":"TESS","value":8.8286999999999995,"value_e":0.0060000000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"tmag"},{"band":"B","value":9.8539999999999992,"value_e":0.25900000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"bmag"},{"band":"V","value":9.2799999999999994,"value_e":0.029999999999999999,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"vmag"},{"band":"Gaia","value":9.1661699999999993,"value_e":0.00023599999999999999,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"gaiamag"},{"band":"J","value":8.4090000000000007,"value_e":0.017999999999999999,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"jmag"},{"band":"H","value":8.2309999999999999,"value_e":0.055,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"hmag"},{"band":"K","value":8.1310000000000002,"value_e":0.027,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"kmag"},{"band":"WISE 3.4 micron","value":8.0749999999999993,"value_e":0.023,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"w1mag"},{"band":"WISE 4.6 micron","value":8.1229999999999993,"value_e":0.021000000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"w2mag"},{"band":"WISE 12 micron","value":8.0790009999999999,"value_e":0.021999999999999999,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"w3mag"},{"band":"WISE 22 micron","value":7.7530000000000001,"value_e":0.19600000000000001,"mnotes":"TIC v8.2","mdate":"2019-04-15","muser":"TESS project","mgroup":"","mtag":"","mtabname":"w4mag"}];
+
+// Grid options
+var gridOptions6 = {
+
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+		menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}    
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Magnitudes</span>',
+
+	columnDefs: columnDefs6,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData6,
+    rowHeight: 38,
+	headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv6 = document.querySelector('#myGrid6');
+new agGrid.Grid(eGridDiv6, gridOptions6);
+
+</script>
+
+
+<!-- end Magnitudes grid -->
+
+
+
+
+<!-- start Imaging grid -->
+
+<a name="imaging" class="sticky_anchor"></a>
+
+<div class="grid_header">Imaging Observations <span class="grid_badge">1</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=100100827&param=img','newimg',
+'width=800,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+</div>
+
+<div id="myGrid7" class="ag-theme-balham grid-width"></div>
+
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs7 = [
+	{
+		headerName: "Name", 
+		field: "iplname",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agNumberColumnFilter", 
+		width: 160
+	},
+	{
+		headerName: "TOI", 
+		field: "itoi",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agTextColumnFilter", 
+		width: 120
+	},
+	{
+		headerName: "User", 
+		field: "imuser",
+		width: 140,
+		filter: "agTextColumnFilter",		
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "imobid", user_name: "imuser"}   
+	},
+	{
+		headerName: "Telescope", 
+		field: "itel",
+		filter: "agTextColumnFilter",  
+		width: 150
+	},
+	{
+		headerName: "Instrument", 
+		field: "iinst",
+		filter: "agTextColumnFilter",  
+		width: 150
+	},
+	{
+		headerName: "Filter", 
+		field: "ifilt",
+		filter: "agTextColumnFilter",  
+		width: 150
+	},
+	{
+		headerName: "Image Type", 
+		field: "itype",
+		filter: "agTextColumnFilter",  
+		width: 120
+	},
+	{
+		headerName: "Pixel scale (arcsec)", 
+		field: "ipix",
+		filter: "agNumberColumnFilter",  
+		width: 120
+	},
+	{
+		headerName: "Estimated PSF (arcsec)", 
+		field: "ipsf",
+		filter: "agNumberColumnFilter",  
+		width: 120
+	},
+	{
+		headerName: "Estimated Contrast", 
+		field: "icont",
+		filter: "agTextColumnFilter",  
+		cellRenderer: ContrastCellRenderer,
+		width: 120
+	},
+	{
+		headerName: "Observation date (UT)", 
+		field: "idate",
+		filter: "agTextColumnFilter",  
+		width: 120
+	},
+	{
+		headerName: "Notes", 
+		field: "inotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'inotes',
+		tooltipComponentParams: {column: 'inotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Edit", 
+		field: "imid",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "img", edit_id: "imid", edit_user: "imuser", tid: "100100827",
+			my_user: "", my_status: ""},		
+	},
+	{
+		headerName: "Group", 
+		field: "igroup",
+		filter: "agTextColumnFilter",		 
+		width: 120  
+	},
+	{
+		headerName: "Tag", 
+		field: "itag",
+		filter: "agNumberColumnFilter",
+		width: 120,
+		cellRenderer: TagCellRenderer
+	}
+
+];
+// end column definitions 
+
+// Row data
+var rowData7 = [{"iplname":"","itoi":"","itel":"SOAR (4.1 m)","iinst":"HRCam","ifilt":"I: 879 (289) nm","itype":"Speckle","ipix":0.01575,"ipsf":0.063640000000000002,"icont":"delta 7.5 mag @ 1\"","idate":"2020-01-07","inotes":"","imuser":"tokovinin","igroup":"","itag":8652,"imobid":1386,"imid":2522}];
+
+// Grid options
+var gridOptions7 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+		menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Imaging Observations</span>',
+
+	columnDefs: columnDefs7,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData7,
+    rowHeight: 33,
+    headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+//
+// Cell renderer - Estimated contrast
+//
+function ContrastCellRenderer() {}
+ContrastCellRenderer.prototype.init = function(params) {
+    this.eGui = document.createElement('span');
+	var blah = params.value;
+	var text = blah.replace('delta','&#916;');
+    this.eGui.innerHTML = text;
+};
+ContrastCellRenderer.prototype.getGui = function() {
+    return this.eGui;
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv7 = document.querySelector('#myGrid7');
+new agGrid.Grid(eGridDiv7, gridOptions7);
+
+</script>
+
+
+<!-- end Imaging grid -->
+
+
+<!-- start Spectroscopy grid -->
+
+<a name="spect" class="sticky_anchor"></a>
+
+<div class="grid_header">Spectroscopy Observations <span class="grid_badge">5</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=100100827&param=spect','newspect',
+'width=800,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+</div>
+
+<div id="myGrid8" class="ag-theme-balham grid-width"></div>
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs8 = [
+	{
+		headerName: "Name", 
+		field: "splname",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agNumberColumnFilter", 
+		width: 160
+	},
+	{
+		headerName: "TOI", 
+		field: "stoi",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agTextColumnFilter", 
+		width: 120
+	},
+	{
+		headerName: "User", 
+		field: "specuser",
+		width: 140,
+		filter: "agTextColumnFilter",		
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "specobid", user_name: "specuser"}   
+	},
+	{
+		headerName: "Telescope", 
+		field: "stel",
+		filter: "agTextColumnFilter", 
+		width: 150  
+    },
+	{
+		headerName: "Instrument", 
+		field: "sinst",
+		filter: "agTextColumnFilter", 
+		width: 150
+    },
+	{
+		headerName: "Spectral resolution (R)", 
+		field: "ssres",
+		filter: "agNumberColumnFilter", 
+		width: 130
+	},
+	{
+		headerName: "Wavelength coverage", 
+		field: "swave",
+		filter: "agTextColumnFilter", 
+		width: 150
+    },
+	{
+		headerName: "SNR/resolution element", 
+		field: "ssnr1",
+		filter: "agNumberColumnFilter", 
+		width: 130
+    },
+	{
+		headerName: "SNR wavelength", 
+		field: "ssnr2",
+		filter: "agNumberColumnFilter", 
+		width: 120
+    },
+	{
+		headerName: "Appropriate to PRVs", 
+		field: "sapp",
+		filter: "agTextColumnFilter", 
+		width: 120
+    },
+	{
+		headerName: "Observation date (UT)", 
+		field: "sdate",
+		filter: "agTextColumnFilter", 
+		width: 120
+    },
+	{
+		headerName: "Notes", 
+		field: "snotes",
+		filter: "agTextColumnFilter",		   
+		tooltipField: 'snotes',
+		tooltipComponentParams: {column: 'snotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Edit", 
+		field: "spid",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "spec", edit_id: "spid", edit_user: "specuser", tid: "100100827",
+			my_user: "", my_status: ""},		
+	},
+	{
+		headerName: "Group", 
+		field: "sgroup",
+		filter: "agTextColumnFilter",		 
+		width: 120  
+	},
+	{
+		headerName: "Tag", 
+		field: "stag",
+		filter: "agNumberColumnFilter",
+		width: 120,
+		cellRenderer: TagCellRenderer
+	}
+];
+// end column definitions 
+
+// Row data
+var rowData8 = [{"splname":"","stoi":"TOI 185","stel":"Euler1.2m (1.2 m)","sinst":"CORALIE","ssres":60000,"swave":"3870 to 6890 Angstroms","ssnr1":64,"ssnr2":"5700 Angstroms","sapp":"Yes","sdate":"2007-09-15 ","snotes":"68 RVs 2007-09-15 to 2015-11-13: https:\/\/dace.unige.ch\/radialVelocities\/?pattern=Wasp-18 WASP-18 published by Hellier et al. 2009","specuser":"dyregaardnielsen","sgroup":"","stag":102816,"specobid":1123,"spid":19217},{"splname":"","stoi":"","stel":"LCO (1 m)","sinst":"NRES","ssres":53000,"swave":"380 to 860 nm","ssnr1":28.649999999999999,"ssnr2":"550 nm","sapp":"No","sdate":"2019-01-26 19:15:37","snotes":"NRES","specuser":"rabus","sgroup":"","stag":6665,"specobid":1667,"spid":2563},{"splname":"","stoi":"","stel":"LCO (1 m)","sinst":"NRES","ssres":53000,"swave":"380 to 860 nm","ssnr1":38.82,"ssnr2":"550 nm","sapp":"No","sdate":"2019-01-29 01:58:41","snotes":"NRES","specuser":"rabus","sgroup":"","stag":6677,"specobid":1667,"spid":2574},{"splname":"","stoi":"","stel":"LCO (1 m)","sinst":"NRES","ssres":53000,"swave":"380 to 860 nm","ssnr1":37.939999999999998,"ssnr2":"550 nm","sapp":"No","sdate":"2019-01-30 01:14:22","snotes":"NRES","specuser":"rabus","sgroup":"","stag":6687,"specobid":1667,"spid":2584},{"splname":"","stoi":"","stel":"LCO (1 m)","sinst":"NRES","ssres":53000,"swave":"380 to 860 nm","ssnr1":31.210000000000001,"ssnr2":"550 nm","sapp":"No","sdate":"2019-01-25 18:47:35","snotes":"NRES","specuser":"rabus","sgroup":"","stag":6583,"specobid":1667,"spid":2509}];
+
+// Grid options
+var gridOptions8 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+		menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Spectroscopy Observations</span>',
+
+	columnDefs: columnDefs8,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData8,
+    rowHeight: 38,
+    headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv8 = document.querySelector('#myGrid8');
+new agGrid.Grid(eGridDiv8, gridOptions8);
+
+</script>
+
+<!-- end Spectroscopy grid -->
+
+
+<!-- start Time Series grid -->
+
+<a name="tseries" class="sticky_anchor"></a>
+
+<div class="grid_header">Time Series Observations <span class="grid_badge">2</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=100100827&param=tseries','newtseries',
+'width=800,height=1200,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+</div>
+
+<div id="myGrid9" class="ag-theme-balham grid-width"></div>
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs9 = [
+	{
+		headerName: "Name", 
+		field: "tsplname",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agNumberColumnFilter", 
+		width: 160
+	},
+	{
+		headerName: "TOI", 
+		field: "tstoi",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agTextColumnFilter", 
+		width: 120
+	},
+	{
+		headerName: "User", 
+		field: "tsuser",
+		width: 140,
+		filter: "agTextColumnFilter",		
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "tsobid", user_name: "tsuser"}   
+	},
+	{
+		headerName: "Telescope", 
+		field: "tstel",
+		filter: "agTextColumnFilter",
+		width: 150
+	},
+	{
+		headerName: "Camera", 
+		field:"tscam",
+		filter: "agTextColumnFilter",
+		width: 150
+	},
+	{
+		headerName: "Filter", 
+		field:"tsfilt",
+		filter: "agTextColumnFilter",
+		width: 150
+	}, 
+	{
+		headerName: "Pixel scale (arcsec)", 
+		field:"tspix",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Estimated PSF (arcsec)", 
+		field:"tspsf",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Photometric Aperture Radius (pixel)", 
+		field:"tspar",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Transit Coverage", 
+		field:"tstcov",
+		filter: "agTextColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Faintest Neighbor delta Mag", 
+		field:"tsmag",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Observation date (UT)", 
+		field: "tsdate",
+		filter: "agTextColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Observation duration (m)", 
+		field: "tsdur",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Number of Observations", 
+		field: "tsnum",
+		filter: "agNumberColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Observation Type", 
+		field: "tstype",
+		filter: "agTextColumnFilter",
+		width: 120
+	},
+	{
+		headerName: "Notes", 
+		field: "tsnotes",
+		filter: "agTextColumnFilter",
+		tooltipField: 'tsnotes',
+		tooltipComponentParams: {column: 'tsnotes'},
+		tooltipComponent: CustomTooltip2
+	},
+	{
+		headerName: "Edit", 
+		field: "tsid",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "tser", edit_id: "tsid", edit_user: "tsuser", tid: "100100827",
+			my_user: "", my_status: ""},		
+	},	
+	{
+		headerName: "Group", 
+		field: "tsgroup",
+		filter: "agTextColumnFilter",		 
+		width: 120
+	},
+	{
+		headerName: "Tag", 
+		field: "tstag",
+		filter: "agNumberColumnFilter",
+		width: 120,
+		cellRenderer: TagCellRenderer
+	}
+];
+// end column definitions 
+
+// Row data
+var rowData9 = [{"tsplname":"TIC 100100827.01","tstoi":"TOI 185.01","tstel":"ExTrA (0.6 m)","tscam":"NIRvana 640 LN","tsfilt":"I: 879 (289) nm1.21 (0.68) microns","tspix":8,"tspsf":1.5,"tspar":0.5,"tstcov":"Full","tsmag":null,"tsdate":"2019-11-29","tsdur":null,"tsnum":null,"tstype":"","tsnotes":"transits on 29\/11\/19, 16\/12\/19, 01\/01\/20","tsuser":"cointepas","tsgroup":"tfopwg","tstag":107818,"tsobid":3068,"tsid":10776},{"tsplname":"TIC 100100827.01","tstoi":"TOI 185.01","tstel":"KELT South (0.042 m)","tscam":"Apogee Instruments AP16E","tsfilt":"Kodak Wratten No. 8 (Rk)","tspix":23,"tspsf":null,"tspar":null,"tstcov":"","tsmag":null,"tsdate":"2010-04-26","tsdur":null,"tsnum":null,"tstype":"","tsnotes":"","tsuser":"yao","tsgroup":"tfopwg","tstag":1348,"tsobid":1525,"tsid":905}];
+
+// Grid options
+var gridOptions9 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows4">No Time Series Observations</span>',
+
+	columnDefs: columnDefs9,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData9,
+    rowHeight: 38,
+    headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	suppressColumnVirtualisation: true, 
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv9 = document.querySelector('#myGrid9');
+new agGrid.Grid(eGridDiv9, gridOptions9);
+
+</script>
+
+<!-- end Time Series grid -->
+
+
+<!-- start Files grid -->
+
+<a name="files" class="sticky_anchor"></a>
+
+<div class="grid_header">Files <span class="grid_badge">24</span>
+
+<button class="myButt5" onClick="window.open('add_new.php?id=100100827&param=file','newfile',
+'width=800,height=900,status=yes,resizable=yes,scrollbars=yes');
+return false;"><i class="fa fa-plus" aria-hidden="true"></i> Add new</button>
+
+</div>
+
+
+<div id="myGrid10" class="ag-theme-balham grid-width"></div>
+
+
+<script type="text/javascript" charset="utf-8">
+
+var columnDefs10 = [
+	{
+		headerName: "Name", 
+		field: "fplname",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agNumberColumnFilter", 
+       	width: 160
+	},
+	{
+		headerName: "TOI", 
+		field: "ftoi",
+		pinned: 'left', 
+		lockPosition: true,
+		filter: "agTextColumnFilter", 
+    	width: 120
+    },
+	{
+		headerName: "Type", 
+		field: "ftype",
+		filter: "agTextColumnFilter",
+		width: 160
+	},
+	{
+		headerName: "File Name", 
+		field: "fname",
+		filter: "agTextColumnFilter",
+		minWidth: 120,
+		cellRenderer: FileCellRenderer,
+		cellRendererParams: {fname: "fname", fid: "fid", fext: "fext"}
+	},
+	{
+		headerName: "Description", 
+		field: "fdesc",		
+		filter: "agTextColumnFilter",
+		width: 350,
+		tooltipField: 'fdesc',
+		tooltipComponentParams: {column: 'fdesc'},
+		tooltipComponent: CustomTooltip3
+	},
+	{
+		headerName: "Date", 
+		field: "fdate",
+		filter: "agTextColumnFilter"
+	},
+	{
+		headerName: "User", 
+		field: "fuser",
+		width: 140,
+		filter: "agTextColumnFilter",		
+		cellRenderer: UserCellRenderer,
+		cellRendererParams: {user_id: "fobid", user_name: "fuser"}   
+	},
+	{
+		headerName: "Edit", 
+		field: "fid",
+		width: 120,
+		filter: false, 
+		sortable: false, 
+		suppressMenu: true,
+		cellRenderer: EditCellRenderer,
+		cellRendererParams: {edit_type: "file", edit_id: "fid", edit_user: "fuser", tid: "100100827",
+			my_user: "", my_status: ""},		
+	},
+	{
+		headerName: "Group", 
+		field: "fgroup",
+		filter: "agTextColumnFilter",		 
+		width: 120 
+	},
+	{
+		headerName: "Tag", 
+		field: "ftag",
+		filter: "agNumberColumnFilter",
+		width: 120,
+		cellRenderer: TagCellRenderer
+	}
+];
+// end column definitions 
+
+// Row data
+var rowData10 = [{"ftype":"Light_Curve","fname":"KELT_README.txt","fplname":"TIC 100100827.01","ftoi":"TOI 185.01","fdesc":"Read me file for the KELT lightcurve and corresponding phase plot","fdate":"2018-11-29 09:31:55","fuser":"yao","fgroup":"tfopwg","ftag":1348,"fobid":1525,"fid":4914,"fext":"txt"},{"ftype":"Light_Curve","fname":"100100827.185.01.KELT.V01.Phase.png","fplname":"TIC 100100827.01","ftoi":"TOI 185.01","fdesc":"Phase plot of KELT light curve","fdate":"2018-11-29 09:31:40","fuser":"yao","fgroup":"tfopwg","ftag":1348,"fobid":1525,"fid":4913,"fext":"png"},{"ftype":"Light_Curve","fname":"100100827.KELTS.V01","fplname":"TIC 100100827.01","ftoi":"TOI 185.01","fdesc":"KELT Light curve","fdate":"2018-11-29 09:31:05","fuser":"yao","fgroup":"tfopwg","ftag":1348,"fobid":1525,"fid":4912,"fext":"v01"},{"ftype":"Image","fname":"TIC100100827I-lc20220320-DAVEcentroids30min-period09-sector02.png","fplname":"","ftoi":"","fdesc":"DAVE Photocenter Images (30min cadence) of the TESS Triple-9 Catalog (Cacciapuoti et al 2022) Period is 10xExoFOP_Period","fdate":"2022-03-20 04:15:34","fuser":"cacciapuoti","fgroup":"","ftag":110988,"fobid":6491,"fid":267679,"fext":"png"},{"ftype":"Image","fname":"TIC100100827I-lc20220320-DAVEcentroids30min-period09-sector03.png","fplname":"","ftoi":"","fdesc":"DAVE Photocenter Images (30min cadence) of the TESS Triple-9 Catalog (Cacciapuoti et al 2022) Period is 10xExoFOP_Period","fdate":"2022-03-20 04:15:25","fuser":"cacciapuoti","fgroup":"","ftag":110630,"fobid":6491,"fid":267321,"fext":"png"},{"ftype":"Image","fname":"TIC100100827I-lc20220320-DAVEcentroids-period09-sector03.png","fplname":"","ftoi":"","fdesc":"DAVE Photocenter Images (30min cadence) of the TESS Triple-9 Catalog (Cacciapuoti et al 2022) Period is 10xExoFOP_Period","fdate":"2022-03-20 03:44:09","fuser":"cacciapuoti","fgroup":"","ftag":110630,"fobid":6491,"fid":265209,"fext":"png"},{"ftype":"Image","fname":"TIC100100827I-lc20220320-DAVEcentroids-period09-sector02.png","fplname":"","ftoi":"","fdesc":"DAVE Photocenter Images (2min cadence) of the TESS Triple-9 Catalog (Cacciapuoti et al 2022) Period is 10xExoFOP_Period","fdate":"2022-03-20 03:32:40","fuser":"cacciapuoti","fgroup":"","ftag":110730,"fobid":6491,"fid":263926,"fext":"png"},{"ftype":"Image","fname":"TIC100100827I-cz20200107.pdf","fplname":"","ftoi":"","fdesc":"SOAR speckle sensitivity curve and ACF preview","fdate":"2020-01-09 09:31:41","fuser":"ziegler","fgroup":"tfopwg","ftag":8718,"fobid":335,"fid":37454,"fext":"pdf"},{"ftype":"Image","fname":"TIC100100827I-at20200107_soarspeckle.fits","fplname":"","ftoi":"","fdesc":"speckle_ACF","fdate":"2020-01-09 03:58:33","fuser":"tokovinin","fgroup":"tfopwg","ftag":8652,"fobid":1386,"fid":37379,"fext":"fits"},{"ftype":"Spectrum","fname":"TIC100100827S-mr20190125.png","fplname":"","ftoi":"","fdesc":"NRES SpecMatch-Synth (tbrown@lcogt.net, KEY2017AB-002c)","fdate":"2019-11-18 13:07:03","fuser":"rabus","fgroup":"tfopwg","ftag":6583,"fobid":1667,"fid":28789,"fext":"png"},{"ftype":"Spectrum","fname":"TIC100100827S-mr20190126.png","fplname":"","ftoi":"","fdesc":"NRES SpecMatch-Synth (tbrown@lcogt.net, KEY2017AB-002c)","fdate":"2019-11-18 13:06:53","fuser":"rabus","fgroup":"tfopwg","ftag":6665,"fobid":1667,"fid":29129,"fext":"png"},{"ftype":"Spectrum","fname":"TIC100100827S-mr20190128.png","fplname":"","ftoi":"","fdesc":"NRES SpecMatch-Synth (tbrown@lcogt.net, KEY2017AB-002c)","fdate":"2019-11-18 13:06:43","fuser":"rabus","fgroup":"tfopwg","ftag":6677,"fobid":1667,"fid":29141,"fext":"png"},{"ftype":"Spectrum","fname":"TIC100100827S-mr20190129.png","fplname":"","ftoi":"","fdesc":"NRES SpecMatch-Synth (tbrown@lcogt.net, KEY2017AB-002c)","fdate":"2019-11-18 13:06:32","fuser":"rabus","fgroup":"tfopwg","ftag":6687,"fobid":1667,"fid":29151,"fext":"png"},{"ftype":"Other","fname":"TIC100100827.01O-ml20260310-raven.pdf","fplname":"","ftoi":"","fdesc":"Summary file for TIC 100100827.01, RAVEN, Lafarga et al. 2026 https:\/\/ui.adsabs.harvard.edu\/abs\/2026MNRAS.548ag512L\/abstract","fdate":"2026-06-08 04:10:03","fuser":"lafargamagro","fgroup":"","ftag":473932,"fobid":18696,"fid":1101520,"fext":"pdf"},{"ftype":"Other","fname":"TIC100100827O-lc20220320-DAVEsummary2min-period09-sector03.pdf","fplname":"","ftoi":"","fdesc":"DAVE Summary PDF (2min cadence) of the TESS Triple-9 Catalog (Cacciapuoti et al 2022) Period is 10xExoFOP_Period","fdate":"2022-03-20 04:37:34","fuser":"cacciapuoti","fgroup":"","ftag":112905,"fobid":6491,"fid":269226,"fext":"pdf"},{"ftype":"Other","fname":"TIC100100827O-lc20220320-DAVEsummary2min-period09-sector02.pdf","fplname":"","ftoi":"","fdesc":"DAVE Summary PDF (2min cadence) of the TESS Triple-9 Catalog (Cacciapuoti et al 2022) Period is 10xExoFOP_Period","fdate":"2022-03-20 04:37:32","fuser":"cacciapuoti","fgroup":"","ftag":112857,"fobid":6491,"fid":269178,"fext":"pdf"},{"ftype":"Other","fname":"TIC100100827O-lc20220320-DAVEmodelshift30min-period09-sector02.pdf","fplname":"","ftoi":"","fdesc":"DAVE Modshift PDF (30min cadence) of the TESS Triple-9 Catalog (Cacciapuoti et al 2022) Period is 10xExoFOP_Period","fdate":"2022-03-20 04:14:51","fuser":"cacciapuoti","fgroup":"","ftag":109622,"fobid":6491,"fid":265943,"fext":"pdf"},{"ftype":"Other","fname":"TIC100100827O-lc20220320-DAVEmodelshift30min-period09-sector03.pdf","fplname":"","ftoi":"","fdesc":"DAVE Modshift PDF (30min cadence) of the TESS Triple-9 Catalog (Cacciapuoti et al 2022) Period is 10xExoFOP_Period","fdate":"2022-03-20 04:14:51","fuser":"cacciapuoti","fgroup":"","ftag":109608,"fobid":6491,"fid":265929,"fext":"pdf"},{"ftype":"Other","fname":"TIC100100827O-lc20220320-DAVEmodelshift-period09-sector02.pdf","fplname":"","ftoi":"","fdesc":"DAVE Modshift PDF (2min cadence) of the TESS Triple-9 Catalog (Cacciapuoti et al 2022) Period is 10xExoFOP_Period","fdate":"2022-03-20 03:31:17","fuser":"cacciapuoti","fgroup":"","ftag":109558,"fobid":6491,"fid":262754,"fext":"pdf"},{"ftype":"Other","fname":"TIC100100827O-lc20220320-DAVEmodelshift-period09-sector03.pdf","fplname":"","ftoi":"","fdesc":"DAVE Modshift PDF (2min cadence) of the TESS Triple-9 Catalog (Cacciapuoti et al 2022) Period is 10xExoFOP_Period","fdate":"2022-03-20 03:31:16","fuser":"cacciapuoti","fgroup":"","ftag":109542,"fobid":6491,"fid":262738,"fext":"pdf"},{"ftype":"Other","fname":"TIC100100827O-je20190618.png","fplname":"","ftoi":"","fdesc":"EXOFASTv2 global fit","fdate":"2019-06-18 05:04:31","fuser":"eastman","fgroup":"tfopwg","ftag":4150,"fobid":88,"fid":17650,"fext":"png"},{"ftype":"Other","fname":"TIC100100827O-je20190515.tgz","fplname":"","ftoi":"","fdesc":"EXOFASTv2 global fit","fdate":"2019-05-31 19:25:12","fuser":"eastman","fgroup":"tfopwg","ftag":3978,"fobid":88,"fid":16494,"fext":"tgz"},{"ftype":"Other","fname":"TIC100100827O-je20190424.tgz","fplname":"","ftoi":"","fdesc":"EXOFASTv2 global fit","fdate":"2019-05-10 08:13:04","fuser":"eastman","fgroup":"tfopwg","ftag":3518,"fobid":88,"fid":14672,"fext":"tgz"},{"ftype":"Other","fname":"TIC100100827O-je20181212.tgz","fplname":"","ftoi":"","fdesc":"EXOFASTv2 global fit","fdate":"2019-01-03 12:08:15","fuser":"eastman","fgroup":"tfopwg","ftag":1617,"fobid":88,"fid":6809,"fext":"tgz"}];
+
+// Grid options
+var gridOptions10 = {
+	
+	popupParent: document.querySelector("body"),  /* prevent filter menu clipping */
+
+	defaultColDef: {
+    	sortable: true,
+        resizable: true,
+		wrapHeaderText: true,
+		autoHeaderHeight: true,
+        menuTabs: ['filterMenuTab'],
+		filterParams: {buttons: ['clear']}
+    },
+
+	overlayNoRowsTemplate:
+    '<span class="norows norows2">No Files</span>',
+
+	columnDefs: columnDefs10,
+	suppressContextMenu: true,
+  	animateRows: true,
+    rowData: rowData10,
+    rowHeight: 38,
+    headerHeight: 38,
+
+	tooltipShowDelay: 0,
+	tooltipHideDelay: 2000,
+
+	//suppressColumnVirtualisation: true,  /* don't need for files table */
+
+  	onGridReady: function($event) { 
+	  	$event.columnApi.autoSizeColumn(['fname'], true); 
+	  	 $('[data-toggle="popover"]').popover({'html': 'true', 'trigger': 'hover'});
+	},
+
+    domLayout: 'autoHeight',
+    enableCellTextSelection: true,
+};
+
+
+//
+// Draw the grid
+//
+var eGridDiv10 = document.querySelector('#myGrid10');
+new agGrid.Grid(eGridDiv10, gridOptions10);
+
+</script>
+
+
+<!-- end Files grid -->
+
+
+
+<button onclick="topFunction()" id="scrollBtn" 
+title="Top"><i class="fa fa-arrow-up" aria-hidden="true"></i> Top</button>
+
+<br><br><br>
+<center>
+
+<table>
+<tr>
+<td align=center valign=middle>
+
+
+<a target="nexsci" href="http://nexsci.caltech.edu/">
+<img src="images/nexsci.jpg" border="0" alt="nexsci"></a>
+&nbsp;
+
+<a target="caltech" href="http://www.caltech.edu/">
+<img src="images/caltech.jpg" border="0" alt="caltech"></a>
+&nbsp;
+
+<a target="nasa" href="http://www.nasa.gov/">
+<img src="images/nasa.png" border="0" alt="nasa"></a>
+&nbsp;
+
+<a target="kepler" href="https://www.nasa.gov/mission_pages/kepler/main/index.html">
+<img src="../images/kepler_crop.jpg" border="0" alt="kepler"></a>
+&nbsp;
+
+<a target="k2" href="https://www.nasa.gov/mission_pages/kepler/main/index.html">
+<img src="../images/k2.jpg" border="0" alt="k2"></a>
+&nbsp;
+
+<a target="tess" href="https://www.nasa.gov/tess-transiting-exoplanet-survey-satellite">
+<img src="images/tess.png" border="0" alt="tess"></a>
+
+<br><br>
+
+Questions? Contact us at <a href="/cdn-cgi/l/email-protection#95b5f0edfaf3fae5b8e6e0e5e5fae7e1d5fce5f4f6bbf6f4f9e1f0f6fdbbf0f1e0"><span class="__cf_email__" data-cfemail="3a5f42555c554a17494f4a4a55484e7a534a5b5914595b564e5f5952145f5e4f">[email&#160;protected]</span></a>.
+</td>
+</tr> 
+</table>
+
+<br><br><br><br><br><br>
+</center>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>
