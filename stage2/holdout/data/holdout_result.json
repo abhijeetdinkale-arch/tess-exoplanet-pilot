@@ -1,0 +1,125 @@
+{
+  "target": {
+    "tic": 31779649,
+    "role": "search",
+    "name": "later-sector holdout, weak preliminary signal",
+    "stellar_metadata": {
+      "ID": 31779649,
+      "ra": 50.3142877174192,
+      "dec": -70.7688910952693,
+      "Tmag": 12.0268,
+      "rad": 0.352866,
+      "mass": 0.337519,
+      "Teff": 3289,
+      "logg": 4.87115,
+      "contratio": 0.03175141
+    },
+    "files": [
+      {
+        "sector": 6,
+        "file": "tess2018349182500-s0006-0000000031779649-0126-s_lc.fits",
+        "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018349182500-s0006-0000000031779649-0126-s_lc.fits",
+        "sha256": "cf19cb1a99776812d4f15c039f97207556f027a4a2e69712aed9236e27e12640"
+      },
+      {
+        "sector": 10,
+        "file": "tess2019085135100-s0010-0000000031779649-0140-s_lc.fits",
+        "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2019085135100-s0010-0000000031779649-0140-s_lc.fits",
+        "sha256": "2ccc037a1e02cc8d2d5fbc4e3bc8ed5219aeff54558c0687dd3996d30f88ef9e"
+      }
+    ]
+  },
+  "independent_search": {
+    "tic": 31779649,
+    "role": "search",
+    "name": "later-sector holdout, weak preliminary signal",
+    "n_bins": 5834,
+    "sectors": 2,
+    "period_days": 13.191881581778574,
+    "epoch_btjd": 1476.8336025448427,
+    "duration_hours": 5.76,
+    "depth_ppm": 2112.9948833980006,
+    "depth_snr_white": 12.245816410886047,
+    "odd_even_sigma": 2.247326107093995,
+    "secondary_sigma": -1.3801413670072324,
+    "observed_events": 3,
+    "tls_period_days": 13.179368726471676,
+    "tls_sde": 10.484236883085721,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 13.19710402759359,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 6,
+        "depth": 0.0022089777294043156,
+        "error": 0.00023009938403941664,
+        "snr": 9.600102749627142
+      },
+      {
+        "sector": 10,
+        "depth": 0.002012471644686653,
+        "error": 0.00026103727340222397,
+        "snr": 7.70951833221802
+      }
+    ],
+    "headers": [
+      {
+        "sector": 6,
+        "crowdsap": 0.96221745,
+        "flfrcsap": 0.8222717,
+        "tessmag": 12.02680016,
+        "radius": 0.35286599,
+        "teff": 3289.0
+      },
+      {
+        "sector": 10,
+        "crowdsap": 0.96704149,
+        "flfrcsap": 0.78927964,
+        "tessmag": 12.02680016,
+        "radius": 0.35286599,
+        "teff": 3289.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 6,
+        "points": 34,
+        "depth": 0.0026154297742765342
+      },
+      {
+        "epoch": 1,
+        "sector": 6,
+        "points": 21,
+        "depth": 0.001341982070079073
+      },
+      {
+        "epoch": 9,
+        "sector": 10,
+        "points": 35,
+        "depth": 0.0020337045071430193
+      }
+    ],
+    "triage_pass": true,
+    "status": "needs pixel-level vetting; originality unestablished"
+  },
+  "original_ephemeris_test": {
+    "period_days": 14.351109802643059,
+    "epoch_btjd": 1336.8111095427846,
+    "duration_days": 0.18000000000000002,
+    "depth_ppm": 45.24619405277264,
+    "error_ppm_white": 178.84883379656165,
+    "white_snr": 0.2529856812163485,
+    "red_snr_diagnostic": 0.15132610536829225,
+    "noise_beta": 1.6717913977937957,
+    "in_transit_bins": 78,
+    "caveat": "The original period has no fitted uncertainty. A non-detection at the unadjusted epoch does not alone falsify it."
+  },
+  "original_measurement": {
+    "period_days": 14.351109802643059,
+    "depth_ppm": 1325.9435278083488,
+    "depth_snr_white": 8.528023765904774,
+    "epoch_btjd": 1336.8111095427846,
+    "duration_hours": 4.32
+  }
+}

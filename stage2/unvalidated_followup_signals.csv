@@ -1,0 +1,1 @@
+rank,tic,role,name,n_bins,sectors,period_days,epoch_btjd,duration_hours,depth_ppm,depth_snr_white,odd_even_sigma,secondary_sigma,observed_events,tls_period_days,tls_sde,methods_agree_1pct,two_day_trend_period,trend_stable_1pct,triage_pass,status,noise_beta,red_snr_diagnostic,bracketed_event_count,extended_triage_pass,nominal_radius_rearth_if_central_undiluted

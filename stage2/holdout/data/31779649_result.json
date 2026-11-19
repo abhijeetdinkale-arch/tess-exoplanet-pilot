@@ -1,0 +1,74 @@
+{
+  "tic": 31779649,
+  "role": "search",
+  "name": "later-sector holdout, weak preliminary signal",
+  "n_bins": 5834,
+  "sectors": 2,
+  "period_days": 13.191881581778574,
+  "epoch_btjd": 1476.8336025448427,
+  "duration_hours": 5.76,
+  "depth_ppm": 2112.9948833980006,
+  "depth_snr_white": 12.245816410886047,
+  "odd_even_sigma": 2.247326107093995,
+  "secondary_sigma": -1.3801413670072324,
+  "observed_events": 3,
+  "tls_period_days": 13.179368726471676,
+  "tls_sde": 10.484236883085721,
+  "methods_agree_1pct": true,
+  "two_day_trend_period": 13.19710402759359,
+  "trend_stable_1pct": true,
+  "sector_tests": [
+    {
+      "sector": 6,
+      "depth": 0.0022089777294043156,
+      "error": 0.00023009938403941664,
+      "snr": 9.600102749627142
+    },
+    {
+      "sector": 10,
+      "depth": 0.002012471644686653,
+      "error": 0.00026103727340222397,
+      "snr": 7.70951833221802
+    }
+  ],
+  "headers": [
+    {
+      "sector": 6,
+      "crowdsap": 0.96221745,
+      "flfrcsap": 0.8222717,
+      "tessmag": 12.02680016,
+      "radius": 0.35286599,
+      "teff": 3289.0
+    },
+    {
+      "sector": 10,
+      "crowdsap": 0.96704149,
+      "flfrcsap": 0.78927964,
+      "tessmag": 12.02680016,
+      "radius": 0.35286599,
+      "teff": 3289.0
+    }
+  ],
+  "events": [
+    {
+      "epoch": 0,
+      "sector": 6,
+      "points": 34,
+      "depth": 0.0026154297742765342
+    },
+    {
+      "epoch": 1,
+      "sector": 6,
+      "points": 21,
+      "depth": 0.001341982070079073
+    },
+    {
+      "epoch": 9,
+      "sector": 10,
+      "points": 35,
+      "depth": 0.0020337045071430193
+    }
+  ],
+  "triage_pass": true,
+  "status": "needs pixel-level vetting; originality unestablished"
+}

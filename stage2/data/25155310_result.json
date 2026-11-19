@@ -1,0 +1,158 @@
+{
+  "tic": 25155310,
+  "role": "control",
+  "name": "WASP-126 b",
+  "n_bins": 7481,
+  "sectors": 2,
+  "period_days": 3.288655211276092,
+  "epoch_btjd": 1327.5231515330008,
+  "duration_hours": 3.12,
+  "depth_ppm": 6260.745450277216,
+  "depth_snr_white": 162.9606879283663,
+  "odd_even_sigma": 1.1066996033228618,
+  "secondary_sigma": -1.656007674952284,
+  "observed_events": 16,
+  "tls_period_days": 3.289103195358589,
+  "tls_sde": 37.21510262926785,
+  "methods_agree_1pct": true,
+  "two_day_trend_period": 3.2885169820660867,
+  "trend_stable_1pct": true,
+  "sector_tests": [
+    {
+      "sector": 1,
+      "depth": 0.006278087695970824,
+      "error": 5.439430217975906e-05,
+      "snr": 115.41811264024258
+    },
+    {
+      "sector": 2,
+      "depth": 0.006243310368947985,
+      "error": 5.463770342907843e-05,
+      "snr": 114.26743763218398
+    }
+  ],
+  "headers": [
+    {
+      "sector": 1,
+      "crowdsap": 0.97252083,
+      "flfrcsap": 0.88525611,
+      "tessmag": 10.61030006,
+      "radius": 1.24175,
+      "teff": 5675.54003906
+    },
+    {
+      "sector": 2,
+      "crowdsap": 0.97241974,
+      "flfrcsap": 0.89915574,
+      "tessmag": 10.61030006,
+      "radius": 1.24175,
+      "teff": 5675.54003906
+    }
+  ],
+  "events": [
+    {
+      "epoch": 0,
+      "sector": 1,
+      "points": 19,
+      "depth": 0.00593911762555388
+    },
+    {
+      "epoch": 1,
+      "sector": 1,
+      "points": 19,
+      "depth": 0.006174171734306455
+    },
+    {
+      "epoch": 2,
+      "sector": 1,
+      "points": 19,
+      "depth": 0.00611261373639016
+    },
+    {
+      "epoch": 3,
+      "sector": 1,
+      "points": 19,
+      "depth": 0.006392471284494716
+    },
+    {
+      "epoch": 4,
+      "sector": 1,
+      "points": 18,
+      "depth": 0.006312807510397089
+    },
+    {
+      "epoch": 5,
+      "sector": 1,
+      "points": 19,
+      "depth": 0.006302029894615924
+    },
+    {
+      "epoch": 6,
+      "sector": 1,
+      "points": 19,
+      "depth": 0.006030542875772094
+    },
+    {
+      "epoch": 7,
+      "sector": 1,
+      "points": 19,
+      "depth": 0.006049958257316801
+    },
+    {
+      "epoch": 9,
+      "sector": 2,
+      "points": 19,
+      "depth": 0.005944066974332141
+    },
+    {
+      "epoch": 10,
+      "sector": 2,
+      "points": 19,
+      "depth": 0.00630704907935864
+    },
+    {
+      "epoch": 11,
+      "sector": 2,
+      "points": 19,
+      "depth": 0.006338978411032148
+    },
+    {
+      "epoch": 12,
+      "sector": 2,
+      "points": 19,
+      "depth": 0.0059516215917555515
+    },
+    {
+      "epoch": 13,
+      "sector": 2,
+      "points": 18,
+      "depth": 0.0062690712137718485
+    },
+    {
+      "epoch": 14,
+      "sector": 2,
+      "points": 18,
+      "depth": 0.006129358861968748
+    },
+    {
+      "epoch": 15,
+      "sector": 2,
+      "points": 18,
+      "depth": 0.006254970604049781
+    },
+    {
+      "epoch": 16,
+      "sector": 2,
+      "points": 19,
+      "depth": 0.006257565144271893
+    }
+  ],
+  "status": "known-planet recovery control; not an original candidate",
+  "triage_pass": false,
+  "tls_template_options": {
+    "period_max": 20,
+    "oversampling_factor": 3,
+    "duration_grid_step": 1.2
+  },
+  "stellar_metadata": {}
+}

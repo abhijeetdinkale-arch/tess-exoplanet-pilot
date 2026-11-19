@@ -1,0 +1,118 @@
+{
+  "tic": 176875890,
+  "role": "search",
+  "name": "metadata-screened dwarf",
+  "n_bins": 13009,
+  "sectors": 4,
+  "period_days": 14.401114579839662,
+  "epoch_btjd": 1338.9674908325792,
+  "duration_hours": 3.12,
+  "depth_ppm": 430.7547402576661,
+  "depth_snr_white": 11.76189308214693,
+  "odd_even_sigma": 11.53714875586545,
+  "secondary_sigma": -1.7318674529921179,
+  "observed_events": 2,
+  "tls_period_days": 11.473765064129598,
+  "tls_sde": 9.998666538734716,
+  "methods_agree_1pct": false,
+  "two_day_trend_period": 4.974257412558582,
+  "trend_stable_1pct": false,
+  "sector_tests": [
+    {
+      "sector": 1,
+      "depth": NaN,
+      "error": NaN,
+      "snr": NaN
+    },
+    {
+      "sector": 2,
+      "depth": NaN,
+      "error": NaN,
+      "snr": NaN
+    },
+    {
+      "sector": 3,
+      "depth": NaN,
+      "error": NaN,
+      "snr": NaN
+    },
+    {
+      "sector": 4,
+      "depth": 0.00044644042735197953,
+      "error": 3.892367907835143e-05,
+      "snr": 11.469635911171633
+    }
+  ],
+  "headers": [
+    {
+      "sector": 1,
+      "crowdsap": 0.95646495,
+      "flfrcsap": 0.95356083,
+      "tessmag": 8.26200008,
+      "radius": 1.14459002,
+      "teff": 5995.60009766
+    },
+    {
+      "sector": 2,
+      "crowdsap": 0.95639592,
+      "flfrcsap": 0.95496833,
+      "tessmag": 8.26200008,
+      "radius": 1.14459002,
+      "teff": 5995.60009766
+    },
+    {
+      "sector": 3,
+      "crowdsap": 0.95663929,
+      "flfrcsap": 0.95226318,
+      "tessmag": 8.26200008,
+      "radius": 1.14459002,
+      "teff": 5995.60009766
+    },
+    {
+      "sector": 4,
+      "crowdsap": 0.95655799,
+      "flfrcsap": 0.955832,
+      "tessmag": 8.26200008,
+      "radius": 1.14459002,
+      "teff": 5995.60009766
+    }
+  ],
+  "events": [
+    {
+      "epoch": 5,
+      "sector": 4,
+      "points": 16,
+      "depth": 0.000867157716548439
+    },
+    {
+      "epoch": 6,
+      "sector": 4,
+      "points": 18,
+      "depth": 2.0890731442735344e-05
+    }
+  ],
+  "triage_pass": false,
+  "status": "not promoted by pilot triage; planetary origin unestablished",
+  "tls_template_options": {
+    "period_max": 20,
+    "oversampling_factor": 3,
+    "duration_grid_step": 1.2,
+    "R_star": 1.14459,
+    "R_star_min": 0.915672,
+    "R_star_max": 1.373508,
+    "M_star": 1.1,
+    "M_star_min": 0.8800000000000001,
+    "M_star_max": 1.32
+  },
+  "stellar_metadata": {
+    "ID": 176875890,
+    "ra": 101.108787914882,
+    "dec": -77.2457414252175,
+    "Tmag": 8.262,
+    "rad": 1.14459,
+    "mass": 1.1,
+    "Teff": 5995.6,
+    "logg": 4.36216,
+    "contratio": 0.04368216
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "python": "3.9.6",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "code_sha256": {
+    "analyze_stage2.py": "6d87b709cca9242e9461448347ad87eae59b5f31ad4c07c6c2e9aa1dfdb492c1",
+    "inject_stage2.py": "16dbc78137ca468abd26ea852bac30a7f4567e73789341440cdb22bdbbf708bc",
+    "acquire.py": "206ddac892256aeb5997cdbb5914e99e0ea7cf9bf54d30aa9ec7560fbbd67e95",
+    "verify_stage2.py": "9f01a31cc731733f721765c35c15963affec47a64652930b763b78861c4ecb97",
+    "crosscheck.py": "488eb3a4b90b227b92e2cb1adc536609215a40083d2bafe1fb1c81ede7380065",
+    "acquire_holdout.py": "b6e65a0c2e745b3d2c160862f03a93b09f5bffde4a38ee982f48b0dfb3cd45bb",
+    "crosscheck_stage2.py": "8e395677d3e2b80e92f1d6052d0df54ff7f94107f8e3435a8f35312309529f3b",
+    "robustness.py": "b43b234249b746703734964704d07d1327fc2623b285680f224facf7c23bc98d",
+    "check_mask_injections.py": "9ea29f1844197e6f911dd54f68941a64746f703b1655d10e330b9b8917ad41ce",
+    "analyze_holdout.py": "15d059a0b16e5c40380f09a7cb4102a61c27ae5371dea6a828eaee35c026e2b3",
+    "report_stage2.py": "d2c7d583a9ef2703990facab4fffed40e8d420040e03649c17e236918ef042ee",
+    "ancillary.py": "8141ae7ec9bdb0e67744cb66c1363553372ba8e376d61383436441862385f1bd",
+    "vet_stage2.py": "8012c8282e8dd6969cb26e9f391c2807fc04d6e13a0d7b0e84b219e0712fedcd",
+    "literature_stage2.py": "ff2e528113b32b45956502ec776a0dee61cdddad10777960ca0899215f7734d4",
+    "artifact_check_stage2.py": "02c238f593c0f3c41dd0f7b15eb076b6e1becf178ae2886b018b560023b6b106",
+    "verify.py": "fd5e6ea1fa15776bc227b614857fa85b746ea7d0b1e34382d73b4f0a786eec08",
+    "acquire_stage2.py": "7328f385405af198041be986eb232bf4c54c1e7c9a220cbba8f0600b5671fb57",
+    "report.py": "f63cba1b714da7423f883f765b31609adca9fbc1e4443e126d6f6f556629e58b",
+    "source_recheck.py": "9966351f4d4f7d1839a87f525c7a34c42ddac33946f13ab112f89428cf48b6a3",
+    "analyze.py": "7d7bb6c09dc954e8f32e04db3203565f95c9b498b28d21cc4734766b777450cd"
+  },
+  "n_search_targets": 24,
+  "n_initial_passes": 1,
+  "n_extended_passes": 0,
+  "method_status": "exploratory; no discovery established"
+}

@@ -1,0 +1,3 @@
+tic,period_days,depth_ppm,duration_days,original_strongest_period,masked_strongest_period,masked_fundamental_match_1pct,masked_baseline_already_matches_1pct,new_masked_fundamental_match_1pct
+262875656,3.1,500.0,0.08,17.772228740565076,3.0996728492848953,True,False,True
+262875656,14.35,2000.0,0.08,17.772228740565076,14.350795796499272,True,False,True

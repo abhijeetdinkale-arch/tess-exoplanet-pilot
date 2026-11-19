@@ -1,0 +1,1459 @@
+{
+  "retrieved_utc": "2026-11-18T22:50:31.749541+00:00",
+  "seed": 20261120,
+  "eligible_multisector_ids": 6644,
+  "metadata_pool_ids": [
+    260075733,
+    300243981,
+    278897282,
+    220428348,
+    167551581,
+    364393829,
+    149125377,
+    358337087,
+    55603501,
+    234349272,
+    38941401,
+    237928675,
+    55497281,
+    55368744,
+    167894019,
+    149218350,
+    260608260,
+    200740049,
+    177283605,
+    140633473,
+    300163348,
+    349643750,
+    279950551,
+    167696728,
+    38633445,
+    167697441,
+    32050031,
+    41254937,
+    358710635,
+    197794938,
+    300015239,
+    389320701,
+    220538050,
+    207172739,
+    176958231,
+    220395677,
+    350620788,
+    200701308,
+    207172859,
+    29835336,
+    382604704,
+    279957111,
+    300329728,
+    149976276,
+    197880774,
+    149502001,
+    238227273,
+    271903832,
+    32051872,
+    370112122,
+    237922071,
+    200724226,
+    31851830,
+    306668667,
+    278899512,
+    279054946,
+    176980774,
+    262873951,
+    260371014,
+    262614769,
+    220411238,
+    166970183,
+    220555023,
+    348957793,
+    207203428,
+    25116013,
+    373779371,
+    300011200,
+    370221617,
+    260372062,
+    31748536,
+    278822869,
+    167888675,
+    349831092,
+    38939585,
+    142082642,
+    300039724,
+    141121890,
+    381950979,
+    33716196,
+    140598047,
+    391891312,
+    177255509,
+    167305187,
+    364424408,
+    179043292,
+    237935105,
+    55402580,
+    30467930,
+    31929321,
+    388180003,
+    272130547,
+    150299167,
+    30105662,
+    167044654,
+    350716888,
+    38461883,
+    141280939,
+    364592454,
+    29828884,
+    38511061,
+    32090208,
+    167010763,
+    207239424,
+    149988523,
+    374859744,
+    308919081,
+    176875890,
+    32036415,
+    197891489,
+    284195833,
+    32034088,
+    55501818,
+    41594564,
+    31528507,
+    198035119,
+    25153635,
+    149218683,
+    140946237,
+    279738464,
+    29780677,
+    279673145,
+    382033285,
+    220421994,
+    349683062,
+    167718729,
+    279430029,
+    272357310,
+    231074032,
+    293271518,
+    177179614,
+    177114260,
+    300242150,
+    260502294,
+    31743118,
+    38908257,
+    279637890,
+    38826026,
+    33715956,
+    200769793,
+    220477393,
+    260162387,
+    150028806,
+    349765331,
+    177307515,
+    140760006,
+    382636389,
+    32069304,
+    306828965,
+    382247276,
+    375090431,
+    177283812,
+    271886952,
+    349057168,
+    237918270,
+    167343765,
+    393491843,
+    349274292,
+    293268667,
+    197830591,
+    167168801,
+    32052179,
+    279742586,
+    348898884,
+    259862131,
+    238185398,
+    167719689,
+    391925508,
+    389363675,
+    350298948,
+    231122278,
+    141422339,
+    149930946,
+    176932493,
+    350857661,
+    31655633,
+    453095360,
+    293269164,
+    197804884,
+    311925818,
+    141028120,
+    349410895,
+    30108310,
+    31796824,
+    272234061,
+    237925714,
+    149177271,
+    150064238,
+    272237975,
+    150513591,
+    141543744,
+    306576345,
+    233966810,
+    30718787,
+    358111274,
+    271900514,
+    364588931,
+    141621885,
+    349768557,
+    404971384,
+    149570380,
+    231123352,
+    350580827,
+    220478522,
+    55272119,
+    38586374,
+    279956826,
+    381978837,
+    177032912,
+    349308191,
+    375089118,
+    271698144,
+    55272819,
+    167308501,
+    350522196,
+    300557107,
+    38815302,
+    350183820,
+    141526439,
+    31412845,
+    141407149,
+    166972537,
+    167797530,
+    316976676,
+    271890182,
+    55451697,
+    220576334,
+    149601140,
+    300013489,
+    177082055,
+    349484930,
+    220398169,
+    349679418,
+    167204699,
+    279740733,
+    279251008,
+    306773646,
+    348841745,
+    140630124,
+    278051906,
+    55755059,
+    141185142,
+    33831637,
+    55746206,
+    149216532,
+    382572696,
+    407621011,
+    299899690,
+    40716679,
+    272000965,
+    38572963,
+    262875656,
+    32153468,
+    350560959,
+    140939704,
+    349275562,
+    294872166,
+    260416268,
+    179304899,
+    238190023,
+    260188534,
+    364306308,
+    38585033,
+    300653642,
+    179305059,
+    33834447,
+    167696018,
+    31704987,
+    278141632,
+    141944488,
+    32000625,
+    220478211,
+    293345927,
+    306631299,
+    308991822,
+    350843962,
+    306470049,
+    271699102,
+    176958411,
+    306930089,
+    293273032,
+    309657610,
+    177080894,
+    350345319,
+    30031439,
+    237915523,
+    260268121,
+    260131665,
+    150321330,
+    142106624,
+    55652594,
+    38877648,
+    207210374,
+    149625812,
+    281582749,
+    370139729,
+    31181554,
+    374859230,
+    38711685,
+    372848262,
+    339770817,
+    260239177,
+    177309987,
+    279159241,
+    271797685,
+    220408144,
+    30401301,
+    31528728,
+    389624081,
+    167796443,
+    300513188,
+    389444166,
+    140661595,
+    453079732,
+    294929896,
+    150441800,
+    142051349,
+    350763936,
+    55385205,
+    167549256,
+    349766265,
+    55555531,
+    300242735,
+    140894185,
+    31672757,
+    276861077,
+    300136653,
+    220475265,
+    262922645,
+    271638135,
+    141414217,
+    358049304,
+    279649057,
+    349061881,
+    270503901,
+    38698751,
+    350768296,
+    167163613,
+    350860764,
+    31741686,
+    38909490,
+    260297724,
+    237917066,
+    272089457,
+    31961302,
+    179639066,
+    349647167,
+    150442264,
+    349304574,
+    262610283,
+    260638705,
+    179376451,
+    373843860,
+    294208238,
+    31744717,
+    358247731,
+    150438041,
+    207208753,
+    276934673,
+    350584303,
+    260002453,
+    382200208,
+    300444376,
+    197847447,
+    167040411,
+    231746897,
+    177309964,
+    177389302,
+    388182341,
+    220436467,
+    149158789,
+    382268257,
+    396722777,
+    176954865,
+    33733773,
+    149930656,
+    167169110,
+    25153404,
+    141123049,
+    309617117,
+    231739745,
+    177036523,
+    176985564,
+    350655701,
+    358288964,
+    150359982,
+    348962012,
+    350586063,
+    259886730,
+    220523550,
+    38812902,
+    381974367,
+    177038190,
+    237928392,
+    372849630,
+    300090645,
+    382200946,
+    382265960,
+    176871672,
+    220473037,
+    150430431,
+    350146296,
+    382302322,
+    177254154,
+    350581264,
+    55527074,
+    425084702,
+    176935123,
+    382159212,
+    150062772,
+    350623578,
+    278897378,
+    220524167,
+    309756187,
+    167549278,
+    150250236,
+    350099491,
+    150100421,
+    31798732,
+    149498548,
+    339770749,
+    150145438,
+    55662942,
+    38518851,
+    300034670,
+    38587506,
+    259961168,
+    364589064,
+    260161186,
+    167793536,
+    150431518,
+    55481208,
+    237937459,
+    220390137,
+    176983552,
+    220567238,
+    235057105,
+    140997242,
+    31779649,
+    358403148,
+    453095489,
+    149971537,
+    233959314,
+    141407159,
+    382102348,
+    141334793,
+    391948885,
+    279356535,
+    150029272,
+    294207756,
+    350619392,
+    207239763,
+    38763021,
+    299945072,
+    38877496,
+    149394257,
+    167524365,
+    142109665,
+    198003939,
+    177354239,
+    29759938,
+    31264898,
+    29778225,
+    55780996,
+    349828966,
+    306575290,
+    425997839,
+    375063320,
+    167123437,
+    348956945,
+    41254308,
+    295072161,
+    260542756,
+    141413219,
+    260637875,
+    388204750,
+    141867627,
+    350622144,
+    140636189,
+    300603045,
+    349784936,
+    220399066,
+    149251911,
+    349572706,
+    141825369,
+    30190251,
+    149573096,
+    278824412,
+    150065151,
+    140687826,
+    272187410,
+    348894229,
+    350824219,
+    220575090,
+    31998055,
+    300164610,
+    349304257,
+    382157798,
+    140799035,
+    142109390,
+    350295056,
+    349762144,
+    38696692,
+    30314282,
+    276936320,
+    38813258,
+    41462913,
+    262876502,
+    278991483,
+    55404385,
+    271900492,
+    150271169
+  ],
+  "metadata_acceptable_count": 192,
+  "rule": "Exclude pilot and all cached TOI/confirmed TIC hosts; >=3 sectors among 1-4; random 512 pool; rad 0.25-1.5 R_sun, Tmag 8-12.5, Teff 2800-6500 K, logg>=4, contratio 0-0.1; choose up to 24 lowest Tmag+10log10(radius). Not a completeness sample.",
+  "targets": [
+    {
+      "tic": 316976676,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 316976676,
+        "ra": 55.5253272942583,
+        "dec": -61.3913585802284,
+        "Tmag": 12.0093,
+        "rad": 0.257512,
+        "mass": 0.229035,
+        "Teff": 3241,
+        "logg": 4.97637,
+        "contratio": 0.00418250263
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000316976676-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000316976676-0120-s_lc.fits",
+          "sha256": "1c9806c96aecd0422642dd53b65f3bdf210a305bdbabb47b262430cb74b06565"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000316976676-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000316976676-0121-s_lc.fits",
+          "sha256": "bff306d58481d811187494c52f9e8ed20237a1481fd74217b3e43bc4bac27b57"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000316976676-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000316976676-0123-s_lc.fits",
+          "sha256": "6c24a0c0c22d54b360f634b67539b32b02890edd62ae3003c9bdbab9d8fffa86"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000316976676-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000316976676-0124-s_lc.fits",
+          "sha256": "9fb626b09e421b0220a8e159fa92cf2e4bb0a8913f0a9098a9d7c074e20daf06"
+        }
+      ]
+    },
+    {
+      "tic": 207172739,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 207172739,
+        "ra": 46.5727311924205,
+        "dec": -55.4862538539706,
+        "Tmag": 12.1407,
+        "rad": 0.308145,
+        "mass": 0.285932,
+        "Teff": 3318,
+        "logg": 4.91682,
+        "contratio": 0.004647232
+      },
+      "files": [
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000207172739-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000207172739-0121-s_lc.fits",
+          "sha256": "f592401c391f828b03b1629aaefaa285c09e33a18c1bc3c6359401ffb13f263b"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000207172739-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000207172739-0123-s_lc.fits",
+          "sha256": "28799c3a978fd413250decd325a9c9adbbaa34f7166a41a9662fab5382f2a289"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000207172739-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000207172739-0124-s_lc.fits",
+          "sha256": "9749360806e9c96fc0327fc7ec7ef7aa45aad27d070e79bb84cc7a7551b5cf25"
+        }
+      ]
+    },
+    {
+      "tic": 141621885,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 141621885,
+        "ra": 89.238125383575,
+        "dec": -73.516499843983,
+        "Tmag": 12.36,
+        "rad": 0.314101,
+        "mass": 0.292769,
+        "Teff": 3326,
+        "logg": 4.91045,
+        "contratio": 0.04665425
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000141621885-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000141621885-0120-s_lc.fits",
+          "sha256": "31a9eb78c6ce3dc47d70eac96629107ffa206e386646144f922a9797c664b303"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000141621885-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000141621885-0121-s_lc.fits",
+          "sha256": "801175cf8bb673c4036d7fc55b5b08f8ce4208782fc1faaf4b086bc1a65393d2"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000141621885-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000141621885-0123-s_lc.fits",
+          "sha256": "fed85c2e5b93290d8412e978109fd69b8521fa4ca56579fa8c3626f5b0abd635"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000141621885-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000141621885-0124-s_lc.fits",
+          "sha256": "f5e48c6b33ec675a7802c8e86c1be273b082674dc7eaaf02f62402a4e29d9edd"
+        }
+      ]
+    },
+    {
+      "tic": 141543744,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 141543744,
+        "ra": 87.9414450939947,
+        "dec": -76.3489786174991,
+        "Tmag": 12.4496,
+        "rad": 0.308933,
+        "mass": 0.286836,
+        "Teff": 3576,
+        "logg": 4.91597,
+        "contratio": 0.01342208
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000141543744-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000141543744-0120-s_lc.fits",
+          "sha256": "f95a5c5a985f508c20d41b81edac5bb857232c296078303c8e5d929e9a118c18"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000141543744-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000141543744-0121-s_lc.fits",
+          "sha256": "a35431551cfd1ac14d311c7dce76ece4e1c97441a96ff006f66b134fe83288db"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000141543744-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000141543744-0123-s_lc.fits",
+          "sha256": "c28787bf607bc9c8f4c937efedcba70eacc138b72c3f9deaec33c7b79b6a69db"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000141543744-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000141543744-0124-s_lc.fits",
+          "sha256": "2305aa1cd64d2862cba81ac25cca47978ee6f53d8e15267f246c5bbfdf963718"
+        }
+      ]
+    },
+    {
+      "tic": 31779649,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 31779649,
+        "ra": 50.3142877174192,
+        "dec": -70.7688910952693,
+        "Tmag": 12.0268,
+        "rad": 0.352866,
+        "mass": 0.337519,
+        "Teff": 3289,
+        "logg": 4.87115,
+        "contratio": 0.03175141
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000031779649-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000031779649-0120-s_lc.fits",
+          "sha256": "3bae88ad89e40598ae3d974370cab92b7e514230ef0467660486700b1c2a0b20"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000031779649-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000031779649-0121-s_lc.fits",
+          "sha256": "5891da608a9471977e409e11ce69eb1daa415a96e707f0db34f0902a57ebe232"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000031779649-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000031779649-0123-s_lc.fits",
+          "sha256": "7e5d0890adeb685214a8ab83dc56615a1868b85724d81347e824a187a636a834"
+        }
+      ]
+    },
+    {
+      "tic": 349766265,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 349766265,
+        "ra": 112.967099453941,
+        "dec": -61.6921830051857,
+        "Tmag": 8.1145,
+        "rad": 0.871713,
+        "mass": 0.97,
+        "Teff": 5529.09,
+        "logg": 4.54409,
+        "contratio": 0.00146749686
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000349766265-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000349766265-0120-s_lc.fits",
+          "sha256": "1fd1d9d34a16fe15d55d60b56ba01d35f6e739625f1f46917cb7e8ecf9f98039"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000349766265-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000349766265-0123-s_lc.fits",
+          "sha256": "ef5d0b38fbadcfe2c2b1f671f8a60f6b9e867da8f6103b99c673cda894be3139"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000349766265-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000349766265-0124-s_lc.fits",
+          "sha256": "a3108c4c791e2c5cb978d50d8edad2399deb592c9ef0d3d5f353807a784dd790"
+        }
+      ]
+    },
+    {
+      "tic": 166970183,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 166970183,
+        "ra": 94.6082363864735,
+        "dec": -67.066788506683,
+        "Tmag": 11.8506,
+        "rad": 0.374329,
+        "mass": 0.362241,
+        "Teff": 3468,
+        "logg": 4.85056,
+        "contratio": 0.060438294
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000166970183-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000166970183-0120-s_lc.fits",
+          "sha256": "6e0e2cadc26fa59356f19eaec3cf2a7e76438b72e8ef6c27c3f876a37975a7e0"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000166970183-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000166970183-0121-s_lc.fits",
+          "sha256": "40ac45833f97259f1ec0f171a17a7c7a4facd912dc23ec2cadb00e169e6eecfe"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000166970183-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000166970183-0124-s_lc.fits",
+          "sha256": "a7db58fb7dc98115163824938fc693510826b5afdbb50c1f0732f04a47819d61"
+        }
+      ]
+    },
+    {
+      "tic": 278824412,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 278824412,
+        "ra": 100.394144313321,
+        "dec": -58.7783402469861,
+        "Tmag": 9.3307,
+        "rad": 0.73663,
+        "mass": 0.84,
+        "Teff": 5027.36,
+        "logg": 4.62785,
+        "contratio": 0.00114080869
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000278824412-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000278824412-0120-s_lc.fits",
+          "sha256": "792f0638bc1ba0e44ea37377cbe6f6801f1daefb090051d50f2635b238429b8b"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000278824412-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000278824412-0121-s_lc.fits",
+          "sha256": "a5ce160f20ce88c34972ee9fb2cb0e8002ec183cc21ca1ab108b0080ed40bd4e"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000278824412-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000278824412-0123-s_lc.fits",
+          "sha256": "d5f2363b6a1def46a15f8131fc5a02362be19cd6123fd302017cdfb662c5551a"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000278824412-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000278824412-0124-s_lc.fits",
+          "sha256": "e7786a1cf15bb78efdc75d55b8930406826336f499f471acae7fab268d5e136d"
+        }
+      ]
+    },
+    {
+      "tic": 140894185,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 140894185,
+        "ra": 76.5111753794159,
+        "dec": -73.501389728663,
+        "Tmag": 9.0948,
+        "rad": 0.781192,
+        "mass": 0.8,
+        "Teff": 4909,
+        "logg": 4.55564,
+        "contratio": 0.007778849
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000140894185-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000140894185-0120-s_lc.fits",
+          "sha256": "e2c8cd740b8027f47bb463acbc281858a869416cba5cdad23b23e83a7bb2f2af"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000140894185-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000140894185-0121-s_lc.fits",
+          "sha256": "fcb62f1bb14462fcb6029de812e3da9a728511b92e03f1ee110129f8b71b81fb"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000140894185-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000140894185-0123-s_lc.fits",
+          "sha256": "7bdfccc27ba62e4fe79e393e905ffd433c090542cd9448298ba586f055a4a133"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000140894185-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000140894185-0124-s_lc.fits",
+          "sha256": "9ff029d3346dd117c48f830ab821ab820c91f46015cbb94bda5af3c193464903"
+        }
+      ]
+    },
+    {
+      "tic": 358403148,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 358403148,
+        "ra": 78.1346283414325,
+        "dec": -57.842611743907,
+        "Tmag": 11.8445,
+        "rad": 0.421919,
+        "mass": 0.415989,
+        "Teff": 3596,
+        "logg": 4.80669,
+        "contratio": 0.00267699244
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000358403148-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000358403148-0120-s_lc.fits",
+          "sha256": "5dc06ce27a2853a99ed2408af0449de1b681ca0f2aae12e1eead2790ff33b5a9"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000358403148-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000358403148-0121-s_lc.fits",
+          "sha256": "5bddbe5c855256627917f91a5a7da4504aab686d9cb27875fbcc94f5994cf5f2"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000358403148-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000358403148-0123-s_lc.fits",
+          "sha256": "494329550d6fd18d6aa199c0eefd367acd8945918a36d29b3f0270dfec3d449b"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000358403148-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000358403148-0124-s_lc.fits",
+          "sha256": "b2441ce802ad295c9839b0ccbb63b395537692b01bb5d472a93d7b8f2f944119"
+        }
+      ]
+    },
+    {
+      "tic": 176958231,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 176958231,
+        "ra": 101.222470073683,
+        "dec": -66.865779071344,
+        "Tmag": 8.1413,
+        "rad": 0.992781,
+        "mass": 1.08,
+        "Teff": 5926,
+        "logg": 4.47778,
+        "contratio": 0.00123378169
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000176958231-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000176958231-0120-s_lc.fits",
+          "sha256": "4302f238d2cafbcfc6445efb768d8f13212b8f2225ca1579492869d0340860d3"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000176958231-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000176958231-0121-s_lc.fits",
+          "sha256": "3ec04708ac7f3011734acef1c2032056c8a51834f9e54a7e345977ac5d7fe347"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000176958231-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000176958231-0124-s_lc.fits",
+          "sha256": "04ac9217d44d2529cda273cb546e2d4cf788912c28e29b8dab29fc9e5dd30a76"
+        }
+      ]
+    },
+    {
+      "tic": 407621011,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 407621011,
+        "ra": 69.3561634007416,
+        "dec": -75.9038400089791,
+        "Tmag": 12.3606,
+        "rad": 0.378659,
+        "mass": 0.367204,
+        "Teff": 3427,
+        "logg": 4.84648,
+        "contratio": 0.01805305
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000407621011-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000407621011-0120-s_lc.fits",
+          "sha256": "7c56c7a89f552cbfd1b98714f250b843a1bb2db63293e3d628dd02dc227992e6"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000407621011-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000407621011-0121-s_lc.fits",
+          "sha256": "5addc609f6ef736d7f8aa818c6919089f2c5c5da5e822e421cd316aadab3c61d"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000407621011-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000407621011-0123-s_lc.fits",
+          "sha256": "f66e948a0ec344046fb590f0ed968f5181397a5353d52a0a46875fa2e97a2222"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000407621011-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000407621011-0124-s_lc.fits",
+          "sha256": "3365296a070ff0319e4fe9ac3759b2da9794e646e7205c09e30c35bf52f4d22a"
+        }
+      ]
+    },
+    {
+      "tic": 300513188,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 300513188,
+        "ra": 112.182464151431,
+        "dec": -66.5209301301891,
+        "Tmag": 9.2837,
+        "rad": 0.771112,
+        "mass": 0.86,
+        "Teff": 5102.98,
+        "logg": 4.59833,
+        "contratio": 0.0569958873
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000300513188-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000300513188-0120-s_lc.fits",
+          "sha256": "3d158355412c4643608fdafb027b1bd59afa7f4b8c047e570246a97d89616598"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000300513188-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000300513188-0121-s_lc.fits",
+          "sha256": "0b784778ec7258787d112fb63a2a7ac45941fa81889dbc562e3953c4939af3a1"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000300513188-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000300513188-0124-s_lc.fits",
+          "sha256": "6a73d7c7ae43559f3dd7cbd6bf1b1ccf6ea12fb1dbdd1afcf7ff55dd5de7aee3"
+        }
+      ]
+    },
+    {
+      "tic": 358247731,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 358247731,
+        "ra": 53.2903987608573,
+        "dec": -59.8257972805614,
+        "Tmag": 9.8939,
+        "rad": 0.673688,
+        "mass": 0.63,
+        "Teff": 4044,
+        "logg": 4.58049,
+        "contratio": 0.000288176176
+      },
+      "files": [
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000358247731-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000358247731-0121-s_lc.fits",
+          "sha256": "6e3cccf154b9e82276d82da0e8573db97f4448db3fb05f33302e89fab143b020"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000358247731-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000358247731-0123-s_lc.fits",
+          "sha256": "69d9aba5ee19ce2859a33775e9b80c9f043144dca678241b8bc72bd0537d2ebe"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000358247731-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000358247731-0124-s_lc.fits",
+          "sha256": "25314926dd8c2e7019d7c3f691c5da271a7ca9ea23dee1042f4b556016235767"
+        }
+      ]
+    },
+    {
+      "tic": 140760006,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 140760006,
+        "ra": 74.3902339158659,
+        "dec": -74.4077515021314,
+        "Tmag": 11.5074,
+        "rad": 0.472638,
+        "mass": 0.470374,
+        "Teff": 3614,
+        "logg": 4.76145,
+        "contratio": 0.03718811
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000140760006-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000140760006-0120-s_lc.fits",
+          "sha256": "b3d01ef79020dd00a4a2d8821a08a18026a140b0d683e644fe17f34cebd97cf5"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000140760006-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000140760006-0121-s_lc.fits",
+          "sha256": "d1569744f64d5d72b5c9ae190e17fb86fb0858ab4dda2ed39621cfdbcefd24ca"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000140760006-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000140760006-0123-s_lc.fits",
+          "sha256": "8d7d26e5314d5eaea189de0680933489644b16b7d5db7dae4e6fef49803ad0a6"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000140760006-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000140760006-0124-s_lc.fits",
+          "sha256": "efb1e013f222d0d22f118946fd518b36153cc8f9285a899d0a60a68150f1076c"
+        }
+      ]
+    },
+    {
+      "tic": 237928675,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 237928675,
+        "ra": 57.9886743034919,
+        "dec": -60.4241588080267,
+        "Tmag": 11.4713,
+        "rad": 0.478475,
+        "mass": 0.476384,
+        "Teff": 3603,
+        "logg": 4.75631,
+        "contratio": 0.0115743475
+      },
+      "files": [
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000237928675-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000237928675-0121-s_lc.fits",
+          "sha256": "2abdfc7f4c5bd26653000b1f12e622659bca04506101f4ca5a19033a21f5e1e8"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000237928675-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000237928675-0123-s_lc.fits",
+          "sha256": "9448961f2c307a8e729c42bca629b9c8cc4daa94fd8171bef6100ff5c9501617"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000237928675-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000237928675-0124-s_lc.fits",
+          "sha256": "f67814399dc706ec4eeb9ef15a8dc7aedb44b977c6fcfc961ace27d8375e565e"
+        }
+      ]
+    },
+    {
+      "tic": 55746206,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 55746206,
+        "ra": 74.7286798521008,
+        "dec": -61.1068155434923,
+        "Tmag": 8.1228,
+        "rad": 1.05264,
+        "mass": 1,
+        "Teff": 5638,
+        "logg": 4.39351,
+        "contratio": 0.0001892727
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000055746206-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000055746206-0120-s_lc.fits",
+          "sha256": "a453fc0900fa91aac5995ee17852c2b5b5dd477aed650d2b2da31d4a588fd270"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000055746206-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000055746206-0121-s_lc.fits",
+          "sha256": "e67b2ab565f756d7f0406f6d6a0122f185e8ae82744b9873a96650de734a4017"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000055746206-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000055746206-0123-s_lc.fits",
+          "sha256": "c0649b3db550224194b7d64687f274c024bc1491de789d82b1fcafd33ca83ec3"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000055746206-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000055746206-0124-s_lc.fits",
+          "sha256": "924fd53eba2290d95953e2d47678a6c74eace1b9871f9b25ccb5e3b787004d89"
+        }
+      ]
+    },
+    {
+      "tic": 393491843,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 393491843,
+        "ra": 67.4979022938178,
+        "dec": -56.9764327474487,
+        "Tmag": 12.4666,
+        "rad": 0.394181,
+        "mass": 0.384896,
+        "Teff": 3422,
+        "logg": 4.83202,
+        "contratio": 0.0346887633
+      },
+      "files": [
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000393491843-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000393491843-0121-s_lc.fits",
+          "sha256": "f6d67aec454c72ecd7573f4748d2100029bcf8c84bfe8ab8aa265c0e4ac5af56"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000393491843-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000393491843-0123-s_lc.fits",
+          "sha256": "aeebc0eec544935da7999da2825197301a8ac928627ad8093dc66ff670901c88"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000393491843-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000393491843-0124-s_lc.fits",
+          "sha256": "261376a7de953bf9f63ad55a8be947912f54de02c4189dfc9193ab75d1091114"
+        }
+      ]
+    },
+    {
+      "tic": 295072161,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 295072161,
+        "ra": 72.6782211420824,
+        "dec": -70.3544366802519,
+        "Tmag": 10.0448,
+        "rad": 0.70512,
+        "mass": 0.7,
+        "Teff": 4470,
+        "logg": 4.58664,
+        "contratio": 0.0871109441
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000295072161-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000295072161-0120-s_lc.fits",
+          "sha256": "8f2b75f3835254a53aafbfef8c41b780491b2f3a2b1e31dc6fa648348eb4f47e"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000295072161-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000295072161-0121-s_lc.fits",
+          "sha256": "880ac644490408032551ef0ceb813b8c602356f4392b4c9dfc9f7ca0b729f0ad"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000295072161-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000295072161-0123-s_lc.fits",
+          "sha256": "4014caee2c04f0f4318e056678f95c1c6d04d1a840a87235196571f9cb253f14"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000295072161-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000295072161-0124-s_lc.fits",
+          "sha256": "31f24bf37a7a218dafbadb886997eef28485514f63a7757e26acde01151af1b3"
+        }
+      ]
+    },
+    {
+      "tic": 260638705,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 260638705,
+        "ra": 97.9896345384501,
+        "dec": -54.7106446403298,
+        "Tmag": 10.5957,
+        "rad": 0.637591,
+        "mass": 0.77,
+        "Teff": 4785,
+        "logg": 4.71547,
+        "contratio": 0.00540465
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000260638705-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000260638705-0120-s_lc.fits",
+          "sha256": "57684f307adc5e7e7b5fd7a73dbf959e1fdf3927267f888d2ff473bb4aa16332"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000260638705-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000260638705-0121-s_lc.fits",
+          "sha256": "6747177abaf8f985c48aea4e828db5a8d8f57b319cbe6d50d72d02770f8b3357"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000260638705-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000260638705-0124-s_lc.fits",
+          "sha256": "95ae5b26a5d806322b9e76a19add785263f1a23d3928f5ad13d5aa37a0124c6a"
+        }
+      ]
+    },
+    {
+      "tic": 167343765,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 167343765,
+        "ra": 98.8922107654426,
+        "dec": -69.4915923090453,
+        "Tmag": 10.3507,
+        "rad": 0.679395,
+        "mass": 0.77,
+        "Teff": 4762,
+        "logg": 4.66031,
+        "contratio": 0.0149604669
+      },
+      "files": [
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000167343765-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000167343765-0121-s_lc.fits",
+          "sha256": "e28aef17f563659e7d9e6265b0da02893328d4ec056aa385b983ff189cde18e4"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000167343765-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000167343765-0123-s_lc.fits",
+          "sha256": "b349320db1d2bec9842806d6699748bbd3218d7399349a536620ff1905e4f1ea"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000167343765-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000167343765-0124-s_lc.fits",
+          "sha256": "bf10148d51d2491e8cbdd968a81e77679adc691b422868ac83f960dd6ccc132c"
+        }
+      ]
+    },
+    {
+      "tic": 32153468,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 32153468,
+        "ra": 59.7489345906271,
+        "dec": -71.5991745354331,
+        "Tmag": 9.2579,
+        "rad": 0.904833,
+        "mass": 0.95,
+        "Teff": 5457,
+        "logg": 4.50265,
+        "contratio": 0.0326121338
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000032153468-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000032153468-0120-s_lc.fits",
+          "sha256": "41e7067a9d0bad2c9afdd0555a2e652ea95003517f5e207323891611051434fb"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000032153468-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000032153468-0121-s_lc.fits",
+          "sha256": "48e799f541fa41e1d73d021273a515a35be7683ca5216a8fbccf21d62efeaec8"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000032153468-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000032153468-0123-s_lc.fits",
+          "sha256": "d43d8b0a444cf8fb6baba04bccd0d55e3e07de13afbe12e73f1e943c2e01e207"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000032153468-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000032153468-0124-s_lc.fits",
+          "sha256": "cf336db1872053492a1198bbebe076d0f6a7e753989033c947536cbeca1b4268"
+        }
+      ]
+    },
+    {
+      "tic": 176875890,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 176875890,
+        "ra": 101.108787914882,
+        "dec": -77.2457414252175,
+        "Tmag": 8.262,
+        "rad": 1.14459,
+        "mass": 1.1,
+        "Teff": 5995.6,
+        "logg": 4.36216,
+        "contratio": 0.04368216
+      },
+      "files": [
+        {
+          "sector": 1,
+          "file": "tess2018206045859-s0001-0000000176875890-0120-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000176875890-0120-s_lc.fits",
+          "sha256": "9a4974db36641cd3735351a480905c4133ccc6dc15ca5346aaffb3b2d8e02614"
+        },
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000176875890-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000176875890-0121-s_lc.fits",
+          "sha256": "fdb7c925eafc56a3300196ae84a4edc4cdc6cada006dfe30da105669681fbf4b"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000176875890-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000176875890-0123-s_lc.fits",
+          "sha256": "769e93b5a6fd8907ab5383169832d1bce34b1b3890e4b6ce8df9b7a7004ca61b"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000176875890-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000176875890-0124-s_lc.fits",
+          "sha256": "d59c407e6a4395b668e5fbc66660d0b22f983fe600d96a4cf2bd0a4d7a21b36e"
+        }
+      ]
+    },
+    {
+      "tic": 262875656,
+      "role": "search",
+      "name": "metadata-screened dwarf",
+      "stellar_metadata": {
+        "ID": 262875656,
+        "ra": 52.835467405275,
+        "dec": -60.5064035869321,
+        "Tmag": 8.9279,
+        "rad": 0.988497,
+        "mass": 0.94,
+        "Teff": 5422,
+        "logg": 4.42124,
+        "contratio": 0.000568411662
+      },
+      "files": [
+        {
+          "sector": 2,
+          "file": "tess2018234235059-s0002-0000000262875656-0121-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018234235059-s0002-0000000262875656-0121-s_lc.fits",
+          "sha256": "68e854a74fed8372644a607f43005aced3ef85532ad9cfcb5da7f90a101931a8"
+        },
+        {
+          "sector": 3,
+          "file": "tess2018263035959-s0003-0000000262875656-0123-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018263035959-s0003-0000000262875656-0123-s_lc.fits",
+          "sha256": "ef83ab8a0a0e0968e97e48868001b34d22b66e4cd678e2df30213e3ad3cbb841"
+        },
+        {
+          "sector": 4,
+          "file": "tess2018292075959-s0004-0000000262875656-0124-s_lc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018292075959-s0004-0000000262875656-0124-s_lc.fits",
+          "sha256": "65ab8cc92f57c1ecf4a575d46ab29bf79fa5af122204f1840eab5e084e54be32"
+        }
+      ]
+    }
+  ]
+}

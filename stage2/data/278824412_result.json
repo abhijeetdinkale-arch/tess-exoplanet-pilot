@@ -1,0 +1,112 @@
+{
+  "tic": 278824412,
+  "role": "search",
+  "name": "metadata-screened dwarf",
+  "n_bins": 13018,
+  "sectors": 4,
+  "period_days": 14.051700478562406,
+  "epoch_btjd": 1339.284526413049,
+  "duration_hours": 3.12,
+  "depth_ppm": 1638.6150704450486,
+  "depth_snr_white": 17.753371851457242,
+  "odd_even_sigma": NaN,
+  "secondary_sigma": 0.8127000779941768,
+  "observed_events": 1,
+  "tls_period_days": 13.863821394645854,
+  "tls_sde": 14.216525426188491,
+  "methods_agree_1pct": false,
+  "two_day_trend_period": 14.058661654409478,
+  "trend_stable_1pct": true,
+  "sector_tests": [
+    {
+      "sector": 1,
+      "depth": NaN,
+      "error": NaN,
+      "snr": NaN
+    },
+    {
+      "sector": 2,
+      "depth": 0.001632496197365052,
+      "error": 8.847455919271527e-05,
+      "snr": 18.45158893427374
+    },
+    {
+      "sector": 3,
+      "depth": NaN,
+      "error": NaN,
+      "snr": NaN
+    },
+    {
+      "sector": 4,
+      "depth": NaN,
+      "error": NaN,
+      "snr": NaN
+    }
+  ],
+  "headers": [
+    {
+      "sector": 1,
+      "crowdsap": 0.99813658,
+      "flfrcsap": 0.93416053,
+      "tessmag": 9.33069992,
+      "radius": 0.73663002,
+      "teff": 5027.35986328
+    },
+    {
+      "sector": 2,
+      "crowdsap": 0.9968465,
+      "flfrcsap": 0.94541049,
+      "tessmag": 9.33069992,
+      "radius": 0.73663002,
+      "teff": 5027.35986328
+    },
+    {
+      "sector": 3,
+      "crowdsap": 0.99577564,
+      "flfrcsap": 0.94187069,
+      "tessmag": 9.33069992,
+      "radius": 0.73663002,
+      "teff": 5027.35986328
+    },
+    {
+      "sector": 4,
+      "crowdsap": 0.99743587,
+      "flfrcsap": 0.94681376,
+      "tessmag": 9.33069992,
+      "radius": 0.73663002,
+      "teff": 5027.35986328
+    }
+  ],
+  "events": [
+    {
+      "epoch": 3,
+      "sector": 2,
+      "points": 18,
+      "depth": 0.0016256670091165937
+    }
+  ],
+  "triage_pass": false,
+  "status": "not promoted by pilot triage; planetary origin unestablished",
+  "tls_template_options": {
+    "period_max": 20,
+    "oversampling_factor": 3,
+    "duration_grid_step": 1.2,
+    "R_star": 0.73663,
+    "R_star_min": 0.589304,
+    "R_star_max": 0.883956,
+    "M_star": 0.84,
+    "M_star_min": 0.672,
+    "M_star_max": 1.008
+  },
+  "stellar_metadata": {
+    "ID": 278824412,
+    "ra": 100.394144313321,
+    "dec": -58.7783402469861,
+    "Tmag": 9.3307,
+    "rad": 0.73663,
+    "mass": 0.84,
+    "Teff": 5027.36,
+    "logg": 4.62785,
+    "contratio": 0.00114080869
+  }
+}

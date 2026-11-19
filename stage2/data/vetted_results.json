@@ -1,0 +1,4994 @@
+[
+  {
+    "tic": 262875656,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 9259,
+    "sectors": 3,
+    "period_days": 17.772228740565076,
+    "epoch_btjd": 1368.0996090707422,
+    "duration_hours": 5.76,
+    "depth_ppm": 1825.5815160940215,
+    "depth_snr_white": 55.341267352780896,
+    "odd_even_sigma": 46.55214780319461,
+    "secondary_sigma": -4.007361093097384,
+    "observed_events": 3,
+    "tls_period_days": 17.779398434379218,
+    "tls_sde": 13.736027764135358,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 18.030545621826633,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 2,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 3,
+        "depth": 0.00017030089557146244,
+        "error": 4.451311805990848e-05,
+        "snr": 3.8258586006547795
+      },
+      {
+        "sector": 4,
+        "depth": 0.0034658858941705173,
+        "error": 5.334866639869007e-05,
+        "snr": 64.96668292078655
+      }
+    ],
+    "headers": [
+      {
+        "sector": 2,
+        "crowdsap": 0.99938458,
+        "flfrcsap": 0.95857716,
+        "tessmag": 8.92790031,
+        "radius": 0.98849702,
+        "teff": 5422.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.999484,
+        "flfrcsap": 0.95838797,
+        "tessmag": 8.92790031,
+        "radius": 0.98849702,
+        "teff": 5422.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.99944723,
+        "flfrcsap": 0.9513011,
+        "tessmag": 8.92790031,
+        "radius": 0.98849702,
+        "teff": 5422.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 1,
+        "sector": 3,
+        "points": 6,
+        "depth": 0.0010628921247425316
+      },
+      {
+        "epoch": 2,
+        "sector": 3,
+        "points": 34,
+        "depth": 6.029840780796825e-06
+      },
+      {
+        "epoch": 3,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.0034159120055972103
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.988497,
+      "R_star_min": 0.7907976,
+      "R_star_max": 1.1861963999999998,
+      "M_star": 0.94,
+      "M_star_min": 0.752,
+      "M_star_max": 1.128
+    },
+    "stellar_metadata": {
+      "ID": 262875656,
+      "ra": 52.835467405275,
+      "dec": -60.5064035869321,
+      "Tmag": 8.9279,
+      "rad": 0.988497,
+      "mass": 0.94,
+      "Teff": 5422,
+      "logg": 4.42124,
+      "contratio": 0.000568411662
+    },
+    "noise_beta": 2.223857534565622,
+    "red_snr_diagnostic": 24.885257482822748,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1504,
+        "beta": 1.3979984232012785
+      },
+      {
+        "hours": 2,
+        "bins": 753,
+        "beta": 1.7584215651838617
+      },
+      {
+        "hours": 4,
+        "bins": 374,
+        "beta": 2.223857534565622
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 1,
+        "sector": 3,
+        "center_btjd": 1385.8718378113072,
+        "in_transit_bins": 6,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 2,
+        "sector": 3,
+        "center_btjd": 1403.6440665518724,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 3,
+        "sector": 4,
+        "center_btjd": 1421.4162952924373,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 4,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 1,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 4.606861690108379
+  },
+  {
+    "tic": 358247731,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 9228,
+    "sectors": 3,
+    "period_days": 18.075791777521452,
+    "epoch_btjd": 1367.2083377910617,
+    "duration_hours": 5.76,
+    "depth_ppm": 1774.6338719865084,
+    "depth_snr_white": 35.084167055181034,
+    "odd_even_sigma": 30.55810311545762,
+    "secondary_sigma": -2.4951763990021165,
+    "observed_events": 3,
+    "tls_period_days": 18.079595874484006,
+    "tls_sde": 11.330944510833147,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 18.058828542444186,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 2,
+        "depth": 0.001138078401827447,
+        "error": 0.00013804221467595315,
+        "snr": 8.24442294336574
+      },
+      {
+        "sector": 3,
+        "depth": 9.699194963275204e-05,
+        "error": 7.438644929970686e-05,
+        "snr": 1.303892718981201
+      },
+      {
+        "sector": 4,
+        "depth": 0.0034062712254208094,
+        "error": 8.307141215594557e-05,
+        "snr": 41.00413291429784
+      }
+    ],
+    "headers": [
+      {
+        "sector": 2,
+        "crowdsap": 0.99776244,
+        "flfrcsap": 0.93626159,
+        "tessmag": 9.89389992,
+        "radius": 0.67368799,
+        "teff": 4044.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.99604815,
+        "flfrcsap": 0.9327153,
+        "tessmag": 9.89389992,
+        "radius": 0.67368799,
+        "teff": 4044.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.99880791,
+        "flfrcsap": 0.94285798,
+        "tessmag": 9.89389992,
+        "radius": 0.67368799,
+        "teff": 4044.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 2,
+        "points": 10,
+        "depth": 0.001119192318274398
+      },
+      {
+        "epoch": 2,
+        "sector": 3,
+        "points": 34,
+        "depth": 5.93964193389418e-05
+      },
+      {
+        "epoch": 3,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.003382806810704686
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.673688,
+      "R_star_min": 0.5389503999999999,
+      "R_star_max": 0.8084256,
+      "M_star": 0.63,
+      "M_star_min": 0.504,
+      "M_star_max": 0.756
+    },
+    "stellar_metadata": {
+      "ID": 358247731,
+      "ra": 53.2903987608573,
+      "dec": -59.8257972805614,
+      "Tmag": 9.8939,
+      "rad": 0.673688,
+      "mass": 0.63,
+      "Teff": 4044,
+      "logg": 4.58049,
+      "contratio": 0.000288176176
+    },
+    "noise_beta": 1.9752945062914997,
+    "red_snr_diagnostic": 17.761486676257462,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1497,
+        "beta": 1.354361998256852
+      },
+      {
+        "hours": 2,
+        "bins": 751,
+        "beta": 1.6763018086394836
+      },
+      {
+        "hours": 4,
+        "bins": 372,
+        "beta": 1.9752945062914997
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 2,
+        "center_btjd": 1367.2083377910617,
+        "in_transit_bins": 10,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 2,
+        "sector": 3,
+        "center_btjd": 1403.3599213461046,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 3,
+        "sector": 4,
+        "center_btjd": 1421.435713123626,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 7,
+        "after_baseline_bins": 44,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 1,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 3.0955826089159597
+  },
+  {
+    "tic": 316976676,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 12508,
+    "sectors": 4,
+    "period_days": 1.6411027063331236,
+    "epoch_btjd": 1327.6000328991317,
+    "duration_hours": 5.76,
+    "depth_ppm": 3008.862567386972,
+    "depth_snr_white": 43.59130260120246,
+    "odd_even_sigma": 0.3603035321726997,
+    "secondary_sigma": -59.730224392106535,
+    "observed_events": 53,
+    "tls_period_days": 1.6412021065974611,
+    "tls_sde": 15.232399672084707,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 1.6406774706065506,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.003827474874809389,
+        "error": 0.00014924024887008657,
+        "snr": 25.64639836630935
+      },
+      {
+        "sector": 2,
+        "depth": 0.0033954141845657926,
+        "error": 0.00011404611895685886,
+        "snr": 29.772290505126293
+      },
+      {
+        "sector": 3,
+        "depth": 0.0026559693250620686,
+        "error": 0.00013961216437796453,
+        "snr": 19.023910537420686
+      },
+      {
+        "sector": 4,
+        "depth": 0.002054412764204039,
+        "error": 0.00014685004598399018,
+        "snr": 13.989868034689033
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99773449,
+        "flfrcsap": 0.83539653,
+        "tessmag": 12.00930023,
+        "radius": 0.257512,
+        "teff": 3241.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99560016,
+        "flfrcsap": 0.87173724,
+        "tessmag": 12.00930023,
+        "radius": 0.257512,
+        "teff": 3241.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.99694955,
+        "flfrcsap": 0.80555934,
+        "tessmag": 12.00930023,
+        "radius": 0.257512,
+        "teff": 3241.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.99838173,
+        "flfrcsap": 0.85032254,
+        "tessmag": 12.00930023,
+        "radius": 0.257512,
+        "teff": 3241.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0011647685632684146
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.0012541302902846496
+      },
+      {
+        "epoch": 2,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.001993350451319431
+      },
+      {
+        "epoch": 3,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0020261353420821804
+      },
+      {
+        "epoch": 4,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.001879069567325642
+      },
+      {
+        "epoch": 5,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.0024667781001347366
+      },
+      {
+        "epoch": 6,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0024523113259112828
+      },
+      {
+        "epoch": 9,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0027625481030787435
+      },
+      {
+        "epoch": 10,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0018262858765368817
+      },
+      {
+        "epoch": 11,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.0025462151152706447
+      },
+      {
+        "epoch": 12,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0030448146702805046
+      },
+      {
+        "epoch": 13,
+        "sector": 1,
+        "points": 20,
+        "depth": 0.008577802949284785
+      },
+      {
+        "epoch": 14,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.0012843264662207865
+      },
+      {
+        "epoch": 15,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.002457914608554601
+      },
+      {
+        "epoch": 17,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0018819458794576693
+      },
+      {
+        "epoch": 18,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.002175876795594389
+      },
+      {
+        "epoch": 19,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.002183807807103477
+      },
+      {
+        "epoch": 20,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0024335869644516173
+      },
+      {
+        "epoch": 21,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.002424550640066303
+      },
+      {
+        "epoch": 22,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0022929240792851635
+      },
+      {
+        "epoch": 23,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0031526125917734626
+      },
+      {
+        "epoch": 24,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0014790100797805739
+      },
+      {
+        "epoch": 25,
+        "sector": 2,
+        "points": 21,
+        "depth": 0.0034633555916780967
+      },
+      {
+        "epoch": 26,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.001794123536286385
+      },
+      {
+        "epoch": 27,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0018559282534307275
+      },
+      {
+        "epoch": 28,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0014785179278538063
+      },
+      {
+        "epoch": 29,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0015396389557545964
+      },
+      {
+        "epoch": 30,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0017636812322945339
+      },
+      {
+        "epoch": 31,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0021488981488775316
+      },
+      {
+        "epoch": 32,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0023619193210315803
+      },
+      {
+        "epoch": 36,
+        "sector": 3,
+        "points": 34,
+        "depth": 0.001326842995393429
+      },
+      {
+        "epoch": 37,
+        "sector": 3,
+        "points": 35,
+        "depth": 0.0010354110375919712
+      },
+      {
+        "epoch": 38,
+        "sector": 3,
+        "points": 35,
+        "depth": 0.001537191264807336
+      },
+      {
+        "epoch": 39,
+        "sector": 3,
+        "points": 34,
+        "depth": 0.0013244466329965787
+      },
+      {
+        "epoch": 40,
+        "sector": 3,
+        "points": 35,
+        "depth": 0.0020553456628441547
+      },
+      {
+        "epoch": 43,
+        "sector": 3,
+        "points": 34,
+        "depth": 0.0012420210418366828
+      },
+      {
+        "epoch": 44,
+        "sector": 3,
+        "points": 35,
+        "depth": 0.0013810849670377046
+      },
+      {
+        "epoch": 45,
+        "sector": 3,
+        "points": 34,
+        "depth": 0.0019620280423769954
+      },
+      {
+        "epoch": 46,
+        "sector": 3,
+        "points": 34,
+        "depth": 0.002514490459213481
+      },
+      {
+        "epoch": 47,
+        "sector": 3,
+        "points": 34,
+        "depth": 0.0014351128268840219
+      },
+      {
+        "epoch": 51,
+        "sector": 4,
+        "points": 35,
+        "depth": -0.00010410364085089441
+      },
+      {
+        "epoch": 52,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.0013802324593203963
+      },
+      {
+        "epoch": 53,
+        "sector": 4,
+        "points": 34,
+        "depth": 0.0014380828470456075
+      },
+      {
+        "epoch": 54,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.0011566614718239165
+      },
+      {
+        "epoch": 55,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.0011718289076727562
+      },
+      {
+        "epoch": 57,
+        "sector": 4,
+        "points": 8,
+        "depth": -0.00041980769426808173
+      },
+      {
+        "epoch": 60,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.0010871922255166755
+      },
+      {
+        "epoch": 61,
+        "sector": 4,
+        "points": 34,
+        "depth": 0.0015678025937795326
+      },
+      {
+        "epoch": 62,
+        "sector": 4,
+        "points": 34,
+        "depth": 0.0017706737596326905
+      },
+      {
+        "epoch": 63,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.001404289126784919
+      },
+      {
+        "epoch": 64,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.0014422792861732425
+      },
+      {
+        "epoch": 65,
+        "sector": 4,
+        "points": 34,
+        "depth": 0.0014283774980717867
+      },
+      {
+        "epoch": 66,
+        "sector": 4,
+        "points": 34,
+        "depth": 0.002014886711332764
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.257512,
+      "R_star_min": 0.20600960000000001,
+      "R_star_max": 0.3090144,
+      "M_star": 0.229035,
+      "M_star_min": 0.183228,
+      "M_star_max": 0.274842
+    },
+    "stellar_metadata": {
+      "ID": 316976676,
+      "ra": 55.5253272942583,
+      "dec": -61.3913585802284,
+      "Tmag": 12.0093,
+      "rad": 0.257512,
+      "mass": 0.229035,
+      "Teff": 3241,
+      "logg": 4.97637,
+      "contratio": 0.00418250263
+    },
+    "noise_beta": 3.433127096347228,
+    "red_snr_diagnostic": 12.697258615209046,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1152,
+        "beta": 1.953759654141328
+      },
+      {
+        "hours": 2,
+        "bins": 568,
+        "beta": 2.6075042230526284
+      },
+      {
+        "hours": 4,
+        "bins": 270,
+        "beta": 3.433127096347228
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1327.6000328991317,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1329.241135605465,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 2,
+        "sector": 1,
+        "center_btjd": 1330.882238311798,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 3,
+        "sector": 1,
+        "center_btjd": 1332.523341018131,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 4,
+        "sector": 1,
+        "center_btjd": 1334.1644437244643,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 5,
+        "sector": 1,
+        "center_btjd": 1335.8055464307974,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 6,
+        "sector": 1,
+        "center_btjd": 1337.4466491371304,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 9,
+        "sector": 1,
+        "center_btjd": 1342.36995725613,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 44,
+        "bracketed": true
+      },
+      {
+        "epoch": 10,
+        "sector": 1,
+        "center_btjd": 1344.011059962463,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 11,
+        "sector": 1,
+        "center_btjd": 1345.652162668796,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 12,
+        "sector": 1,
+        "center_btjd": 1347.2932653751293,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 38,
+        "bracketed": true
+      },
+      {
+        "epoch": 13,
+        "sector": 1,
+        "center_btjd": 1348.9343680814623,
+        "in_transit_bins": 20,
+        "before_baseline_bins": 22,
+        "after_baseline_bins": 26,
+        "bracketed": false
+      },
+      {
+        "epoch": 14,
+        "sector": 1,
+        "center_btjd": 1350.5754707877954,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 15,
+        "sector": 1,
+        "center_btjd": 1352.2165734941286,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 17,
+        "sector": 2,
+        "center_btjd": 1355.4987789067948,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 18,
+        "sector": 2,
+        "center_btjd": 1357.139881613128,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 44,
+        "bracketed": true
+      },
+      {
+        "epoch": 19,
+        "sector": 2,
+        "center_btjd": 1358.7809843194611,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 42,
+        "bracketed": true
+      },
+      {
+        "epoch": 20,
+        "sector": 2,
+        "center_btjd": 1360.4220870257943,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 21,
+        "sector": 2,
+        "center_btjd": 1362.0631897321273,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 44,
+        "bracketed": true
+      },
+      {
+        "epoch": 22,
+        "sector": 2,
+        "center_btjd": 1363.7042924384605,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 42,
+        "bracketed": true
+      },
+      {
+        "epoch": 23,
+        "sector": 2,
+        "center_btjd": 1365.3453951447937,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 24,
+        "sector": 2,
+        "center_btjd": 1366.9864978511266,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 25,
+        "sector": 2,
+        "center_btjd": 1368.6276005574598,
+        "in_transit_bins": 21,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 26,
+        "sector": 2,
+        "center_btjd": 1370.268703263793,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 27,
+        "sector": 2,
+        "center_btjd": 1371.9098059701262,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 28,
+        "sector": 2,
+        "center_btjd": 1373.5509086764591,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 29,
+        "sector": 2,
+        "center_btjd": 1375.1920113827923,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 30,
+        "sector": 2,
+        "center_btjd": 1376.8331140891255,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 31,
+        "sector": 2,
+        "center_btjd": 1378.4742167954587,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 32,
+        "sector": 2,
+        "center_btjd": 1380.1153195017916,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 36,
+        "sector": 3,
+        "center_btjd": 1386.6797303271242,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 37,
+        "sector": 3,
+        "center_btjd": 1388.3208330334573,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 38,
+        "sector": 3,
+        "center_btjd": 1389.9619357397905,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 42,
+        "bracketed": true
+      },
+      {
+        "epoch": 39,
+        "sector": 3,
+        "center_btjd": 1391.6030384461235,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 40,
+        "sector": 3,
+        "center_btjd": 1393.2441411524567,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 43,
+        "sector": 3,
+        "center_btjd": 1398.167449271456,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 44,
+        "sector": 3,
+        "center_btjd": 1399.8085519777892,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 44,
+        "bracketed": true
+      },
+      {
+        "epoch": 45,
+        "sector": 3,
+        "center_btjd": 1401.4496546841224,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 46,
+        "sector": 3,
+        "center_btjd": 1403.0907573904553,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 47,
+        "sector": 3,
+        "center_btjd": 1404.7318600967885,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 44,
+        "bracketed": true
+      },
+      {
+        "epoch": 51,
+        "sector": 4,
+        "center_btjd": 1411.296270922121,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 27,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 52,
+        "sector": 4,
+        "center_btjd": 1412.9373736284542,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 53,
+        "sector": 4,
+        "center_btjd": 1414.5784763347874,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 54,
+        "sector": 4,
+        "center_btjd": 1416.2195790411204,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 55,
+        "sector": 4,
+        "center_btjd": 1417.8606817474536,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 57,
+        "sector": 4,
+        "center_btjd": 1421.1428871601197,
+        "in_transit_bins": 8,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 60,
+        "sector": 4,
+        "center_btjd": 1426.0661952791193,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 61,
+        "sector": 4,
+        "center_btjd": 1427.7072979854522,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 62,
+        "sector": 4,
+        "center_btjd": 1429.3484006917854,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 63,
+        "sector": 4,
+        "center_btjd": 1430.9895033981186,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 64,
+        "sector": 4,
+        "center_btjd": 1432.6306061044515,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 44,
+        "bracketed": true
+      },
+      {
+        "epoch": 65,
+        "sector": 4,
+        "center_btjd": 1434.2717088107847,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 66,
+        "sector": 4,
+        "center_btjd": 1435.912811517118,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      }
+    ],
+    "bracketed_event_count": 49,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.5407346541683318
+  },
+  {
+    "tic": 260638705,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 10455,
+    "sectors": 3,
+    "period_days": 14.473871028652434,
+    "epoch_btjd": 1338.5835189666268,
+    "duration_hours": 5.76,
+    "depth_ppm": 940.774833032565,
+    "depth_snr_white": 14.76133334557465,
+    "odd_even_sigma": 9.291654227786964,
+    "secondary_sigma": -0.6315377361637876,
+    "observed_events": 4,
+    "tls_period_days": 14.472437809695245,
+    "tls_sde": 18.277750044429826,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 14.4956728388296,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0011999029627238755,
+        "error": 9.616349427278409e-05,
+        "snr": 12.477738790565857
+      },
+      {
+        "sector": 2,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": 0.0007658071522174126,
+        "error": 8.739010287424354e-05,
+        "snr": 8.763087890163346
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99860394,
+        "flfrcsap": 0.90569168,
+        "tessmag": 10.59570026,
+        "radius": 0.637591,
+        "teff": 4785.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99917501,
+        "flfrcsap": 0.89388114,
+        "tessmag": 10.59570026,
+        "radius": 0.637591,
+        "teff": 4785.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.998721,
+        "flfrcsap": 0.90344054,
+        "tessmag": 10.59570026,
+        "radius": 0.637591,
+        "teff": 4785.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 9,
+        "depth": 0.0007132277744394955
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.0013107221363546362
+      },
+      {
+        "epoch": 5,
+        "sector": 4,
+        "points": 24,
+        "depth": 0.0016572628166928727
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.00014493424741390815
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.637591,
+      "R_star_min": 0.5100728,
+      "R_star_max": 0.7651092,
+      "M_star": 0.77,
+      "M_star_min": 0.6160000000000001,
+      "M_star_max": 0.9239999999999999
+    },
+    "stellar_metadata": {
+      "ID": 260638705,
+      "ra": 97.9896345384501,
+      "dec": -54.7106446403298,
+      "Tmag": 10.5957,
+      "rad": 0.637591,
+      "mass": 0.77,
+      "Teff": 4785,
+      "logg": 4.71547,
+      "contratio": 0.00540465
+    },
+    "noise_beta": 1.4005983983986066,
+    "red_snr_diagnostic": 10.53930474463788,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1687,
+        "beta": 1.1430247113601455
+      },
+      {
+        "hours": 2,
+        "bins": 843,
+        "beta": 1.2536691744900945
+      },
+      {
+        "hours": 4,
+        "bins": 418,
+        "beta": 1.4005983983986066
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1338.5835189666268,
+        "in_transit_bins": 9,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1353.0573899952792,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 5,
+        "sector": 4,
+        "center_btjd": 1410.9528741098889,
+        "in_transit_bins": 24,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "center_btjd": 1425.4267451385415,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 44,
+        "bracketed": true
+      }
+    ],
+    "bracketed_event_count": 1,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 2.133114789530289
+  },
+  {
+    "tic": 237928675,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 9197,
+    "sectors": 3,
+    "period_days": 18.120154742459377,
+    "epoch_btjd": 1367.0981084830069,
+    "duration_hours": 5.76,
+    "depth_ppm": 2283.6664879687387,
+    "depth_snr_white": 20.26952877840349,
+    "odd_even_sigma": 17.1086847191433,
+    "secondary_sigma": -3.2689963341729777,
+    "observed_events": 3,
+    "tls_period_days": 15.073530587661127,
+    "tls_sde": 8.576315016443344,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 18.072768789272896,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 2,
+        "depth": 0.0017023135108000798,
+        "error": 0.0002048634757445839,
+        "snr": 8.309502241006886
+      },
+      {
+        "sector": 3,
+        "depth": -0.00017228444757955153,
+        "error": 0.0001915228847592204,
+        "snr": -0.899550191070612
+      },
+      {
+        "sector": 4,
+        "depth": 0.004699920121236212,
+        "error": 0.000191281233753228,
+        "snr": 24.570732993596124
+      }
+    ],
+    "headers": [
+      {
+        "sector": 2,
+        "crowdsap": 0.98372316,
+        "flfrcsap": 0.86713308,
+        "tessmag": 11.47130013,
+        "radius": 0.478475,
+        "teff": 3603.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.97895634,
+        "flfrcsap": 0.85697657,
+        "tessmag": 11.47130013,
+        "radius": 0.478475,
+        "teff": 3603.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.97545266,
+        "flfrcsap": 0.88963103,
+        "tessmag": 11.47130013,
+        "radius": 0.478475,
+        "teff": 3603.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 2,
+        "points": 26,
+        "depth": 0.0017589294114190857
+      },
+      {
+        "epoch": 2,
+        "sector": 3,
+        "points": 34,
+        "depth": -0.0002122074140142871
+      },
+      {
+        "epoch": 3,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.004621905761514777
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.478475,
+      "R_star_min": 0.38278,
+      "R_star_max": 0.57417,
+      "M_star": 0.476384,
+      "M_star_min": 0.3811072,
+      "M_star_max": 0.5716608
+    },
+    "stellar_metadata": {
+      "ID": 237928675,
+      "ra": 57.9886743034919,
+      "dec": -60.4241588080267,
+      "Tmag": 11.4713,
+      "rad": 0.478475,
+      "mass": 0.476384,
+      "Teff": 3603,
+      "logg": 4.75631,
+      "contratio": 0.0115743475
+    },
+    "noise_beta": 1.9782316480587834,
+    "red_snr_diagnostic": 10.24628677753374,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1489,
+        "beta": 1.339336472022297
+      },
+      {
+        "hours": 2,
+        "bins": 745,
+        "beta": 1.6276634249539164
+      },
+      {
+        "hours": 4,
+        "bins": 371,
+        "beta": 1.9782316480587834
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 2,
+        "center_btjd": 1367.0981084830069,
+        "in_transit_bins": 26,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 2,
+        "sector": 3,
+        "center_btjd": 1403.3384179679256,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 3,
+        "sector": 4,
+        "center_btjd": 1421.458572710385,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 10,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 1,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 2.4940479207138457
+  },
+  {
+    "tic": 32153468,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 13098,
+    "sectors": 4,
+    "period_days": 13.781792547024226,
+    "epoch_btjd": 1326.0196304615788,
+    "duration_hours": 5.76,
+    "depth_ppm": 376.37731960493693,
+    "depth_snr_white": 14.327498198787662,
+    "odd_even_sigma": 4.322060257576979,
+    "secondary_sigma": -0.960882909588657,
+    "observed_events": 5,
+    "tls_period_days": 13.785806758246965,
+    "tls_sde": 19.288245881750996,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 13.705642296944072,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.00013469315948999583,
+        "error": 3.947771632938444e-05,
+        "snr": 3.411878193920242
+      },
+      {
+        "sector": 2,
+        "depth": 0.00018255968968494685,
+        "error": 5.598003769053265e-05,
+        "snr": 3.2611569626688794
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": 0.0007631349393588671,
+        "error": 4.662911920770196e-05,
+        "snr": 16.366059499421475
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.96348,
+        "flfrcsap": 0.94341254,
+        "tessmag": 9.25790024,
+        "radius": 0.90483302,
+        "teff": 5457.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.96359599,
+        "flfrcsap": 0.94240332,
+        "tessmag": 9.25790024,
+        "radius": 0.90483302,
+        "teff": 5457.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.96299469,
+        "flfrcsap": 0.94446188,
+        "tessmag": 9.25790024,
+        "radius": 0.90483302,
+        "teff": 5457.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.95910978,
+        "flfrcsap": 0.94170022,
+        "tessmag": 9.25790024,
+        "radius": 0.90483302,
+        "teff": 5457.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 34,
+        "depth": 7.610848759553868e-06
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0002638475931986406
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.00016061906180753205
+      },
+      {
+        "epoch": 7,
+        "sector": 4,
+        "points": 23,
+        "depth": 0.0009301590919025271
+      },
+      {
+        "epoch": 8,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.0006424503164567108
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.904833,
+      "R_star_min": 0.7238664,
+      "R_star_max": 1.0857995999999999,
+      "M_star": 0.95,
+      "M_star_min": 0.76,
+      "M_star_max": 1.14
+    },
+    "stellar_metadata": {
+      "ID": 32153468,
+      "ra": 59.7489345906271,
+      "dec": -71.5991745354331,
+      "Tmag": 9.2579,
+      "rad": 0.904833,
+      "mass": 0.95,
+      "Teff": 5457,
+      "logg": 4.50265,
+      "contratio": 0.0326121338
+    },
+    "noise_beta": 1.5334982383075002,
+    "red_snr_diagnostic": 9.343015753706188,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 2094,
+        "beta": 1.1659492454349314
+      },
+      {
+        "hours": 2,
+        "bins": 1048,
+        "beta": 1.365033153669566
+      },
+      {
+        "hours": 4,
+        "bins": 521,
+        "beta": 1.5334982383075002
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1326.0196304615788,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1339.801423008603,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "center_btjd": 1381.1468006496757,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 28,
+        "bracketed": true
+      },
+      {
+        "epoch": 7,
+        "sector": 4,
+        "center_btjd": 1422.4921782907484,
+        "in_transit_bins": 23,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 8,
+        "sector": 4,
+        "center_btjd": 1436.2739708377726,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 1,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 2,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.9147380029493637
+  },
+  {
+    "tic": 407621011,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 13058,
+    "sectors": 4,
+    "period_days": 13.98938817108551,
+    "epoch_btjd": 1325.4253320688597,
+    "duration_hours": 5.76,
+    "depth_ppm": 3083.3777591814383,
+    "depth_snr_white": 14.056766564497382,
+    "odd_even_sigma": NaN,
+    "secondary_sigma": -1.211327237650809,
+    "observed_events": 2,
+    "tls_period_days": 14.02840681770149,
+    "tls_sde": 10.616334252085702,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 13.988583791428262,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0028504331754646284,
+        "error": 0.00030104751878922407,
+        "snr": 9.468382888285273
+      },
+      {
+        "sector": 2,
+        "depth": 0.003337861182736046,
+        "error": 0.00032150944427252967,
+        "snr": 10.381844895065308
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.98045731,
+        "flfrcsap": 0.83036977,
+        "tessmag": 12.36060047,
+        "radius": 0.37865901,
+        "teff": 3427.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.98730391,
+        "flfrcsap": 0.81532145,
+        "tessmag": 12.36060047,
+        "radius": 0.37865901,
+        "teff": 3427.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.97847629,
+        "flfrcsap": 0.83408821,
+        "tessmag": 12.36060047,
+        "radius": 0.37865901,
+        "teff": 3427.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.97775793,
+        "flfrcsap": 0.79181695,
+        "tessmag": 12.36060047,
+        "radius": 0.37865901,
+        "teff": 3427.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.002869608854845218
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0033476530949710925
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.378659,
+      "R_star_min": 0.30292720000000006,
+      "R_star_max": 0.4543908,
+      "M_star": 0.367204,
+      "M_star_min": 0.2937632,
+      "M_star_max": 0.44064479999999995
+    },
+    "stellar_metadata": {
+      "ID": 407621011,
+      "ra": 69.3561634007416,
+      "dec": -75.9038400089791,
+      "Tmag": 12.3606,
+      "rad": 0.378659,
+      "mass": 0.367204,
+      "Teff": 3427,
+      "logg": 4.84648,
+      "contratio": 0.01805305
+    },
+    "noise_beta": 1.531764743184274,
+    "red_snr_diagnostic": 9.176844307877067,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 2131,
+        "beta": 1.160169822993781
+      },
+      {
+        "hours": 2,
+        "bins": 1069,
+        "beta": 1.3241069097038753
+      },
+      {
+        "hours": 4,
+        "bins": 530,
+        "beta": 1.531764743184274
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1325.4253320688597,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 44,
+        "bracketed": false
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "center_btjd": 1381.3828847532018,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 0,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 2.293458334226288
+  },
+  {
+    "tic": 300513188,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 10113,
+    "sectors": 3,
+    "period_days": 14.01359175394961,
+    "epoch_btjd": 1339.0276018277116,
+    "duration_hours": 5.76,
+    "depth_ppm": 1077.781443428072,
+    "depth_snr_white": 21.902322224834457,
+    "odd_even_sigma": 2.0592788430203037,
+    "secondary_sigma": -0.2640861805213908,
+    "observed_events": 2,
+    "tls_period_days": 13.376298748018488,
+    "tls_sde": 9.789697571254145,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 14.026911410151492,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0011801905419532854,
+        "error": 6.083728393241442e-05,
+        "snr": 19.39913266450861
+      },
+      {
+        "sector": 2,
+        "depth": 0.0009489661589425769,
+        "error": 8.19944938383332e-05,
+        "snr": 11.57353517924793
+      },
+      {
+        "sector": 4,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.94396228,
+        "flfrcsap": 0.95048207,
+        "tessmag": 9.28369999,
+        "radius": 0.77111202,
+        "teff": 5102.97998047
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.94535315,
+        "flfrcsap": 0.94831622,
+        "tessmag": 9.28369999,
+        "radius": 0.77111202,
+        "teff": 5102.97998047
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.94744283,
+        "flfrcsap": 0.93335754,
+        "tessmag": 9.28369999,
+        "radius": 0.77111202,
+        "teff": 5102.97998047
+      }
+    ],
+    "events": [
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.001163352795181094
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "points": 32,
+        "depth": 0.0009600276918712014
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.771112,
+      "R_star_min": 0.6168896,
+      "R_star_max": 0.9253344,
+      "M_star": 0.86,
+      "M_star_min": 0.6880000000000001,
+      "M_star_max": 1.032
+    },
+    "stellar_metadata": {
+      "ID": 300513188,
+      "ra": 112.182464151431,
+      "dec": -66.5209301301891,
+      "Tmag": 9.2837,
+      "rad": 0.771112,
+      "mass": 0.86,
+      "Teff": 5102.98,
+      "logg": 4.59833,
+      "contratio": 0.0569958873
+    },
+    "noise_beta": 2.506311678175758,
+    "red_snr_diagnostic": 8.738866125691224,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1650,
+        "beta": 1.557742237588171
+      },
+      {
+        "hours": 2,
+        "bins": 825,
+        "beta": 1.9795554340622326
+      },
+      {
+        "hours": 4,
+        "bins": 409,
+        "beta": 2.506311678175758
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1353.0411935816612,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "center_btjd": 1367.0547853356109,
+        "in_transit_bins": 32,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 0,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 2.761289972947078
+  },
+  {
+    "tic": 278824412,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 13018,
+    "sectors": 4,
+    "period_days": 14.051700478562406,
+    "epoch_btjd": 1339.284526413049,
+    "duration_hours": 3.12,
+    "depth_ppm": 1638.6150704450486,
+    "depth_snr_white": 17.753371851457242,
+    "odd_even_sigma": NaN,
+    "secondary_sigma": 0.8127000779941768,
+    "observed_events": 1,
+    "tls_period_days": 13.863821394645854,
+    "tls_sde": 14.216525426188491,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 14.058661654409478,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 2,
+        "depth": 0.001632496197365052,
+        "error": 8.847455919271527e-05,
+        "snr": 18.45158893427374
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99813658,
+        "flfrcsap": 0.93416053,
+        "tessmag": 9.33069992,
+        "radius": 0.73663002,
+        "teff": 5027.35986328
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.9968465,
+        "flfrcsap": 0.94541049,
+        "tessmag": 9.33069992,
+        "radius": 0.73663002,
+        "teff": 5027.35986328
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.99577564,
+        "flfrcsap": 0.94187069,
+        "tessmag": 9.33069992,
+        "radius": 0.73663002,
+        "teff": 5027.35986328
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.99743587,
+        "flfrcsap": 0.94681376,
+        "tessmag": 9.33069992,
+        "radius": 0.73663002,
+        "teff": 5027.35986328
+      }
+    ],
+    "events": [
+      {
+        "epoch": 3,
+        "sector": 2,
+        "points": 18,
+        "depth": 0.0016256670091165937
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.73663,
+      "R_star_min": 0.589304,
+      "R_star_max": 0.883956,
+      "M_star": 0.84,
+      "M_star_min": 0.672,
+      "M_star_max": 1.008
+    },
+    "stellar_metadata": {
+      "ID": 278824412,
+      "ra": 100.394144313321,
+      "dec": -58.7783402469861,
+      "Tmag": 9.3307,
+      "rad": 0.73663,
+      "mass": 0.84,
+      "Teff": 5027.36,
+      "logg": 4.62785,
+      "contratio": 0.00114080869
+    },
+    "noise_beta": 2.0520151990214615,
+    "red_snr_diagnostic": 8.651676585983983,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 2144,
+        "beta": 1.4475920474645816
+      },
+      {
+        "hours": 2,
+        "bins": 1072,
+        "beta": 1.7358770514563193
+      },
+      {
+        "hours": 4,
+        "bins": 535,
+        "beta": 2.0520151990214615
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 3,
+        "sector": 2,
+        "center_btjd": 1381.439627848736,
+        "in_transit_bins": 18,
+        "before_baseline_bins": 24,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 0,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 3.2524982952285852
+  },
+  {
+    "tic": 358403148,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 12854,
+    "sectors": 4,
+    "period_days": 13.488584756762554,
+    "epoch_btjd": 1327.0769017303362,
+    "duration_hours": 5.76,
+    "depth_ppm": 1503.9896180275568,
+    "depth_snr_white": 13.884720005308429,
+    "odd_even_sigma": 0.8479169222559838,
+    "secondary_sigma": 1.638317685100366,
+    "observed_events": 6,
+    "tls_period_days": 13.43692480253652,
+    "tls_sde": 11.202108866118701,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 13.488570672353267,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.001636104630377777,
+        "error": 0.0001822027436445488,
+        "snr": 8.979582840802774
+      },
+      {
+        "sector": 2,
+        "depth": 0.001353559089001255,
+        "error": 0.00022176406606842566,
+        "snr": 6.103599708455977
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": 0.001582557418620012,
+        "error": 0.00016851808872874277,
+        "snr": 9.391024017412132
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99479687,
+        "flfrcsap": 0.79581755,
+        "tessmag": 11.84449959,
+        "radius": 0.42191899,
+        "teff": 3596.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99624884,
+        "flfrcsap": 0.79442745,
+        "tessmag": 11.84449959,
+        "radius": 0.42191899,
+        "teff": 3596.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.97774154,
+        "flfrcsap": 0.84162366,
+        "tessmag": 11.84449959,
+        "radius": 0.42191899,
+        "teff": 3596.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.99463952,
+        "flfrcsap": 0.84418297,
+        "tessmag": 11.84449959,
+        "radius": 0.42191899,
+        "teff": 3596.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0031955411760121732
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.00014340567195259002
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "points": 10,
+        "depth": 0.004008559503897002
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 33,
+        "depth": 0.00030699616140017483
+      },
+      {
+        "epoch": 7,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.002638690186549275
+      },
+      {
+        "epoch": 8,
+        "sector": 4,
+        "points": 34,
+        "depth": 0.00012724720397061517
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.421919,
+      "R_star_min": 0.33753520000000004,
+      "R_star_max": 0.5063027999999999,
+      "M_star": 0.415989,
+      "M_star_min": 0.3327912,
+      "M_star_max": 0.4991868
+    },
+    "stellar_metadata": {
+      "ID": 358403148,
+      "ra": 78.1346283414325,
+      "dec": -57.842611743907,
+      "Tmag": 11.8445,
+      "rad": 0.421919,
+      "mass": 0.415989,
+      "Teff": 3596,
+      "logg": 4.80669,
+      "contratio": 0.00267699244
+    },
+    "noise_beta": 1.688893643909942,
+    "red_snr_diagnostic": 8.221192646070977,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 2041,
+        "beta": 1.226073091086477
+      },
+      {
+        "hours": 2,
+        "bins": 1018,
+        "beta": 1.4190188720050632
+      },
+      {
+        "hours": 4,
+        "bins": 505,
+        "beta": 1.688893643909942
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1327.0769017303362,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1340.5654864870987,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "center_btjd": 1354.0540712438612,
+        "in_transit_bins": 10,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "center_btjd": 1381.0312407573865,
+        "in_transit_bins": 33,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 7,
+        "sector": 4,
+        "center_btjd": 1421.496995027674,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 16,
+        "after_baseline_bins": 44,
+        "bracketed": false
+      },
+      {
+        "epoch": 8,
+        "sector": 4,
+        "center_btjd": 1434.9855797844366,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      }
+    ],
+    "bracketed_event_count": 3,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.7847636228356285
+  },
+  {
+    "tic": 295072161,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 13088,
+    "sectors": 4,
+    "period_days": 14.315443921160123,
+    "epoch_btjd": 1338.7854616311938,
+    "duration_hours": 5.76,
+    "depth_ppm": 797.2274943648383,
+    "depth_snr_white": 12.590701099808129,
+    "odd_even_sigma": 0.059518162387868515,
+    "secondary_sigma": -0.36739696287173484,
+    "observed_events": 2,
+    "tls_period_days": 14.327387949788646,
+    "tls_sde": 12.323386648190853,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 14.54869605665945,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0007860996250046437,
+        "error": 9.600118841522104e-05,
+        "snr": 8.188436393147892
+      },
+      {
+        "sector": 2,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": 0.0007871598261945945,
+        "error": 9.148156852567741e-05,
+        "snr": 8.604572908843942
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.92397207,
+        "flfrcsap": 0.91609991,
+        "tessmag": 10.0447998,
+        "radius": 0.70512003,
+        "teff": 4470.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.9353475,
+        "flfrcsap": 0.90335828,
+        "tessmag": 10.0447998,
+        "radius": 0.70512003,
+        "teff": 4470.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.93139017,
+        "flfrcsap": 0.91187316,
+        "tessmag": 10.0447998,
+        "radius": 0.70512003,
+        "teff": 4470.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.94412994,
+        "flfrcsap": 0.90668237,
+        "tessmag": 10.0447998,
+        "radius": 0.70512003,
+        "teff": 4470.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 28,
+        "depth": 0.0007854684891814845
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.0007778591587459527
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.70512,
+      "R_star_min": 0.564096,
+      "R_star_max": 0.8461439999999999,
+      "M_star": 0.7,
+      "M_star_min": 0.5599999999999999,
+      "M_star_max": 0.84
+    },
+    "stellar_metadata": {
+      "ID": 295072161,
+      "ra": 72.6782211420824,
+      "dec": -70.3544366802519,
+      "Tmag": 10.0448,
+      "rad": 0.70512,
+      "mass": 0.7,
+      "Teff": 4470,
+      "logg": 4.58664,
+      "contratio": 0.0871109441
+    },
+    "noise_beta": 1.5921211925980936,
+    "red_snr_diagnostic": 7.908129832291264,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 2138,
+        "beta": 1.1946249130340458
+      },
+      {
+        "hours": 2,
+        "bins": 1068,
+        "beta": 1.3533133144530527
+      },
+      {
+        "hours": 4,
+        "bins": 533,
+        "beta": 1.5921211925980936
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1353.1009055523539,
+        "in_transit_bins": 28,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "center_btjd": 1424.6781251581544,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 44,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 0,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 2.171617688311505
+  },
+  {
+    "tic": 393491843,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 9173,
+    "sectors": 3,
+    "period_days": 13.789172993310189,
+    "epoch_btjd": 1367.25508089151,
+    "duration_hours": 4.32,
+    "depth_ppm": 4991.1739251894405,
+    "depth_snr_white": 13.642403758965099,
+    "odd_even_sigma": NaN,
+    "secondary_sigma": 1.701932177202144,
+    "observed_events": 2,
+    "tls_period_days": 13.803659092338892,
+    "tls_sde": 10.535245619327988,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 13.785364906789106,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 2,
+        "depth": 6.664149838553346e-05,
+        "error": 0.0009120179519100921,
+        "snr": 0.07307038007964899
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": 0.005912183187465225,
+        "error": 0.0004349891481657325,
+        "snr": 13.591564783617686
+      }
+    ],
+    "headers": [
+      {
+        "sector": 2,
+        "crowdsap": 0.97116625,
+        "flfrcsap": 0.79356802,
+        "tessmag": 12.46660042,
+        "radius": 0.39418101,
+        "teff": 3422.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.95746619,
+        "flfrcsap": 0.75752896,
+        "tessmag": 12.46660042,
+        "radius": 0.39418101,
+        "teff": 3422.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.95196193,
+        "flfrcsap": 0.71895307,
+        "tessmag": 12.46660042,
+        "radius": 0.39418101,
+        "teff": 3422.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 1,
+        "sector": 2,
+        "points": 7,
+        "depth": 4.004746353414301e-05
+      },
+      {
+        "epoch": 5,
+        "sector": 4,
+        "points": 26,
+        "depth": 0.0059151722116130845
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.394181,
+      "R_star_min": 0.31534480000000004,
+      "R_star_max": 0.47301719999999997,
+      "M_star": 0.384896,
+      "M_star_min": 0.30791680000000005,
+      "M_star_max": 0.4618752
+    },
+    "stellar_metadata": {
+      "ID": 393491843,
+      "ra": 67.4979022938178,
+      "dec": -56.9764327474487,
+      "Tmag": 12.4666,
+      "rad": 0.394181,
+      "mass": 0.384896,
+      "Teff": 3422,
+      "logg": 4.83202,
+      "contratio": 0.0346887633
+    },
+    "noise_beta": 1.7524786791982736,
+    "red_snr_diagnostic": 7.78463322886544,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1498,
+        "beta": 1.2281899870497428
+      },
+      {
+        "hours": 2,
+        "bins": 751,
+        "beta": 1.4639759922333293
+      },
+      {
+        "hours": 4,
+        "bins": 374,
+        "beta": 1.7524786791982736
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 1,
+        "sector": 2,
+        "center_btjd": 1381.0442538848201,
+        "in_transit_bins": 7,
+        "before_baseline_bins": 32,
+        "after_baseline_bins": 33,
+        "bracketed": false
+      },
+      {
+        "epoch": 5,
+        "sector": 4,
+        "center_btjd": 1436.200945858061,
+        "in_transit_bins": 26,
+        "before_baseline_bins": 32,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 0,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 3.037569630403008
+  },
+  {
+    "tic": 166970183,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 10269,
+    "sectors": 3,
+    "period_days": 14.26558129259156,
+    "epoch_btjd": 1325.344147545841,
+    "duration_hours": 2.16,
+    "depth_ppm": 2660.9299443099976,
+    "depth_snr_white": 11.849164960085952,
+    "odd_even_sigma": 4.958457306341273,
+    "secondary_sigma": 1.2037314966085257,
+    "observed_events": 3,
+    "tls_period_days": 14.266005207220099,
+    "tls_sde": 10.814181070187042,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 14.2625333218587,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.003980560165309788,
+        "error": 0.00036900487544601015,
+        "snr": 10.78728339428727
+      },
+      {
+        "sector": 2,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": 0.0019849130762727984,
+        "error": 0.00029023706220542765,
+        "snr": 6.838937319686249
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.97567177,
+        "flfrcsap": 0.77593023,
+        "tessmag": 11.85060024,
+        "radius": 0.374329,
+        "teff": 3468.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.98431623,
+        "flfrcsap": 0.74272776,
+        "tessmag": 11.85060024,
+        "radius": 0.374329,
+        "teff": 3468.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.97103834,
+        "flfrcsap": 0.82244921,
+        "tessmag": 11.85060024,
+        "radius": 0.374329,
+        "teff": 3468.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 12,
+        "depth": 0.003996051062075234
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "points": 11,
+        "depth": 0.002976435611748207
+      },
+      {
+        "epoch": 7,
+        "sector": 4,
+        "points": 13,
+        "depth": 0.001236664292755263
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.374329,
+      "R_star_min": 0.29946320000000004,
+      "R_star_max": 0.4491948,
+      "M_star": 0.362241,
+      "M_star_min": 0.2897928,
+      "M_star_max": 0.43468919999999994
+    },
+    "stellar_metadata": {
+      "ID": 166970183,
+      "ra": 94.6082363864735,
+      "dec": -67.066788506683,
+      "Tmag": 11.8506,
+      "rad": 0.374329,
+      "mass": 0.362241,
+      "Teff": 3468,
+      "logg": 4.85056,
+      "contratio": 0.060438294
+    },
+    "noise_beta": 1.527128640721937,
+    "red_snr_diagnostic": 7.759113832404034,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1685,
+        "beta": 1.197213570943637
+      },
+      {
+        "hours": 2,
+        "bins": 841,
+        "beta": 1.3373874458799673
+      },
+      {
+        "hours": 4,
+        "bins": 419,
+        "beta": 1.527128640721937
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1325.344147545841,
+        "in_transit_bins": 12,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 16,
+        "bracketed": false
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "center_btjd": 1410.9376353013904,
+        "in_transit_bins": 11,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 16,
+        "bracketed": false
+      },
+      {
+        "epoch": 7,
+        "sector": 4,
+        "center_btjd": 1425.203216593982,
+        "in_transit_bins": 13,
+        "before_baseline_bins": 17,
+        "after_baseline_bins": 16,
+        "bracketed": true
+      }
+    ],
+    "bracketed_event_count": 1,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 2.106198978097481
+  },
+  {
+    "tic": 167343765,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 8856,
+    "sectors": 3,
+    "period_days": 17.629368562969876,
+    "epoch_btjd": 1368.4489292709397,
+    "duration_hours": 5.76,
+    "depth_ppm": 763.5403888449632,
+    "depth_snr_white": 13.643625038554829,
+    "odd_even_sigma": 7.653251568540866,
+    "secondary_sigma": -1.3993160171647374,
+    "observed_events": 3,
+    "tls_period_days": 17.623341362349755,
+    "tls_sde": 12.101337962800043,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 17.622641996203885,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 2,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 3,
+        "depth": 0.0005795591970729763,
+        "error": 6.42317027313502e-05,
+        "snr": 9.022946184331886
+      },
+      {
+        "sector": 4,
+        "depth": 0.0010889054559219957,
+        "error": 0.00010120874227445564,
+        "snr": 10.75900590651671
+      }
+    ],
+    "headers": [
+      {
+        "sector": 2,
+        "crowdsap": 0.99069393,
+        "flfrcsap": 0.89707887,
+        "tessmag": 10.35070038,
+        "radius": 0.67939502,
+        "teff": 4762.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.99438566,
+        "flfrcsap": 0.89983541,
+        "tessmag": 10.35070038,
+        "radius": 0.67939502,
+        "teff": 4762.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.99631834,
+        "flfrcsap": 0.89247984,
+        "tessmag": 10.35070038,
+        "radius": 0.67939502,
+        "teff": 4762.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 1,
+        "sector": 3,
+        "points": 35,
+        "depth": 0.0010284552593055052
+      },
+      {
+        "epoch": 2,
+        "sector": 3,
+        "points": 35,
+        "depth": 0.00013326776482125435
+      },
+      {
+        "epoch": 3,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.0010537233665486312
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.679395,
+      "R_star_min": 0.543516,
+      "R_star_max": 0.8152739999999999,
+      "M_star": 0.77,
+      "M_star_min": 0.6160000000000001,
+      "M_star_max": 0.9239999999999999
+    },
+    "stellar_metadata": {
+      "ID": 167343765,
+      "ra": 98.8922107654426,
+      "dec": -69.4915923090453,
+      "Tmag": 10.3507,
+      "rad": 0.679395,
+      "mass": 0.77,
+      "Teff": 4762,
+      "logg": 4.66031,
+      "contratio": 0.0149604669
+    },
+    "noise_beta": 1.7636574296367167,
+    "red_snr_diagnostic": 7.735983649253916,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1427,
+        "beta": 1.2671135923334103
+      },
+      {
+        "hours": 2,
+        "bins": 711,
+        "beta": 1.4689600138197338
+      },
+      {
+        "hours": 4,
+        "bins": 355,
+        "beta": 1.7636574296367167
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 1,
+        "sector": 3,
+        "center_btjd": 1386.0782978339096,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 2,
+        "sector": 3,
+        "center_btjd": 1403.7076663968794,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 3,
+        "sector": 4,
+        "center_btjd": 1421.3370349598495,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 44,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 1,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 2.0477057840015545
+  },
+  {
+    "tic": 140894185,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 13086,
+    "sectors": 4,
+    "period_days": 18.44451877964618,
+    "epoch_btjd": 1330.1425352154222,
+    "duration_hours": 5.76,
+    "depth_ppm": 320.1810536190841,
+    "depth_snr_white": 12.268895625824133,
+    "odd_even_sigma": 3.01221557381091,
+    "secondary_sigma": -0.9754169993334568,
+    "observed_events": 5,
+    "tls_period_days": 18.429721198910038,
+    "tls_sde": 9.178202195485335,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 12.554299885886438,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 5.139556349165186e-05,
+        "error": 4.5249835666203824e-05,
+        "snr": 1.135817682759855
+      },
+      {
+        "sector": 2,
+        "depth": 0.000596664485932541,
+        "error": 5.29371240950643e-05,
+        "snr": 11.271191930658208
+      },
+      {
+        "sector": 3,
+        "depth": 0.0001215569290149432,
+        "error": 5.323226620674099e-05,
+        "snr": 2.2835197085701004
+      },
+      {
+        "sector": 4,
+        "depth": 0.0006705161032756202,
+        "error": 6.000050162574518e-05,
+        "snr": 11.175174958669233
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99569637,
+        "flfrcsap": 0.94310129,
+        "tessmag": 9.0948,
+        "radius": 0.781192,
+        "teff": 4909.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99574077,
+        "flfrcsap": 0.95225495,
+        "tessmag": 9.0948,
+        "radius": 0.781192,
+        "teff": 4909.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.99563122,
+        "flfrcsap": 0.95461392,
+        "tessmag": 9.0948,
+        "radius": 0.781192,
+        "teff": 4909.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.99434316,
+        "flfrcsap": 0.96463239,
+        "tessmag": 9.0948,
+        "radius": 0.781192,
+        "teff": 4909.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 8.085037530902728e-05
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 20,
+        "depth": -8.256056312450077e-05
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0005775187746492882
+      },
+      {
+        "epoch": 4,
+        "sector": 3,
+        "points": 34,
+        "depth": 0.00014311141876155453
+      },
+      {
+        "epoch": 5,
+        "sector": 4,
+        "points": 32,
+        "depth": 0.0006774838066538891
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.781192,
+      "R_star_min": 0.6249536,
+      "R_star_max": 0.9374304,
+      "M_star": 0.8,
+      "M_star_min": 0.6400000000000001,
+      "M_star_max": 0.96
+    },
+    "stellar_metadata": {
+      "ID": 140894185,
+      "ra": 76.5111753794159,
+      "dec": -73.501389728663,
+      "Tmag": 9.0948,
+      "rad": 0.781192,
+      "mass": 0.8,
+      "Teff": 4909,
+      "logg": 4.55564,
+      "contratio": 0.007778849
+    },
+    "noise_beta": 1.6496346856775128,
+    "red_snr_diagnostic": 7.437340965454566,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 2103,
+        "beta": 1.1974389678328903
+      },
+      {
+        "hours": 2,
+        "bins": 1054,
+        "beta": 1.4305658774239187
+      },
+      {
+        "hours": 4,
+        "bins": 524,
+        "beta": 1.6496346856775128
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1330.1425352154222,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 42,
+        "bracketed": true
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1348.5870539950683,
+        "in_transit_bins": 20,
+        "before_baseline_bins": 33,
+        "after_baseline_bins": 24,
+        "bracketed": false
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "center_btjd": 1367.0315727747145,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 4,
+        "sector": 3,
+        "center_btjd": 1403.9206103340068,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 5,
+        "sector": 4,
+        "center_btjd": 1422.365129113653,
+        "in_transit_bins": 32,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 2,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.5247014211469665
+  },
+  {
+    "tic": 207172739,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 9287,
+    "sectors": 3,
+    "period_days": 13.404864131810346,
+    "epoch_btjd": 1354.469974361611,
+    "duration_hours": 5.76,
+    "depth_ppm": 1486.7752695123527,
+    "depth_snr_white": 10.338331159140983,
+    "odd_even_sigma": 6.06760394204517,
+    "secondary_sigma": -0.2077818066799534,
+    "observed_events": 4,
+    "tls_period_days": 12.486577317680847,
+    "tls_sde": 8.639401960652984,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 13.404608810491851,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 2,
+        "depth": 0.00136312478870515,
+        "error": 0.00019694748132723867,
+        "snr": 6.921260325437958
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": 0.0016812267071538711,
+        "error": 0.00020953843662120883,
+        "snr": 8.023476428780908
+      }
+    ],
+    "headers": [
+      {
+        "sector": 2,
+        "crowdsap": 0.99668902,
+        "flfrcsap": 0.80528873,
+        "tessmag": 12.14070034,
+        "radius": 0.30814499,
+        "teff": 3318.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.9863525,
+        "flfrcsap": 0.77941865,
+        "tessmag": 12.14070034,
+        "radius": 0.30814499,
+        "teff": 3318.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.9970848,
+        "flfrcsap": 0.81190652,
+        "tessmag": 12.14070034,
+        "radius": 0.30814499,
+        "teff": 3318.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0010478645366120976
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0017817651813216706
+      },
+      {
+        "epoch": 5,
+        "sector": 4,
+        "points": 34,
+        "depth": 0.0028624574402250635
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "points": 34,
+        "depth": -6.813741502620374e-05
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.308145,
+      "R_star_min": 0.246516,
+      "R_star_max": 0.369774,
+      "M_star": 0.285932,
+      "M_star_min": 0.22874560000000002,
+      "M_star_max": 0.3431184
+    },
+    "stellar_metadata": {
+      "ID": 207172739,
+      "ra": 46.5727311924205,
+      "dec": -55.4862538539706,
+      "Tmag": 12.1407,
+      "rad": 0.308145,
+      "mass": 0.285932,
+      "Teff": 3318,
+      "logg": 4.91682,
+      "contratio": 0.004647232
+    },
+    "noise_beta": 1.4775555746379783,
+    "red_snr_diagnostic": 6.996915267755001,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1483,
+        "beta": 1.1927558937330962
+      },
+      {
+        "hours": 2,
+        "bins": 743,
+        "beta": 1.3345267071500686
+      },
+      {
+        "hours": 4,
+        "bins": 369,
+        "beta": 1.4775555746379783
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 2,
+        "center_btjd": 1354.469974361611,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 26,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "center_btjd": 1381.2797026252317,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 44,
+        "after_baseline_bins": 9,
+        "bracketed": false
+      },
+      {
+        "epoch": 5,
+        "sector": 4,
+        "center_btjd": 1421.4942950206628,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 15,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "center_btjd": 1434.8991591524732,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      }
+    ],
+    "bracketed_event_count": 2,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.2960059421078272
+  },
+  {
+    "tic": 140760006,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 13058,
+    "sectors": 4,
+    "period_days": 13.858672103661625,
+    "epoch_btjd": 1325.965141638881,
+    "duration_hours": 5.76,
+    "depth_ppm": 1253.653831703283,
+    "depth_snr_white": 11.121241109317577,
+    "odd_even_sigma": 2.6090458190818984,
+    "secondary_sigma": -0.6098470613560361,
+    "observed_events": 3,
+    "tls_period_days": 10.612881543928797,
+    "tls_sde": 7.774318840860741,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 14.035502240943828,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.000907360292749626,
+        "error": 0.00013840973613393198,
+        "snr": 6.5556103067172975
+      },
+      {
+        "sector": 2,
+        "depth": 0.0019538312516855783,
+        "error": 0.00019298412934323019,
+        "snr": 10.124310524056666
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.9592371,
+        "flfrcsap": 0.84512758,
+        "tessmag": 11.50739956,
+        "radius": 0.47263801,
+        "teff": 3614.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.97614098,
+        "flfrcsap": 0.82914901,
+        "tessmag": 11.50739956,
+        "radius": 0.47263801,
+        "teff": 3614.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.96827775,
+        "flfrcsap": 0.82947618,
+        "tessmag": 11.50739956,
+        "radius": 0.47263801,
+        "teff": 3614.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.95526278,
+        "flfrcsap": 0.85528785,
+        "tessmag": 11.50739956,
+        "radius": 0.47263801,
+        "teff": 3614.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 34,
+        "depth": 1.682141738768017e-05
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.0016404137308044797
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.0019761403444868986
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.472638,
+      "R_star_min": 0.3781104,
+      "R_star_max": 0.5671655999999999,
+      "M_star": 0.470374,
+      "M_star_min": 0.37629920000000006,
+      "M_star_max": 0.5644488
+    },
+    "stellar_metadata": {
+      "ID": 140760006,
+      "ra": 74.3902339158659,
+      "dec": -74.4077515021314,
+      "Tmag": 11.5074,
+      "rad": 0.472638,
+      "mass": 0.470374,
+      "Teff": 3614,
+      "logg": 4.76145,
+      "contratio": 0.03718811
+    },
+    "noise_beta": 1.5939639602020765,
+    "red_snr_diagnostic": 6.977096965170825,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 2120,
+        "beta": 1.176057353419518
+      },
+      {
+        "hours": 2,
+        "bins": 1061,
+        "beta": 1.3549130413053696
+      },
+      {
+        "hours": 4,
+        "bins": 528,
+        "beta": 1.5939639602020765
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1325.965141638881,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1339.8238137425426,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "center_btjd": 1381.3998300535275,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 1,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.825352123297787
+  },
+  {
+    "tic": 55746206,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 13089,
+    "sectors": 4,
+    "period_days": 13.976170248477851,
+    "epoch_btjd": 1325.492266157326,
+    "duration_hours": 5.76,
+    "depth_ppm": 264.5918631337674,
+    "depth_snr_white": 11.09680482518458,
+    "odd_even_sigma": NaN,
+    "secondary_sigma": 0.6551212934144915,
+    "observed_events": 2,
+    "tls_period_days": 13.942221508028956,
+    "tls_sde": 16.06864504977736,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 14.029798659865166,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0003507868733019226,
+        "error": 3.388311244975517e-05,
+        "snr": 10.352852732230545
+      },
+      {
+        "sector": 2,
+        "depth": 0.00017554241351325217,
+        "error": 3.265930615757026e-05,
+        "snr": 5.374958447259063
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99962252,
+        "flfrcsap": 0.95657456,
+        "tessmag": 8.12279987,
+        "radius": 1.05263996,
+        "teff": 5638.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99968982,
+        "flfrcsap": 0.95602232,
+        "tessmag": 8.12279987,
+        "radius": 1.05263996,
+        "teff": 5638.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.99953514,
+        "flfrcsap": 0.95553315,
+        "tessmag": 8.12279987,
+        "radius": 1.05263996,
+        "teff": 5638.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.99938285,
+        "flfrcsap": 0.95329905,
+        "tessmag": 8.12279987,
+        "radius": 1.05263996,
+        "teff": 5638.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.00034116447524357163
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.00017026472080816646
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 1.05264,
+      "R_star_min": 0.8421120000000001,
+      "R_star_max": 1.263168,
+      "M_star": 1.0,
+      "M_star_min": 0.8,
+      "M_star_max": 1.2
+    },
+    "stellar_metadata": {
+      "ID": 55746206,
+      "ra": 74.7286798521008,
+      "dec": -61.1068155434923,
+      "Tmag": 8.1228,
+      "rad": 1.05264,
+      "mass": 1,
+      "Teff": 5638,
+      "logg": 4.39351,
+      "contratio": 0.0001892727
+    },
+    "noise_beta": 1.610883676569584,
+    "red_snr_diagnostic": 6.88864440467576,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 2136,
+        "beta": 1.1782112528524127
+      },
+      {
+        "hours": 2,
+        "bins": 1068,
+        "beta": 1.3450941547979443
+      },
+      {
+        "hours": 4,
+        "bins": 531,
+        "beta": 1.610883676569584
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1325.492266157326,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 2,
+        "after_baseline_bins": 44,
+        "bracketed": false
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "center_btjd": 1381.3969471512373,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 0,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.867657836821164
+  },
+  {
+    "tic": 176958231,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 10269,
+    "sectors": 3,
+    "period_days": 16.284944136683237,
+    "epoch_btjd": 1338.4052660721777,
+    "duration_hours": 5.76,
+    "depth_ppm": 312.4382929510228,
+    "depth_snr_white": 15.779899341609678,
+    "odd_even_sigma": 9.279124440968452,
+    "secondary_sigma": -1.2870683836825687,
+    "observed_events": 4,
+    "tls_period_days": 16.276007275545776,
+    "tls_sde": 11.352796614302648,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 19.020325773553047,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0005101699845735386,
+        "error": 3.716280355968112e-05,
+        "snr": 13.727973557060563
+      },
+      {
+        "sector": 2,
+        "depth": 2.1413108998613595e-05,
+        "error": 2.5382966569339604e-05,
+        "snr": 0.8436015128538502
+      },
+      {
+        "sector": 4,
+        "depth": 0.0006791935422443274,
+        "error": 4.566328751528392e-05,
+        "snr": 14.873951903200028
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99802423,
+        "flfrcsap": 0.95869124,
+        "tessmag": 8.1413002,
+        "radius": 0.99278098,
+        "teff": 5926.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99862057,
+        "flfrcsap": 0.9540785,
+        "tessmag": 8.1413002,
+        "radius": 0.99278098,
+        "teff": 5926.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.9981702,
+        "flfrcsap": 0.95422298,
+        "tessmag": 8.1413002,
+        "radius": 0.99278098,
+        "teff": 5926.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0005010637035955945
+      },
+      {
+        "epoch": 1,
+        "sector": 2,
+        "points": 35,
+        "depth": -1.7819945545616278e-05
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "points": 34,
+        "depth": 4.838578623034273e-05
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "points": 35,
+        "depth": 0.000643232905766622
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.992781,
+      "R_star_min": 0.7942248000000001,
+      "R_star_max": 1.1913372,
+      "M_star": 1.08,
+      "M_star_min": 0.8640000000000001,
+      "M_star_max": 1.296
+    },
+    "stellar_metadata": {
+      "ID": 176958231,
+      "ra": 101.222470073683,
+      "dec": -66.865779071344,
+      "Tmag": 8.1413,
+      "rad": 0.992781,
+      "mass": 1.08,
+      "Teff": 5926,
+      "logg": 4.47778,
+      "contratio": 0.00123378169
+    },
+    "noise_beta": 2.388580653084092,
+    "red_snr_diagnostic": 6.606391675003714,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1641,
+        "beta": 1.4997936038855493
+      },
+      {
+        "hours": 2,
+        "bins": 819,
+        "beta": 1.8913161424530593
+      },
+      {
+        "hours": 4,
+        "bins": 407,
+        "beta": 2.388580653084092
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1338.4052660721777,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 1,
+        "sector": 2,
+        "center_btjd": 1354.690210208861,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "center_btjd": 1370.975154345544,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "center_btjd": 1436.1149308922772,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 2,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.9141007277658295
+  },
+  {
+    "tic": 176875890,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 13009,
+    "sectors": 4,
+    "period_days": 14.401114579839662,
+    "epoch_btjd": 1338.9674908325792,
+    "duration_hours": 3.12,
+    "depth_ppm": 430.7547402576661,
+    "depth_snr_white": 11.76189308214693,
+    "odd_even_sigma": 11.53714875586545,
+    "secondary_sigma": -1.7318674529921179,
+    "observed_events": 2,
+    "tls_period_days": 11.473765064129598,
+    "tls_sde": 9.998666538734716,
+    "methods_agree_1pct": false,
+    "two_day_trend_period": 4.974257412558582,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 2,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": 0.00044644042735197953,
+        "error": 3.892367907835143e-05,
+        "snr": 11.469635911171633
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.95646495,
+        "flfrcsap": 0.95356083,
+        "tessmag": 8.26200008,
+        "radius": 1.14459002,
+        "teff": 5995.60009766
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.95639592,
+        "flfrcsap": 0.95496833,
+        "tessmag": 8.26200008,
+        "radius": 1.14459002,
+        "teff": 5995.60009766
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.95663929,
+        "flfrcsap": 0.95226318,
+        "tessmag": 8.26200008,
+        "radius": 1.14459002,
+        "teff": 5995.60009766
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.95655799,
+        "flfrcsap": 0.955832,
+        "tessmag": 8.26200008,
+        "radius": 1.14459002,
+        "teff": 5995.60009766
+      }
+    ],
+    "events": [
+      {
+        "epoch": 5,
+        "sector": 4,
+        "points": 16,
+        "depth": 0.000867157716548439
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "points": 18,
+        "depth": 2.0890731442735344e-05
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 1.14459,
+      "R_star_min": 0.915672,
+      "R_star_max": 1.373508,
+      "M_star": 1.1,
+      "M_star_min": 0.8800000000000001,
+      "M_star_max": 1.32
+    },
+    "stellar_metadata": {
+      "ID": 176875890,
+      "ra": 101.108787914882,
+      "dec": -77.2457414252175,
+      "Tmag": 8.262,
+      "rad": 1.14459,
+      "mass": 1.1,
+      "Teff": 5995.6,
+      "logg": 4.36216,
+      "contratio": 0.04368216
+    },
+    "noise_beta": 1.815714921495106,
+    "red_snr_diagnostic": 6.477830271098883,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 2138,
+        "beta": 1.3040366422769056
+      },
+      {
+        "hours": 2,
+        "bins": 1069,
+        "beta": 1.5790916885512882
+      },
+      {
+        "hours": 4,
+        "bins": 533,
+        "beta": 1.815714921495106
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 5,
+        "sector": 4,
+        "center_btjd": 1410.9730637317775,
+        "in_transit_bins": 16,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 24,
+        "bracketed": false
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "center_btjd": 1425.3741783116172,
+        "in_transit_bins": 18,
+        "before_baseline_bins": 24,
+        "after_baseline_bins": 23,
+        "bracketed": true
+      }
+    ],
+    "bracketed_event_count": 1,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 2.5911597159541557
+  },
+  {
+    "tic": 141543744,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 12779,
+    "sectors": 4,
+    "period_days": 12.564850080054763,
+    "epoch_btjd": 1335.7988099590827,
+    "duration_hours": 5.76,
+    "depth_ppm": 1090.557024235106,
+    "depth_snr_white": 8.872627916824866,
+    "odd_even_sigma": 4.993186431670132,
+    "secondary_sigma": -0.7154500545220926,
+    "observed_events": 8,
+    "tls_period_days": 12.561021086076785,
+    "tls_sde": 8.360961955844006,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 16.928295580439336,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0006226319922413293,
+        "error": 0.00026517415498845866,
+        "snr": 2.3480116011623697
+      },
+      {
+        "sector": 2,
+        "depth": 0.0003117108232156829,
+        "error": 0.000225013178747605,
+        "snr": 1.385300296412086
+      },
+      {
+        "sector": 3,
+        "depth": 0.0008651962141886793,
+        "error": 0.00024344425491055224,
+        "snr": 3.5539808261508368
+      },
+      {
+        "sector": 4,
+        "depth": 0.0027358257627948523,
+        "error": 0.0002595120431732087,
+        "snr": 10.542191912723114
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99471253,
+        "flfrcsap": 0.78811228,
+        "tessmag": 12.44960022,
+        "radius": 0.30893299,
+        "teff": 3576.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.99627298,
+        "flfrcsap": 0.70671588,
+        "tessmag": 12.44960022,
+        "radius": 0.30893299,
+        "teff": 3576.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.993936,
+        "flfrcsap": 0.76196074,
+        "tessmag": 12.44960022,
+        "radius": 0.30893299,
+        "teff": 3576.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.99458784,
+        "flfrcsap": 0.7771039,
+        "tessmag": 12.44960022,
+        "radius": 0.30893299,
+        "teff": 3576.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.0005745194554896971
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 21,
+        "depth": 0.0006813192999155504
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.00023949871562800595
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0003001116231358125
+      },
+      {
+        "epoch": 4,
+        "sector": 3,
+        "points": 33,
+        "depth": 0.002049025760202605
+      },
+      {
+        "epoch": 5,
+        "sector": 3,
+        "points": 33,
+        "depth": -8.779542250203498e-05
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "points": 34,
+        "depth": 0.0013301750312115779
+      },
+      {
+        "epoch": 8,
+        "sector": 4,
+        "points": 31,
+        "depth": 0.004308734251062929
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.308933,
+      "R_star_min": 0.24714640000000002,
+      "R_star_max": 0.3707196,
+      "M_star": 0.286836,
+      "M_star_min": 0.2294688,
+      "M_star_max": 0.3442032
+    },
+    "stellar_metadata": {
+      "ID": 141543744,
+      "ra": 87.9414450939947,
+      "dec": -76.3489786174991,
+      "Tmag": 12.4496,
+      "rad": 0.308933,
+      "mass": 0.286836,
+      "Teff": 3576,
+      "logg": 4.91597,
+      "contratio": 0.01342208
+    },
+    "noise_beta": 1.4162958417816325,
+    "red_snr_diagnostic": 6.264671303181633,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1997,
+        "beta": 1.1147712741036002
+      },
+      {
+        "hours": 2,
+        "bins": 1001,
+        "beta": 1.2617480894105786
+      },
+      {
+        "hours": 4,
+        "bins": 500,
+        "beta": 1.4162958417816325
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1335.7988099590827,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1348.3636600391376,
+        "in_transit_bins": 21,
+        "before_baseline_bins": 31,
+        "after_baseline_bins": 20,
+        "bracketed": false
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "center_btjd": 1360.9285101191922,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "center_btjd": 1373.493360199247,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 44,
+        "bracketed": true
+      },
+      {
+        "epoch": 4,
+        "sector": 3,
+        "center_btjd": 1386.0582102793019,
+        "in_transit_bins": 33,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 5,
+        "sector": 3,
+        "center_btjd": 1398.6230603593565,
+        "in_transit_bins": 33,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "center_btjd": 1411.1879104394113,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 12,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 8,
+        "sector": 4,
+        "center_btjd": 1436.3176105995208,
+        "in_transit_bins": 31,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 4,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.1128014804008477
+  },
+  {
+    "tic": 349766265,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 9249,
+    "sectors": 3,
+    "period_days": 14.33624418676443,
+    "epoch_btjd": 1338.6621170932922,
+    "duration_hours": 5.76,
+    "depth_ppm": 272.50264776135236,
+    "depth_snr_white": 11.401928417790424,
+    "odd_even_sigma": 2.7842552772029276,
+    "secondary_sigma": -0.5471457617723471,
+    "observed_events": 2,
+    "tls_period_days": 14.324245433157063,
+    "tls_sde": 8.555646752533216,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 14.102640460491427,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.00021703594648592173,
+        "error": 3.3036867550153285e-05,
+        "snr": 6.56950741944403
+      },
+      {
+        "sector": 3,
+        "depth": NaN,
+        "error": NaN,
+        "snr": NaN
+      },
+      {
+        "sector": 4,
+        "depth": 0.0003350356523754705,
+        "error": 3.6319410145417163e-05,
+        "snr": 9.224699713845595
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.99743712,
+        "flfrcsap": 0.95559669,
+        "tessmag": 8.11450005,
+        "radius": 0.87171298,
+        "teff": 5529.08984375
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.99742025,
+        "flfrcsap": 0.94877654,
+        "tessmag": 8.11450005,
+        "radius": 0.87171298,
+        "teff": 5529.08984375
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.99567616,
+        "flfrcsap": 0.95386177,
+        "tessmag": 8.11450005,
+        "radius": 0.87171298,
+        "teff": 5529.08984375
+      }
+    ],
+    "events": [
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 35,
+        "depth": 0.00020915242172536708
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "points": 34,
+        "depth": 0.0003419883346067465
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.871713,
+      "R_star_min": 0.6973704000000001,
+      "R_star_max": 1.0460555999999999,
+      "M_star": 0.97,
+      "M_star_min": 0.776,
+      "M_star_max": 1.164
+    },
+    "stellar_metadata": {
+      "ID": 349766265,
+      "ra": 112.967099453941,
+      "dec": -61.6921830051857,
+      "Tmag": 8.1145,
+      "rad": 0.871713,
+      "mass": 0.97,
+      "Teff": 5529.09,
+      "logg": 4.54409,
+      "contratio": 0.00146749686
+    },
+    "noise_beta": 1.9256012981421589,
+    "red_snr_diagnostic": 5.921230126294124,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1500,
+        "beta": 1.3216087657834013
+      },
+      {
+        "hours": 2,
+        "bins": 752,
+        "beta": 1.6452099874519253
+      },
+      {
+        "hours": 4,
+        "bins": 373,
+        "beta": 1.9256012981421589
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1352.9983612800565,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      },
+      {
+        "epoch": 6,
+        "sector": 4,
+        "center_btjd": 1424.6795822138788,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 0,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.5695967443042058
+  },
+  {
+    "tic": 141621885,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 12762,
+    "sectors": 4,
+    "period_days": 10.608407539761803,
+    "epoch_btjd": 1333.027304040057,
+    "duration_hours": 5.76,
+    "depth_ppm": 995.0075311139228,
+    "depth_snr_white": 9.016825439021737,
+    "odd_even_sigma": 0.023869518264970798,
+    "secondary_sigma": -1.4386619823694529,
+    "observed_events": 9,
+    "tls_period_days": 10.616636473281678,
+    "tls_sde": 9.49195854708884,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 13.046044623382794,
+    "trend_stable_1pct": false,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.00029159535897305133,
+        "error": 0.000234321307450209,
+        "snr": 1.2444252814482633
+      },
+      {
+        "sector": 2,
+        "depth": 0.0010714670166973583,
+        "error": 0.000182811646483001,
+        "snr": 5.861043523816138
+      },
+      {
+        "sector": 3,
+        "depth": 0.0023821167135273935,
+        "error": 0.00024000666729302486,
+        "snr": 9.925210580167175
+      },
+      {
+        "sector": 4,
+        "depth": 0.00027778519495935683,
+        "error": 0.00024738744051472643,
+        "snr": 1.122875091724072
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.98289365,
+        "flfrcsap": 0.81683421,
+        "tessmag": 12.35999966,
+        "radius": 0.31410101,
+        "teff": 3326.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.98494679,
+        "flfrcsap": 0.7822684,
+        "tessmag": 12.35999966,
+        "radius": 0.31410101,
+        "teff": 3326.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.98702854,
+        "flfrcsap": 0.77076209,
+        "tessmag": 12.35999966,
+        "radius": 0.31410101,
+        "teff": 3326.0
+      },
+      {
+        "sector": 4,
+        "crowdsap": 0.98442304,
+        "flfrcsap": 0.79588342,
+        "tessmag": 12.35999966,
+        "radius": 0.31410101,
+        "teff": 3326.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.0002141740407799464
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 34,
+        "depth": 0.00019513625014233593
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "points": 35,
+        "depth": 0.0032773514598471998
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "points": 34,
+        "depth": 0.00013220053272000598
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "points": 35,
+        "depth": -0.00030983433749454115
+      },
+      {
+        "epoch": 5,
+        "sector": 3,
+        "points": 35,
+        "depth": 0.0031432510473511366
+      },
+      {
+        "epoch": 6,
+        "sector": 3,
+        "points": 23,
+        "depth": 0.0010676736930380626
+      },
+      {
+        "epoch": 8,
+        "sector": 4,
+        "points": 34,
+        "depth": 0.00016496142237398814
+      },
+      {
+        "epoch": 9,
+        "sector": 4,
+        "points": 35,
+        "depth": 5.080972497872871e-05
+      }
+    ],
+    "triage_pass": false,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.314101,
+      "R_star_min": 0.2512808,
+      "R_star_max": 0.3769212,
+      "M_star": 0.292769,
+      "M_star_min": 0.2342152,
+      "M_star_max": 0.3513228
+    },
+    "stellar_metadata": {
+      "ID": 141621885,
+      "ra": 89.238125383575,
+      "dec": -73.516499843983,
+      "Tmag": 12.36,
+      "rad": 0.314101,
+      "mass": 0.292769,
+      "Teff": 3326,
+      "logg": 4.91045,
+      "contratio": 0.04665425
+    },
+    "noise_beta": 1.7204617136398792,
+    "red_snr_diagnostic": 5.2409335049632535,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1978,
+        "beta": 1.2546958348015562
+      },
+      {
+        "hours": 2,
+        "bins": 988,
+        "beta": 1.4559808862047867
+      },
+      {
+        "hours": 4,
+        "bins": 490,
+        "beta": 1.7204617136398792
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1333.027304040057,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 42,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1343.635711579819,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "center_btjd": 1354.2441191195808,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 44,
+        "bracketed": false
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "center_btjd": 1364.8525266593424,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 4,
+        "sector": 2,
+        "center_btjd": 1375.4609341991043,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 5,
+        "sector": 3,
+        "center_btjd": 1386.0693417388661,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 6,
+        "sector": 3,
+        "center_btjd": 1396.677749278628,
+        "in_transit_bins": 23,
+        "before_baseline_bins": 0,
+        "after_baseline_bins": 43,
+        "bracketed": false
+      },
+      {
+        "epoch": 8,
+        "sector": 4,
+        "center_btjd": 1417.8945643581515,
+        "in_transit_bins": 34,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 43,
+        "bracketed": true
+      },
+      {
+        "epoch": 9,
+        "sector": 4,
+        "center_btjd": 1428.5029718979133,
+        "in_transit_bins": 35,
+        "before_baseline_bins": 43,
+        "after_baseline_bins": 44,
+        "bracketed": true
+      }
+    ],
+    "bracketed_event_count": 6,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.0807163110886178
+  },
+  {
+    "tic": 31779649,
+    "role": "search",
+    "name": "metadata-screened dwarf",
+    "n_bins": 9949,
+    "sectors": 3,
+    "period_days": 14.351109802643059,
+    "epoch_btjd": 1336.8111095427846,
+    "duration_hours": 4.32,
+    "depth_ppm": 1325.9435278083488,
+    "depth_snr_white": 8.528023765904774,
+    "odd_even_sigma": 1.8819935839396102,
+    "secondary_sigma": -0.41985727928415306,
+    "observed_events": 5,
+    "tls_period_days": 14.335612386075148,
+    "tls_sde": 11.388535630625189,
+    "methods_agree_1pct": true,
+    "two_day_trend_period": 14.33140150438631,
+    "trend_stable_1pct": true,
+    "sector_tests": [
+      {
+        "sector": 1,
+        "depth": 0.0008430108752557341,
+        "error": 0.0002300296656963977,
+        "snr": 3.664791985431885
+      },
+      {
+        "sector": 2,
+        "depth": 0.0012625845805638303,
+        "error": 0.00024330078397094757,
+        "snr": 5.189397912974234
+      },
+      {
+        "sector": 3,
+        "depth": 0.002695478017523234,
+        "error": 0.00037160028247746756,
+        "snr": 7.253702821624409
+      }
+    ],
+    "headers": [
+      {
+        "sector": 1,
+        "crowdsap": 0.96291268,
+        "flfrcsap": 0.77588046,
+        "tessmag": 12.02680016,
+        "radius": 0.35286599,
+        "teff": 3289.0
+      },
+      {
+        "sector": 2,
+        "crowdsap": 0.96406662,
+        "flfrcsap": 0.80918789,
+        "tessmag": 12.02680016,
+        "radius": 0.35286599,
+        "teff": 3289.0
+      },
+      {
+        "sector": 3,
+        "crowdsap": 0.97169697,
+        "flfrcsap": 0.83252573,
+        "tessmag": 12.02680016,
+        "radius": 0.35286599,
+        "teff": 3289.0
+      }
+    ],
+    "events": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "points": 26,
+        "depth": 0.0002928338182367485
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "points": 26,
+        "depth": 0.0012468254680139124
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "points": 26,
+        "depth": 0.0004274185041532874
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "points": 26,
+        "depth": 0.001912910343940033
+      },
+      {
+        "epoch": 4,
+        "sector": 3,
+        "points": 24,
+        "depth": 0.0025495138265061446
+      }
+    ],
+    "triage_pass": true,
+    "status": "not promoted by extended triage; cause unclassified",
+    "tls_template_options": {
+      "period_max": 20,
+      "oversampling_factor": 3,
+      "duration_grid_step": 1.2,
+      "R_star": 0.352866,
+      "R_star_min": 0.2822928,
+      "R_star_max": 0.4234392,
+      "M_star": 0.337519,
+      "M_star_min": 0.2700152,
+      "M_star_max": 0.4050228
+    },
+    "stellar_metadata": {
+      "ID": 31779649,
+      "ra": 50.3142877174192,
+      "dec": -70.7688910952693,
+      "Tmag": 12.0268,
+      "rad": 0.352866,
+      "mass": 0.337519,
+      "Teff": 3289,
+      "logg": 4.87115,
+      "contratio": 0.03175141
+    },
+    "noise_beta": 1.7004090600220765,
+    "red_snr_diagnostic": 5.0152777742751224,
+    "beta_scales": [
+      {
+        "hours": 1,
+        "bins": 1588,
+        "beta": 1.275283685674563
+      },
+      {
+        "hours": 2,
+        "bins": 794,
+        "beta": 1.484160027170278
+      },
+      {
+        "hours": 4,
+        "bins": 395,
+        "beta": 1.7004090600220765
+      }
+    ],
+    "event_coverage": [
+      {
+        "epoch": 0,
+        "sector": 1,
+        "center_btjd": 1336.8111095427846,
+        "in_transit_bins": 26,
+        "before_baseline_bins": 33,
+        "after_baseline_bins": 32,
+        "bracketed": true
+      },
+      {
+        "epoch": 1,
+        "sector": 1,
+        "center_btjd": 1351.1622193454277,
+        "in_transit_bins": 26,
+        "before_baseline_bins": 32,
+        "after_baseline_bins": 33,
+        "bracketed": true
+      },
+      {
+        "epoch": 2,
+        "sector": 2,
+        "center_btjd": 1365.5133291480706,
+        "in_transit_bins": 26,
+        "before_baseline_bins": 33,
+        "after_baseline_bins": 33,
+        "bracketed": true
+      },
+      {
+        "epoch": 3,
+        "sector": 2,
+        "center_btjd": 1379.8644389507137,
+        "in_transit_bins": 26,
+        "before_baseline_bins": 32,
+        "after_baseline_bins": 7,
+        "bracketed": false
+      },
+      {
+        "epoch": 4,
+        "sector": 3,
+        "center_btjd": 1394.2155487533569,
+        "in_transit_bins": 24,
+        "before_baseline_bins": 33,
+        "after_baseline_bins": 0,
+        "bracketed": false
+      }
+    ],
+    "bracketed_event_count": 3,
+    "extended_triage_pass": false,
+    "nominal_radius_rearth_if_central_undiluted": 1.4015272027905397
+  }
+]

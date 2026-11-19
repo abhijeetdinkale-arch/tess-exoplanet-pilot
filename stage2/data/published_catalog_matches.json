@@ -1,0 +1,285 @@
+{
+  "sources": [
+    {
+      "file": "newton2018_rotation.tsv",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/156/217/table1&-out.all=1&-out.max=unlimited",
+      "sha256": "045479fc97377f9767cbdd850dda618ab735200ddd2581b84986009d41dc9ecb"
+    },
+    {
+      "file": "gunther2020_flare_stars.tsv",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/159/60/table2&-out.all=1&-out.max=unlimited",
+      "sha256": "3cbf04450f45ca8a293a025b3e757f28fbd31e8b80312b1c08a0f5a26819981d"
+    },
+    {
+      "file": "tess_eb_catalog_v1.csv",
+      "url": "https://archive.stsci.edu/hlsps/tess-ebs/hlsp_tess-ebs_tess_lcf-ffi_s0001-s0026_tess_v1.0_cat.csv",
+      "sha256": "97e81f6c01716a431379ab6bd37d1182b611a485107110e0eba830f817ba7a8f"
+    }
+  ],
+  "targets": [
+    {
+      "tic": 316976676,
+      "tmass": "03420604-6123290",
+      "newton2018_matches": [
+        {
+          "recno": "18",
+          "Type": "A",
+          "2MASS": "03420604-6123290",
+          "LSPM": "",
+          "RAJ2000": "055.525223",
+          "DEJ2000": "-61.39138800",
+          "pmRA": "2.2853",
+          "pmDE": "0.0960",
+          "plx": "",
+          "e_plx": "",
+          "r_plx": "",
+          "Dist": "26.22",
+          "RV": "",
+          "e_RV": "",
+          "r_RV": "",
+          "Per": "1.641",
+          "Amp": "0.0050",
+          "e_Amp": "0.0026",
+          "M*": "0.229",
+          "R*": "0.246",
+          "Flag": "",
+          "NPts": "1155",
+          "NDays": "138",
+          "magerr": "0.0016",
+          "F-test": "895",
+          "Simbad": "Simbad"
+        }
+      ],
+      "gunther2020_matches": [
+        {
+          "recno": "1005",
+          "TIC": "316976676",
+          "Sec": "1",
+          "Nout": "6",
+          "Nfl": "8",
+          "Amp_max": "0.61446",
+          "Amp_mean": "0.10863",
+          "FWHMdt_max": "0.01430",
+          "FWHMdt_mean": "0.00453",
+          "Ebol_max": "1.27e+33",
+          "Ebol_mean": "2.72e+32",
+          "MCME_max": "1.25e+20",
+          "MCME_mean": "3.52e+19",
+          "Tmag": "12.00930",
+          "Teff": "3241",
+          "Rad": "0.257512",
+          "logg": "4.97637",
+          "SpT": "M0-M4",
+          "Prot-t": "1.640040",
+          "Prot-k": "",
+          "Prot": "1.640040",
+          "aFFD": "-0.740",
+          "bFFD": "22.746",
+          "Chem": "0",
+          "O3cons": "0",
+          "O3perm": "0",
+          "Dup": "0",
+          "SimbadName": "2MASS J03420604-6123290",
+          "_RA": "055.52533",
+          "_DE": "-61.39136"
+        }
+      ],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 207172739,
+      "tmass": "03061745-5529104",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 141621885,
+      "tmass": "05565705-7330593",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 141543744,
+      "tmass": "05514588-7620563",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 31779649,
+      "tmass": "03211536-7046083",
+      "newton2018_matches": [],
+      "gunther2020_matches": [
+        {
+          "recno": "61",
+          "TIC": "31779649",
+          "Sec": "2",
+          "Nout": "2",
+          "Nfl": "2",
+          "Amp_max": "0.04867",
+          "Amp_mean": "0.03882",
+          "FWHMdt_max": "0.00251",
+          "FWHMdt_mean": "0.00220",
+          "Ebol_max": "3.06e+32",
+          "Ebol_mean": "2.22e+32",
+          "MCME_max": "4.15e+19",
+          "MCME_mean": "3.33e+19",
+          "Tmag": "12.02680",
+          "Teff": "3289",
+          "Rad": "0.352866",
+          "logg": "4.87115",
+          "SpT": "M0-M4",
+          "Prot-t": "",
+          "Prot-k": "",
+          "Prot": "",
+          "aFFD": "",
+          "bFFD": "",
+          "Chem": "0",
+          "O3cons": "0",
+          "O3perm": "0",
+          "Dup": "0",
+          "SimbadName": "2MASS J03211536-7046083",
+          "_RA": "050.31429",
+          "_DE": "-70.76889"
+        }
+      ],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 349766265,
+      "tmass": "07315209-6141320",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 166970183,
+      "tmass": "06182593-6704008",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 278824412,
+      "tmass": "06413460-5846420",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 140894185,
+      "tmass": "05060267-7330050",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 358403148,
+      "tmass": "05123231-5750334",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 176958231,
+      "tmass": "06445339-6651566",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 407621011,
+      "tmass": "04372552-7554136",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 300513188,
+      "tmass": "07284379-6631153",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 358247731,
+      "tmass": "03330969-5949329",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 140760006,
+      "tmass": "04573364-7424279",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 237928675,
+      "tmass": "03515728-6025269",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 55746206,
+      "tmass": "04585490-6106244",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 393491843,
+      "tmass": "04295949-5658351",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 295072161,
+      "tmass": "04504271-7021158",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 260638705,
+      "tmass": "06315751-5442383",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 167343765,
+      "tmass": "06353409-6929297",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 32153468,
+      "tmass": "03585974-7135572",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 176875890,
+      "tmass": "06442609-7714447",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    },
+    {
+      "tic": 262875656,
+      "tmass": "03312049-6030229",
+      "newton2018_matches": [],
+      "gunther2020_matches": [],
+      "tess_eb_v1_matches": []
+    }
+  ],
+  "limitation": "Only three specific catalogs, with exact identifiers. No comprehensive bibliography, VSX, coordinate match, latest EB catalog, or all TESS variability catalog search. No-match never establishes novelty."
+}

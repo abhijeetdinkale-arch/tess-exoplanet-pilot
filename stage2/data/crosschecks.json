@@ -1,0 +1,341 @@
+{
+  "checked_utc": "2026-11-18T22:51:38.541639+00:00",
+  "targets": [
+    {
+      "tic": 316976676,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=316976676",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 316976676, 2MASS J03420604-6123290, APASS 29793698, Gaia DR2 4674449548051826304, Gaia DR3 4674449548051826304, UCAC4 144-003296",
+      "error": "",
+      "sha256": "a79f9a5ce6d30f973025c35f54646b56bf2700ae4f80e65ff638693e8646e1b3"
+    },
+    {
+      "tic": 207172739,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=207172739",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 207172739, 2MASS J03061745-5529104, APASS 27187967, Gaia DR2 4734432752069651968, Gaia DR3 4734432752069651968, UCAC4 173-002931, WISE J030617.58-552911.0",
+      "error": "",
+      "sha256": "c059a4d71d19e246a30ac10d419065f2b7daaf354ed461aaf7c146a8030c3253"
+    },
+    {
+      "tic": 141621885,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=141621885",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 141621885, 2MASS J05565705-7330593, APASS 33606539, Gaia DR2 4650544000608746624, Gaia DR3 4650544000608746624, UCAC4 083-010157",
+      "error": "",
+      "sha256": "c1c524a7f2d6b30950bee9f9a8f45c2cf4bf8e94c87c7037f8bbd040875625c8"
+    },
+    {
+      "tic": 141543744,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=141543744",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 141543744, 2MASS J05514588-7620563, APASS 34624259, Gaia DR2 4648302886666427648, Gaia DR3 4648302886666427648, UCAC4 069-004498, WISE J055146.44-762055.7",
+      "error": "",
+      "sha256": "e278a54a56cd196bdfafd15b820371c73c5aa146b4e80439f9e26b70233073d7"
+    },
+    {
+      "tic": 31779649,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=31779649",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 31779649, 2MASS J03211536-7046083, APASS 33545822, Gaia DR2 4643037806515585664, Gaia DR3 4643037806515585664, UCAC4 097-002988",
+      "error": "",
+      "sha256": "bee44c836e607e17129d0f774cddb1b623fc8dd574d7770e57d537cb86003461"
+    },
+    {
+      "tic": 349766265,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=349766265",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 349766265, 2MASS J07315209-6141320, APASS 29927278, Gaia DR2 5291985134192232576, Gaia DR3 5291985134192232576, HIP 36622, TYC 8910-00365-1, UCAC4 142-010372, WISE J073152.20-614131.7",
+      "error": "",
+      "sha256": "e6eb7d456b15b030aca1c02e6309e7943891108dfb3ac9b03f1e346ebab73e45"
+    },
+    {
+      "tic": 166970183,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=166970183",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 166970183, 2MASS J06182593-6704008, APASS 32460660, Gaia DR2 5283251919503238016, Gaia DR3 5283251919503238016, UCAC4 115-012311",
+      "error": "",
+      "sha256": "74ecbe23855d3b95803ac91570e66c9b482371c2fd300daae50fafb5d0afd2af"
+    },
+    {
+      "tic": 278824412,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=278824412",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 278824412, 2MASS J06413460-5846420, APASS 27312097, Gaia DR2 5483477419314840832, Gaia DR3 5483477419314840832, TYC 8548-00191-1, UCAC4 157-008101, WISE J064134.60-584643.1",
+      "error": "",
+      "sha256": "c8f8554b2e740c90b6f8b32e3e66267f752b8efb181a7a6423dd5bff5cd1c29f"
+    },
+    {
+      "tic": 140894185,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=140894185",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 140894185, 2MASS J05060267-7330050, APASS 33582930, Gaia DR2 4649845638928112640, Gaia DR3 4649845638928112640, TYC 9173-00535-1, UCAC4 083-008749, WISE J050602.68-733004.0",
+      "error": "",
+      "sha256": "b7721e26bab9cf6b79776ca05d9b864b35d8058ba724f2889f75d6a5b1b164a8"
+    },
+    {
+      "tic": 358403148,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=358403148",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 358403148, 2MASS J05123231-5750334, APASS 27244856, Gaia DR2 4763092892741255808, Gaia DR3 4763092892741255808, UCAC4 161-005298, WISE J051232.46-575032.2",
+      "error": "",
+      "sha256": "160e8cba796d4b2ec6d12db0780e9bd05ba850ceab7240e6e1712bf0a4bfaeb6"
+    },
+    {
+      "tic": 176958231,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=176958231",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 176958231, 2MASS J06445339-6651566, APASS 32466063, Gaia DR2 5280446515574057472, Gaia DR3 5280446515574057472, HIP 32326, TYC 8907-00731-1, UCAC4 116-013241, WISE J064453.31-665157.3",
+      "error": "",
+      "sha256": "a747c85d0234c099fad7c11300d945a2cbbd7676ae7c3b40a0e5fb3e7cc3d791"
+    },
+    {
+      "tic": 407621011,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=407621011",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 407621011, 2MASS J04372552-7554136, APASS 34604931, Gaia DR2 4628078366704748288, Gaia DR3 4628078366704748288, UCAC4 071-003470",
+      "error": "",
+      "sha256": "a24f238f664a738753c977ab27e2f19513df0e2a78cff96d91f2c8438c19cc0f"
+    },
+    {
+      "tic": 300513188,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=300513188",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 300513188, 2MASS J07284379-6631153, APASS 31815059, Gaia DR2 5281219231727575808, Gaia DR3 5281219231730612352, TYC 8922-01324-1, UCAC4 118-014210, WISE J072843.74-663115.6",
+      "error": "",
+      "sha256": "dae3e2c31205fd1d2095c55593779fc081a5d52318cf734d7bb25a70df85c3de"
+    },
+    {
+      "tic": 358247731,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=358247731",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 358247731, 2MASS J03330969-5949329, APASS 27198433, Gaia DR2 4728856785006519680, Gaia DR3 4728856785006519680, TYC 8499-01095-1, UCAC4 151-003263, WISE J033309.97-594931.3",
+      "error": "",
+      "sha256": "088bae674d0c30c28cf18ad15f74a102e06802fcc9aecfa7855bcdf782fa2834"
+    },
+    {
+      "tic": 140760006,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=140760006",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 140760006, 2MASS J04573364-7424279, APASS 33577916, Gaia DR2 4649374528258031488, Gaia DR3 4649374528258031488, UCAC4 078-004818, WISE J045733.85-742426.5",
+      "error": "",
+      "sha256": "2ee33d5d6cd4a7404b3eea777dd4e3abc62f27393f6e6b946e78f1764509a3c8"
+    },
+    {
+      "tic": 237928675,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=237928675",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 237928675, 2MASS J03515728-6025269, APASS 29797535, Gaia DR2 4680556544870229120, Gaia DR3 4680556544870229120, UCAC4 148-003638, WISE J035157.27-602526.3",
+      "error": "",
+      "sha256": "5f7c7f5f0fdbd9cf8211d29b7c81d0ed061f063423de1d60c730643ffbb046e6"
+    },
+    {
+      "tic": 55746206,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=55746206",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 55746206, 2MASS J04585490-6106244, APASS 29824682, Gaia DR2 4761517159435687168, Gaia DR3 4761517159435687168, HIP 23157, TYC 8877-01309-1, UCAC4 145-004912, WISE J045854.77-610626.4",
+      "error": "",
+      "sha256": "9395d73ab7753fbab71731716e8b88368cb50163bde1c45fcea2d35b4eb9b74b"
+    },
+    {
+      "tic": 393491843,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=393491843",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 393491843, 2MASS J04295949-5658351, APASS 27223207, Gaia DR2 4775379252282415744, Gaia DR3 4775379252282415744, UCAC4 166-004414, WISE J042959.43-565833.5",
+      "error": "",
+      "sha256": "10c3fb5bfb480b8352a43614eead8fd4303b094b0aab2f5122ad80c163cfc847"
+    },
+    {
+      "tic": 295072161,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=295072161",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 295072161, 2MASS J04504271-7021158, APASS 33574513, Gaia DR2 4654932769995711872, Gaia DR3 4654932769995711872, TYC 9165-00240-1, UCAC4 099-004625, WISE J045042.89-702116.7",
+      "error": "",
+      "sha256": "dc56c5e8ee058dc2648ed56d6c6d18fbdeecf7340aa6960fd0fa802b5701103e"
+    },
+    {
+      "tic": 260638705,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=260638705",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 260638705, 2MASS J06315751-5442383, APASS 25184667, Gaia DR2 5498071439011510144, Gaia DR3 5498071439011510144, TYC 8539-00559-1, UCAC4 177-008163, WISE J063157.45-544235.9",
+      "error": "",
+      "sha256": "3a2280bf07d7e3333b95a2fb2110353a91b910b68d3734df87f5aca9e1529903"
+    },
+    {
+      "tic": 167343765,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=167343765",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 167343765, 2MASS J06353409-6929297, APASS 32020032, Gaia DR2 5279111639739470336, Gaia DR3 5279111639739470336, HIP 31474, TYC 9181-00082-1, UCAC4 103-020723, WISE J063534.49-692927.9",
+      "error": "",
+      "sha256": "f7e30126aae6d178f3f7e9336518cdee2ad112cf58ffe5c832bb9159f2faf7fe"
+    },
+    {
+      "tic": 32153468,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=32153468",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 32153468, 2MASS J03585974-7135572, APASS 33557956, Gaia DR2 4665788969837072512, Gaia DR3 4665788969837072512, TYC 9156-01812-1, UCAC4 093-004601, WISE J035859.80-713556.0",
+      "error": "",
+      "sha256": "dedc274da62603e5e34c6de47728d79df9058393450a80c37420a5ea619d52d8"
+    },
+    {
+      "tic": 176875890,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=176875890",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 176875890, 2MASS J06442609-7714447, APASS 34638875, Gaia DR2 5212654923570840448, Gaia DR3 5212654923570840448, HIP 32289, TYC 9384-00082-1, UCAC4 064-005083, WISE J064426.12-771443.5",
+      "error": "",
+      "sha256": "0e9966e7a43f457b9af7e4d9e6792ce6777d40ebf82fe0d1bebd950944275133"
+    },
+    {
+      "tic": 262875656,
+      "toi_matches": [],
+      "confirmed_matches": [],
+      "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=262875656",
+      "exofop_status": "archived; displayed TOI/CTOI counts extracted",
+      "displayed_counts": {
+        "toi": 0,
+        "ctoi": 0
+      },
+      "aliases": "TIC 262875656, 2MASS J03312049-6030229, APASS 29789728, Gaia DR2 4722762432573179392, Gaia DR3 4722762432573179392, TYC 8867-00526-1, UCAC4 148-003284, WISE J033120.64-603022.6",
+      "error": "",
+      "sha256": "6de9a3e528956b799e7b5ae2f6fb1a4bf71a2cbe4db49ac4a3c4e8e6f24cefeb"
+    }
+  ]
+}

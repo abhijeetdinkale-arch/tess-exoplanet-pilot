@@ -1,0 +1,127 @@
+{
+  "target": {
+    "tic": 31779649,
+    "role": "search",
+    "name": "later-sector holdout, weak preliminary signal",
+    "stellar_metadata": {
+      "ID": 31779649,
+      "ra": 50.3142877174192,
+      "dec": -70.7688910952693,
+      "Tmag": 12.0268,
+      "rad": 0.352866,
+      "mass": 0.337519,
+      "Teff": 3289,
+      "logg": 4.87115,
+      "contratio": 0.03175141
+    },
+    "files": [
+      {
+        "sector": 6,
+        "file": "tess2018349182500-s0006-0000000031779649-0126-s_lc.fits",
+        "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018349182500-s0006-0000000031779649-0126-s_lc.fits",
+        "sha256": "cf19cb1a99776812d4f15c039f97207556f027a4a2e69712aed9236e27e12640"
+      },
+      {
+        "sector": 10,
+        "file": "tess2019085135100-s0010-0000000031779649-0140-s_lc.fits",
+        "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2019085135100-s0010-0000000031779649-0140-s_lc.fits",
+        "sha256": "2ccc037a1e02cc8d2d5fbc4e3bc8ed5219aeff54558c0687dd3996d30f88ef9e"
+      }
+    ]
+  },
+  "available_later_files": [
+    {
+      "sector": 6,
+      "file": "tess2018349182500-s0006-0000000031779649-0126-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018349182500-s0006-0000000031779649-0126-s_lc.fits",
+      "sha256": "cf19cb1a99776812d4f15c039f97207556f027a4a2e69712aed9236e27e12640"
+    },
+    {
+      "sector": 10,
+      "file": "tess2019085135100-s0010-0000000031779649-0140-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2019085135100-s0010-0000000031779649-0140-s_lc.fits",
+      "sha256": "2ccc037a1e02cc8d2d5fbc4e3bc8ed5219aeff54558c0687dd3996d30f88ef9e"
+    },
+    {
+      "sector": 13,
+      "file": "tess2019169103026-s0013-0000000031779649-0146-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2019169103026-s0013-0000000031779649-0146-s_lc.fits"
+    },
+    {
+      "sector": 27,
+      "file": "tess2020186164531-s0027-0000000031779649-0189-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2020186164531-s0027-0000000031779649-0189-s_lc.fits"
+    },
+    {
+      "sector": 28,
+      "file": "tess2020212050318-s0028-0000000031779649-0190-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2020212050318-s0028-0000000031779649-0190-s_lc.fits"
+    },
+    {
+      "sector": 29,
+      "file": "tess2020238165205-s0029-0000000031779649-0193-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2020238165205-s0029-0000000031779649-0193-s_lc.fits"
+    },
+    {
+      "sector": 30,
+      "file": "tess2020266004630-s0030-0000000031779649-0195-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2020266004630-s0030-0000000031779649-0195-s_lc.fits"
+    },
+    {
+      "sector": 33,
+      "file": "tess2020351194500-s0033-0000000031779649-0203-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2020351194500-s0033-0000000031779649-0203-s_lc.fits"
+    },
+    {
+      "sector": 63,
+      "file": "tess2023069172124-s0063-0000000031779649-0255-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2023069172124-s0063-0000000031779649-0255-s_lc.fits"
+    },
+    {
+      "sector": 67,
+      "file": "tess2023181235917-s0067-0000000031779649-0261-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2023181235917-s0067-0000000031779649-0261-s_lc.fits"
+    },
+    {
+      "sector": 68,
+      "file": "tess2023209231226-s0068-0000000031779649-0262-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2023209231226-s0068-0000000031779649-0262-s_lc.fits"
+    },
+    {
+      "sector": 69,
+      "file": "tess2023237165326-s0069-0000000031779649-0264-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2023237165326-s0069-0000000031779649-0264-s_lc.fits"
+    },
+    {
+      "sector": 87,
+      "file": "tess2024353092137-s0087-0000000031779649-0284-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2024353092137-s0087-0000000031779649-0284-s_lc.fits"
+    },
+    {
+      "sector": 90,
+      "file": "tess2025071122000-s0090-0000000031779649-0287-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2025071122000-s0090-0000000031779649-0287-s_lc.fits"
+    },
+    {
+      "sector": 94,
+      "file": "tess2025180145000-s0094-0000000031779649-0291-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2025180145000-s0094-0000000031779649-0291-s_lc.fits"
+    },
+    {
+      "sector": 95,
+      "file": "tess2025206162959-s0095-0000000031779649-0292-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2025206162959-s0095-0000000031779649-0292-s_lc.fits"
+    },
+    {
+      "sector": 96,
+      "file": "tess2025232030459-s0096-0000000031779649-0293-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2025232030459-s0096-0000000031779649-0293-s_lc.fits"
+    },
+    {
+      "sector": 97,
+      "file": "tess2025258001959-s0097-0000000031779649-0294-s_lc.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2025258001959-s0097-0000000031779649-0294-s_lc.fits"
+    }
+  ],
+  "rule": "First two distinct SPOC sectors after sector 4; picked without seeing flux"
+}

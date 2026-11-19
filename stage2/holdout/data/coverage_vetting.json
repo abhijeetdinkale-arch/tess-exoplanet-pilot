@@ -1,0 +1,35 @@
+{
+  "events": [
+    {
+      "epoch": 0,
+      "sector": 6,
+      "center_btjd": 1476.8336025448427,
+      "in_transit_bins": 34,
+      "before_baseline_bins": 43,
+      "after_baseline_bins": 0,
+      "bracketed": false
+    },
+    {
+      "epoch": 1,
+      "sector": 6,
+      "center_btjd": 1490.0254841266212,
+      "in_transit_bins": 21,
+      "before_baseline_bins": 44,
+      "after_baseline_bins": 0,
+      "bracketed": false
+    },
+    {
+      "epoch": 9,
+      "sector": 10,
+      "center_btjd": 1595.5605367808498,
+      "in_transit_bins": 35,
+      "before_baseline_bins": 43,
+      "after_baseline_bins": 0,
+      "bracketed": false
+    }
+  ],
+  "bracketed_event_count": 0,
+  "beta": 1.4925481378643106,
+  "red_snr_diagnostic": 8.204637492234323,
+  "note": "These are exploratory diagnostics, not a planet validation."
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed_with_source_integrity_warnings",
+  "n_unique_source_files": 89,
+  "checks_passed": [
+    "24 frozen metadata-selected stars; at least 3 sectors each",
+    "raw FITS SHA-256 stability, structural validity and target/sector/time identity",
+    "26 complete finite, ordered primary-search arrays",
+    "two extended BLS/TLS known-planet recoveries",
+    "all 24 ExoFOP/TOI/confirmed identity checks",
+    "16 injections on 4 stars",
+    "ranked and promoted table counts",
+    "independent holdout sectors and heldout diagnostics",
+    "26 main detection plots",
+    "published-catalog identities and known 1.641-day reference",
+    "report code provenance hashes"
+  ],
+  "source_integrity_warnings": [
+    "178 invalid embedded HDU CHECKSUM values; 267 absent DATASUM keywords. Source bytes retained unchanged. No independent source certification or checksum repair performed."
+  ]
+}

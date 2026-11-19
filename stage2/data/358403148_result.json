@@ -1,0 +1,142 @@
+{
+  "tic": 358403148,
+  "role": "search",
+  "name": "metadata-screened dwarf",
+  "n_bins": 12854,
+  "sectors": 4,
+  "period_days": 13.488584756762554,
+  "epoch_btjd": 1327.0769017303362,
+  "duration_hours": 5.76,
+  "depth_ppm": 1503.9896180275568,
+  "depth_snr_white": 13.884720005308429,
+  "odd_even_sigma": 0.8479169222559838,
+  "secondary_sigma": 1.638317685100366,
+  "observed_events": 6,
+  "tls_period_days": 13.43692480253652,
+  "tls_sde": 11.202108866118701,
+  "methods_agree_1pct": true,
+  "two_day_trend_period": 13.488570672353267,
+  "trend_stable_1pct": true,
+  "sector_tests": [
+    {
+      "sector": 1,
+      "depth": 0.001636104630377777,
+      "error": 0.0001822027436445488,
+      "snr": 8.979582840802774
+    },
+    {
+      "sector": 2,
+      "depth": 0.001353559089001255,
+      "error": 0.00022176406606842566,
+      "snr": 6.103599708455977
+    },
+    {
+      "sector": 3,
+      "depth": NaN,
+      "error": NaN,
+      "snr": NaN
+    },
+    {
+      "sector": 4,
+      "depth": 0.001582557418620012,
+      "error": 0.00016851808872874277,
+      "snr": 9.391024017412132
+    }
+  ],
+  "headers": [
+    {
+      "sector": 1,
+      "crowdsap": 0.99479687,
+      "flfrcsap": 0.79581755,
+      "tessmag": 11.84449959,
+      "radius": 0.42191899,
+      "teff": 3596.0
+    },
+    {
+      "sector": 2,
+      "crowdsap": 0.99624884,
+      "flfrcsap": 0.79442745,
+      "tessmag": 11.84449959,
+      "radius": 0.42191899,
+      "teff": 3596.0
+    },
+    {
+      "sector": 3,
+      "crowdsap": 0.97774154,
+      "flfrcsap": 0.84162366,
+      "tessmag": 11.84449959,
+      "radius": 0.42191899,
+      "teff": 3596.0
+    },
+    {
+      "sector": 4,
+      "crowdsap": 0.99463952,
+      "flfrcsap": 0.84418297,
+      "tessmag": 11.84449959,
+      "radius": 0.42191899,
+      "teff": 3596.0
+    }
+  ],
+  "events": [
+    {
+      "epoch": 0,
+      "sector": 1,
+      "points": 35,
+      "depth": 0.0031955411760121732
+    },
+    {
+      "epoch": 1,
+      "sector": 1,
+      "points": 34,
+      "depth": 0.00014340567195259002
+    },
+    {
+      "epoch": 2,
+      "sector": 2,
+      "points": 10,
+      "depth": 0.004008559503897002
+    },
+    {
+      "epoch": 4,
+      "sector": 2,
+      "points": 33,
+      "depth": 0.00030699616140017483
+    },
+    {
+      "epoch": 7,
+      "sector": 4,
+      "points": 35,
+      "depth": 0.002638690186549275
+    },
+    {
+      "epoch": 8,
+      "sector": 4,
+      "points": 34,
+      "depth": 0.00012724720397061517
+    }
+  ],
+  "triage_pass": false,
+  "status": "not promoted by pilot triage; planetary origin unestablished",
+  "tls_template_options": {
+    "period_max": 20,
+    "oversampling_factor": 3,
+    "duration_grid_step": 1.2,
+    "R_star": 0.421919,
+    "R_star_min": 0.33753520000000004,
+    "R_star_max": 0.5063027999999999,
+    "M_star": 0.415989,
+    "M_star_min": 0.3327912,
+    "M_star_max": 0.4991868
+  },
+  "stellar_metadata": {
+    "ID": 358403148,
+    "ra": 78.1346283414325,
+    "dec": -57.842611743907,
+    "Tmag": 11.8445,
+    "rad": 0.421919,
+    "mass": 0.415989,
+    "Teff": 3596,
+    "logg": 4.80669,
+    "contratio": 0.00267699244
+  }
+}

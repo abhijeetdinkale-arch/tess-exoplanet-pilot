@@ -1,0 +1,216 @@
+{
+  "tic": 100100827,
+  "role": "control",
+  "name": "WASP-18 b",
+  "n_bins": 3727,
+  "sectors": 1,
+  "period_days": 0.9416824097724706,
+  "epoch_btjd": 1354.4539379779305,
+  "duration_hours": 2.16,
+  "depth_ppm": 9246.394175087325,
+  "depth_snr_white": 516.8443688476649,
+  "odd_even_sigma": 3.7874507275165237,
+  "secondary_sigma": -5.067488633155782,
+  "observed_events": 28,
+  "tls_period_days": 0.9410199054876238,
+  "tls_sde": 34.743395323862686,
+  "methods_agree_1pct": true,
+  "two_day_trend_period": 0.9416824097724706,
+  "trend_stable_1pct": true,
+  "sector_tests": [
+    {
+      "sector": 2,
+      "depth": 0.009246394175087325,
+      "error": 1.78900936769471e-05,
+      "snr": 516.8443688476649
+    }
+  ],
+  "headers": [
+    {
+      "sector": 2,
+      "crowdsap": 0.98724049,
+      "flfrcsap": 0.94842738,
+      "tessmag": 8.82870007,
+      "radius": 1.34658003,
+      "teff": 6226.0
+    }
+  ],
+  "events": [
+    {
+      "epoch": 0,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008931289976888857
+    },
+    {
+      "epoch": 1,
+      "sector": 2,
+      "points": 12,
+      "depth": 0.00945698738837586
+    },
+    {
+      "epoch": 2,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.00904964163018096
+    },
+    {
+      "epoch": 3,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008966908109442673
+    },
+    {
+      "epoch": 4,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009075894544028351
+    },
+    {
+      "epoch": 5,
+      "sector": 2,
+      "points": 12,
+      "depth": 0.009117296366568217
+    },
+    {
+      "epoch": 6,
+      "sector": 2,
+      "points": 12,
+      "depth": 0.00954819115314931
+    },
+    {
+      "epoch": 7,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009155552237631981
+    },
+    {
+      "epoch": 8,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.00899224812549615
+    },
+    {
+      "epoch": 9,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008957721167023647
+    },
+    {
+      "epoch": 10,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009166027747604888
+    },
+    {
+      "epoch": 11,
+      "sector": 2,
+      "points": 12,
+      "depth": 0.009624111649700784
+    },
+    {
+      "epoch": 12,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009011758479856469
+    },
+    {
+      "epoch": 13,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.00904270312603428
+    },
+    {
+      "epoch": 15,
+      "sector": 2,
+      "points": 3,
+      "depth": -0.00032188890493012323
+    },
+    {
+      "epoch": 16,
+      "sector": 2,
+      "points": 12,
+      "depth": 0.009762104041358688
+    },
+    {
+      "epoch": 17,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.0090708009078877
+    },
+    {
+      "epoch": 18,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008998297705136937
+    },
+    {
+      "epoch": 19,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009230104070766298
+    },
+    {
+      "epoch": 20,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008963361241554946
+    },
+    {
+      "epoch": 21,
+      "sector": 2,
+      "points": 12,
+      "depth": 0.009850214815888547
+    },
+    {
+      "epoch": 22,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008983995320069327
+    },
+    {
+      "epoch": 23,
+      "sector": 2,
+      "points": 12,
+      "depth": 0.009082654064419882
+    },
+    {
+      "epoch": 24,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009166789424084332
+    },
+    {
+      "epoch": 25,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.008966892015918493
+    },
+    {
+      "epoch": 26,
+      "sector": 2,
+      "points": 12,
+      "depth": 0.00970129027795763
+    },
+    {
+      "epoch": 27,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009361195098826824
+    },
+    {
+      "epoch": 28,
+      "sector": 2,
+      "points": 13,
+      "depth": 0.009188682505535284
+    }
+  ],
+  "status": "known-planet recovery control; not an original candidate",
+  "triage_pass": false,
+  "tls_template_options": {
+    "period_max": 20,
+    "oversampling_factor": 3,
+    "duration_grid_step": 1.2
+  },
+  "stellar_metadata": {}
+}

@@ -1,0 +1,104 @@
+{
+  "tic": 300513188,
+  "role": "search",
+  "name": "metadata-screened dwarf",
+  "n_bins": 10113,
+  "sectors": 3,
+  "period_days": 14.01359175394961,
+  "epoch_btjd": 1339.0276018277116,
+  "duration_hours": 5.76,
+  "depth_ppm": 1077.781443428072,
+  "depth_snr_white": 21.902322224834457,
+  "odd_even_sigma": 2.0592788430203037,
+  "secondary_sigma": -0.2640861805213908,
+  "observed_events": 2,
+  "tls_period_days": 13.376298748018488,
+  "tls_sde": 9.789697571254145,
+  "methods_agree_1pct": false,
+  "two_day_trend_period": 14.026911410151492,
+  "trend_stable_1pct": true,
+  "sector_tests": [
+    {
+      "sector": 1,
+      "depth": 0.0011801905419532854,
+      "error": 6.083728393241442e-05,
+      "snr": 19.39913266450861
+    },
+    {
+      "sector": 2,
+      "depth": 0.0009489661589425769,
+      "error": 8.19944938383332e-05,
+      "snr": 11.57353517924793
+    },
+    {
+      "sector": 4,
+      "depth": NaN,
+      "error": NaN,
+      "snr": NaN
+    }
+  ],
+  "headers": [
+    {
+      "sector": 1,
+      "crowdsap": 0.94396228,
+      "flfrcsap": 0.95048207,
+      "tessmag": 9.28369999,
+      "radius": 0.77111202,
+      "teff": 5102.97998047
+    },
+    {
+      "sector": 2,
+      "crowdsap": 0.94535315,
+      "flfrcsap": 0.94831622,
+      "tessmag": 9.28369999,
+      "radius": 0.77111202,
+      "teff": 5102.97998047
+    },
+    {
+      "sector": 4,
+      "crowdsap": 0.94744283,
+      "flfrcsap": 0.93335754,
+      "tessmag": 9.28369999,
+      "radius": 0.77111202,
+      "teff": 5102.97998047
+    }
+  ],
+  "events": [
+    {
+      "epoch": 1,
+      "sector": 1,
+      "points": 35,
+      "depth": 0.001163352795181094
+    },
+    {
+      "epoch": 2,
+      "sector": 2,
+      "points": 32,
+      "depth": 0.0009600276918712014
+    }
+  ],
+  "triage_pass": false,
+  "status": "not promoted by pilot triage; planetary origin unestablished",
+  "tls_template_options": {
+    "period_max": 20,
+    "oversampling_factor": 3,
+    "duration_grid_step": 1.2,
+    "R_star": 0.771112,
+    "R_star_min": 0.6168896,
+    "R_star_max": 0.9253344,
+    "M_star": 0.86,
+    "M_star_min": 0.6880000000000001,
+    "M_star_max": 1.032
+  },
+  "stellar_metadata": {
+    "ID": 300513188,
+    "ra": 112.182464151431,
+    "dec": -66.5209301301891,
+    "Tmag": 9.2837,
+    "rad": 0.771112,
+    "mass": 0.86,
+    "Teff": 5102.98,
+    "logg": 4.59833,
+    "contratio": 0.0569958873
+  }
+}
